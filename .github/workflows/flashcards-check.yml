@@ -1,0 +1,16 @@
+name: Chemistry flashcard checks
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: |
+          for f in flashcards/web/*.mjs flashcards/server/*.mjs; do node --check "$f"; done
+          node --test flashcards/web/tests/scheduler.test.mjs
+          node flashcards/content/validate.mjs
