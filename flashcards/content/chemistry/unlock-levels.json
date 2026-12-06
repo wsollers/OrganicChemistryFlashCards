@@ -151,7 +151,13 @@
         "oc.ch8.annotated.halohydrin-position-and-face",
         "oc.ch8.annotated.trans-diol",
         "oc.ch8.annotated.cis-diol",
-        "oc.ch8.annotated.cis-diol-alternate"
+        "oc.ch8.annotated.cis-diol-alternate",
+        "oc.docx.compare.permanganate-conditions",
+        "oc.docx.compare.terminal-carbon-cleavage",
+        "oc.docx.compare.cleavage-reconstruct",
+        "oc.docx.compare.cyclopropanation-choose",
+        "oc.docx.compare.bromination-solvent",
+        "oc.docx.compare.nbs-equivalence"
       ]
     },
     {
@@ -274,7 +280,13 @@
         "oc.terminal-alkyne.identify",
         "oc.vicinal.bond",
         "oc.vicinal.workup",
-        "oc.vicinal.intermediate"
+        "oc.vicinal.intermediate",
+        "oc.docx.compare.hydration-carbonyl-site",
+        "oc.docx.compare.tautomerization-marker",
+        "oc.docx.compare.halogen-equivalents",
+        "oc.docx.compare.choose-z-reduction",
+        "oc.docx.compare.choose-e-reduction",
+        "oc.docx.compare.complete-reduction"
       ]
     }
   ]

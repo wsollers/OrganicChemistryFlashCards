@@ -148,7 +148,13 @@
         "oc.ch8.annotated.halohydrin-position-and-face",
         "oc.ch8.annotated.trans-diol",
         "oc.ch8.annotated.cis-diol",
-        "oc.ch8.annotated.cis-diol-alternate"
+        "oc.ch8.annotated.cis-diol-alternate",
+        "oc.docx.compare.permanganate-conditions",
+        "oc.docx.compare.terminal-carbon-cleavage",
+        "oc.docx.compare.cleavage-reconstruct",
+        "oc.docx.compare.cyclopropanation-choose",
+        "oc.docx.compare.bromination-solvent",
+        "oc.docx.compare.nbs-equivalence"
       ]
     },
     {
@@ -271,7 +277,13 @@
         "oc.terminal-alkyne.identify",
         "oc.vicinal.bond",
         "oc.vicinal.workup",
-        "oc.vicinal.intermediate"
+        "oc.vicinal.intermediate",
+        "oc.docx.compare.hydration-carbonyl-site",
+        "oc.docx.compare.tautomerization-marker",
+        "oc.docx.compare.halogen-equivalents",
+        "oc.docx.compare.choose-z-reduction",
+        "oc.docx.compare.choose-e-reduction",
+        "oc.docx.compare.complete-reduction"
       ]
     }
   ],
@@ -987,6 +999,36 @@
       "type": "property"
     },
     {
+      "id": "oc.docx.compare.permanganate-conditions",
+      "stage": 1,
+      "type": "comparison"
+    },
+    {
+      "id": "oc.docx.compare.terminal-carbon-cleavage",
+      "stage": 1,
+      "type": "comparison"
+    },
+    {
+      "id": "oc.docx.compare.cleavage-reconstruct",
+      "stage": 1,
+      "type": "comparison"
+    },
+    {
+      "id": "oc.docx.compare.cyclopropanation-choose",
+      "stage": 1,
+      "type": "comparison"
+    },
+    {
+      "id": "oc.docx.compare.bromination-solvent",
+      "stage": 1,
+      "type": "comparison"
+    },
+    {
+      "id": "oc.docx.compare.nbs-equivalence",
+      "stage": 1,
+      "type": "comparison"
+    },
+    {
       "id": "oc.b01a.reagents",
       "stage": 2,
       "type": "concept"
@@ -1565,6 +1607,36 @@
       "id": "oc.vicinal.intermediate",
       "stage": 2,
       "type": "property"
+    },
+    {
+      "id": "oc.docx.compare.hydration-carbonyl-site",
+      "stage": 2,
+      "type": "comparison"
+    },
+    {
+      "id": "oc.docx.compare.tautomerization-marker",
+      "stage": 2,
+      "type": "comparison"
+    },
+    {
+      "id": "oc.docx.compare.halogen-equivalents",
+      "stage": 2,
+      "type": "comparison"
+    },
+    {
+      "id": "oc.docx.compare.choose-z-reduction",
+      "stage": 2,
+      "type": "comparison"
+    },
+    {
+      "id": "oc.docx.compare.choose-e-reduction",
+      "stage": 2,
+      "type": "comparison"
+    },
+    {
+      "id": "oc.docx.compare.complete-reduction",
+      "stage": 2,
+      "type": "comparison"
     }
   ]
 }

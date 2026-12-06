@@ -181,6 +181,19 @@
             "oc.property.halohydrin"
           ],
           "future": false
+        },
+        {
+          "id": "alkenes-compare-and-choose",
+          "title": "Compare and choose",
+          "card_ids": [
+            "oc.docx.compare.permanganate-conditions",
+            "oc.docx.compare.terminal-carbon-cleavage",
+            "oc.docx.compare.cleavage-reconstruct",
+            "oc.docx.compare.cyclopropanation-choose",
+            "oc.docx.compare.bromination-solvent",
+            "oc.docx.compare.nbs-equivalence"
+          ],
+          "future": false
         }
       ]
     },
@@ -343,6 +356,19 @@
             "oc.vicinal.bond",
             "oc.vicinal.workup",
             "oc.vicinal.intermediate"
+          ],
+          "future": false
+        },
+        {
+          "id": "alkynes-compare-and-choose",
+          "title": "Compare and choose",
+          "card_ids": [
+            "oc.docx.compare.hydration-carbonyl-site",
+            "oc.docx.compare.tautomerization-marker",
+            "oc.docx.compare.halogen-equivalents",
+            "oc.docx.compare.choose-z-reduction",
+            "oc.docx.compare.choose-e-reduction",
+            "oc.docx.compare.complete-reduction"
           ],
           "future": false
         }

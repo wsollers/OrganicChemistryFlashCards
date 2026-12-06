@@ -4842,5 +4842,283 @@
       "reagents": "KMnO₄, NaOH, cold",
       "hide": "product"
     }
+  },
+  {
+    "id": "oc.docx.compare.permanganate-conditions",
+    "type": "comparison",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "applied",
+    "front": "Which conditions preserve the bond between A and B? Draw the products for both arrows. 1-Butene with Cold KMnO₄, OH⁻/H₂O | 1-Butene with Oxidative KMnO₄, then H₃O⁺",
+    "back": "Cold, basic permanganate preserves A–B and adds two OH groups syn, giving butane-1,2-diol. Oxidative cleavage breaks A–B. A becomes CO₂ and B becomes the carboxyl carbon of propanoic acid.",
+    "source": {
+      "note": "Combined alkene and alkyne reaction chart (DOCX) · Alkene syn dihydroxylation and oxidative cleavage"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes",
+      "Compare and choose"
+    ],
+    "structures": {
+      "question": {
+        "src": "structures/ch8-compare-1-butene.svg",
+        "alt": "1-Butene",
+        "caption": "A (blue) is terminal. B (orange) is internal."
+      },
+      "answer": {
+        "src": "structures/ch8-compare-butanediol.svg",
+        "alt": "Butane-1,2-diol",
+        "caption": "One enantiomer shown."
+      }
+    },
+    "reaction": {
+      "reagents": "Cold KMnO₄, OH⁻/H₂O",
+      "hide": "product",
+      "prompt": "Which conditions preserve the bond between A and B? Draw the products for both arrows.",
+      "examples": [
+        {
+          "structures": {
+            "question": {
+              "src": "structures/ch8-compare-1-butene.svg",
+              "alt": "1-Butene",
+              "caption": "A (blue) is terminal. B (orange) is internal."
+            },
+            "answer": {
+              "src": "structures/ch8-compare-propanoic-acid-co2.svg",
+              "alt": "Propanoic acid and carbon dioxide"
+            }
+          },
+          "reaction": {
+            "reagents": "Oxidative KMnO₄, then H₃O⁺",
+            "hide": "product"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "oc.docx.compare.terminal-carbon-cleavage",
+    "type": "comparison",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "applied",
+    "front": "A classmate predicts formaldehyde from carbon A under both conditions. Which prediction is wrong? 1-Butene with 1. O₃\n2. Zn/H₃O⁺ | 1-Butene with Oxidative KMnO₄, then H₃O⁺",
+    "back": "The oxidative permanganate prediction is wrong. A gives formaldehyde under reductive ozonolysis and CO₂ under oxidative permanganate cleavage. B gives propanal or propanoic acid, respectively.",
+    "source": {
+      "note": "Combined alkene and alkyne reaction chart (DOCX) · Reductive and oxidative cleavage of a terminal alkene"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes",
+      "Compare and choose"
+    ],
+    "structures": {
+      "question": {
+        "src": "structures/ch8-compare-1-butene.svg",
+        "alt": "1-Butene",
+        "caption": "A (blue) is terminal. B (orange) is internal."
+      },
+      "answer": {
+        "src": "structures/ch8-compare-propanal-methanal.svg",
+        "alt": "Propanal and methanal"
+      }
+    },
+    "reaction": {
+      "reagents": "1. O₃\n2. Zn/H₃O⁺",
+      "hide": "product",
+      "prompt": "A classmate predicts formaldehyde from carbon A under both conditions. Which prediction is wrong?",
+      "examples": [
+        {
+          "structures": {
+            "question": {
+              "src": "structures/ch8-compare-1-butene.svg",
+              "alt": "1-Butene",
+              "caption": "A (blue) is terminal. B (orange) is internal."
+            },
+            "answer": {
+              "src": "structures/ch8-compare-propanoic-acid-co2.svg",
+              "alt": "Propanoic acid and carbon dioxide"
+            }
+          },
+          "reaction": {
+            "reagents": "Oxidative KMnO₄, then H₃O⁺",
+            "hide": "product"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "oc.docx.compare.cleavage-reconstruct",
+    "type": "comparison",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "applied",
+    "front": "Reductive ozonolysis gives propanal and formaldehyde. Reconstruct the original alkene. Propanal and methanal with Join the carbonyl carbon positions",
+    "back": "1-Butene. Remove the two carbonyl oxygens and join the labeled carbonyl carbons A and B with a double bond.",
+    "source": {
+      "note": "Combined alkene and alkyne reaction chart (DOCX) · Reductive ozonolysis of a terminal alkene"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes",
+      "Compare and choose"
+    ],
+    "structures": {
+      "question": {
+        "src": "structures/ch8-compare-propanal-methanal.svg",
+        "alt": "Propanal and methanal"
+      },
+      "answer": {
+        "src": "structures/ch8-compare-1-butene.svg",
+        "alt": "1-Butene",
+        "caption": "A (blue) is terminal. B (orange) is internal."
+      }
+    },
+    "reaction": {
+      "reagents": "Join the carbonyl carbon positions",
+      "hide": "product",
+      "prompt": "Reductive ozonolysis gives propanal and formaldehyde. Reconstruct the original alkene."
+    }
+  },
+  {
+    "id": "oc.docx.compare.cyclopropanation-choose",
+    "type": "comparison",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "applied",
+    "front": "Which reagents give each three-membered ring? Look at the two substituents on the new carbon. Cyclohexene → 7,7-Dichlorobicyclo[4.1.0]heptane | Cyclohexene → Bicyclo[4.1.0]heptane",
+    "back": "CHCl₃ and KOH generate dichlorocarbene, so the new carbon bears two Cl atoms. CH₂I₂ and Zn(Cu) in ether give the Simmons–Smith product, with a CH₂ as the new carbon.",
+    "source": {
+      "note": "Combined alkene and alkyne reaction chart (DOCX) · Dichlorocarbene and Simmons–Smith cyclopropanation"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes",
+      "Compare and choose"
+    ],
+    "structures": {
+      "question": {
+        "src": "structures/ch8-compare-cyclohexene.svg",
+        "alt": "Cyclohexene",
+        "caption": "A and B are the original double-bond carbons."
+      },
+      "answer": {
+        "src": "structures/ch8-compare-dichlorocyclopropane.svg",
+        "alt": "7,7-Dichlorobicyclo[4.1.0]heptane"
+      }
+    },
+    "reaction": {
+      "reagents": "CHCl₃, KOH",
+      "hide": "reagents",
+      "prompt": "Which reagents give each three-membered ring? Look at the two substituents on the new carbon.",
+      "examples": [
+        {
+          "structures": {
+            "question": {
+              "src": "structures/ch8-compare-cyclohexene.svg",
+              "alt": "Cyclohexene",
+              "caption": "A and B are the original double-bond carbons."
+            },
+            "answer": {
+              "src": "structures/ch8-compare-cyclopropane.svg",
+              "alt": "Bicyclo[4.1.0]heptane"
+            }
+          },
+          "reaction": {
+            "reagents": "CH₂I₂, Zn(Cu), ether",
+            "hide": "reagents"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "oc.docx.compare.bromination-solvent",
+    "type": "comparison",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "applied",
+    "front": "Which arrow gives a bromohydrin? What changes at the more substituted carbon A? 1-Methylcyclohexene, with A as the methyl-bearing alkene carbon with Br₂, nonnucleophilic medium | 1-Methylcyclohexene, with A as the methyl-bearing alkene carbon with Br₂, H₂O",
+    "back": "Br₂ in water gives the bromohydrin. Water opens the bromonium ion, placing OH at A and Br at B, with anti addition. Br₂ in a nonnucleophilic medium instead gives the vicinal dibromide.",
+    "source": {
+      "note": "Combined alkene and alkyne reaction chart (DOCX) · Alkene halogenation and halohydrin formation"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes",
+      "Compare and choose"
+    ],
+    "structures": {
+      "question": {
+        "src": "structures/ch8-alkene.svg",
+        "alt": "1-Methylcyclohexene, with A as the methyl-bearing alkene carbon",
+        "caption": "A (blue) bears methyl. B (orange) is adjacent."
+      },
+      "answer": {
+        "src": "structures/ch8-a06.svg",
+        "alt": "Trans vicinal dibromide",
+        "caption": "One enantiomer shown."
+      }
+    },
+    "reaction": {
+      "reagents": "Br₂, nonnucleophilic medium",
+      "hide": "product",
+      "prompt": "Which arrow gives a bromohydrin? What changes at the more substituted carbon A?",
+      "examples": [
+        {
+          "structures": {
+            "question": {
+              "src": "structures/ch8-alkene.svg",
+              "alt": "1-Methylcyclohexene, with A as the methyl-bearing alkene carbon",
+              "caption": "A (blue) bears methyl. B (orange) is adjacent."
+            },
+            "answer": {
+              "src": "structures/ch8-a07.svg",
+              "alt": "Trans bromohydrin",
+              "caption": "One enantiomer shown."
+            }
+          },
+          "reaction": {
+            "reagents": "Br₂, H₂O",
+            "hide": "product"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "oc.docx.compare.nbs-equivalence",
+    "type": "comparison",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "applied",
+    "front": "The target has OH at A and Br at B. Which alternative to Br₂ in water is listed in the combined chart? 1-Methylcyclohexene, with A as the methyl-bearing alkene carbon → Trans bromohydrin",
+    "back": "NBS with water in DMSO. The target is the anti bromohydrin, with OH on the more substituted carbon A.",
+    "source": {
+      "note": "Combined alkene and alkyne reaction chart (DOCX) · Alternative halohydrin conditions"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes",
+      "Compare and choose"
+    ],
+    "structures": {
+      "question": {
+        "src": "structures/ch8-alkene.svg",
+        "alt": "1-Methylcyclohexene, with A as the methyl-bearing alkene carbon",
+        "caption": "A (blue) bears methyl. B (orange) is adjacent."
+      },
+      "answer": {
+        "src": "structures/ch8-a07.svg",
+        "alt": "Trans bromohydrin",
+        "caption": "One enantiomer shown."
+      }
+    },
+    "reaction": {
+      "reagents": "NBS, H₂O/DMSO",
+      "hide": "reagents",
+      "prompt": "The target has OH at A and Br at B. Which alternative to Br₂ in water is listed in the combined chart?"
+    }
   }
 ]

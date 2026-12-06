@@ -3578,5 +3578,278 @@
         "alt": "R attached to a two-carbon chain with one X on each of the two neighboring carbons"
       }
     }
+  },
+  {
+    "id": "oc.docx.compare.hydration-carbonyl-site",
+    "type": "comparison",
+    "stage": 2,
+    "topic": "Alkynes",
+    "difficulty": "applied",
+    "front": "Which original alkyne carbon becomes the carbonyl carbon in each reaction? 1-Butyne with HgSO₄, H₂SO₄, H₂O | 1-Butyne with 1. Bulky R₂BH\n2. H₂O₂, OH⁻",
+    "back": "Mercury-catalyzed hydration gives butan-2-one with the carbonyl at B. Hydroboration–oxidation gives butanal with the carbonyl at A.",
+    "source": {
+      "note": "Combined alkene and alkyne reaction chart (DOCX) · Mercury-catalyzed hydration and hydroboration–oxidation"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkynes",
+      "Compare and choose"
+    ],
+    "structures": {
+      "question": {
+        "src": "structures/ch8-compare-1-butyne.svg",
+        "alt": "1-Butyne",
+        "caption": "A (blue) is terminal. B (orange) is internal."
+      },
+      "answer": {
+        "src": "structures/ch8-compare-butanone.svg",
+        "alt": "Butan-2-one"
+      }
+    },
+    "reaction": {
+      "reagents": "HgSO₄, H₂SO₄, H₂O",
+      "hide": "product",
+      "prompt": "Which original alkyne carbon becomes the carbonyl carbon in each reaction?",
+      "examples": [
+        {
+          "structures": {
+            "question": {
+              "src": "structures/ch8-compare-1-butyne.svg",
+              "alt": "1-Butyne",
+              "caption": "A (blue) is terminal. B (orange) is internal."
+            },
+            "answer": {
+              "src": "structures/ch8-compare-butanal.svg",
+              "alt": "Butanal"
+            }
+          },
+          "reaction": {
+            "reagents": "1. Bulky R₂BH\n2. H₂O₂, OH⁻",
+            "hide": "product"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "oc.docx.compare.tautomerization-marker",
+    "type": "comparison",
+    "stage": 2,
+    "topic": "Alkynes",
+    "difficulty": "applied",
+    "front": "Each structure is an enol. For each one, mark the carbon that becomes C=O and draw the carbonyl product. CH₂=C(OH)CH₂CH₃ with Tautomerization | HOCH=CHCH₂CH₃ with Tautomerization",
+    "back": "In each enol, the carbon already bearing OH becomes the carbonyl carbon. The enol with OH at B gives butan-2-one. The enol with OH at A gives butanal.",
+    "source": {
+      "note": "Combined alkene and alkyne reaction chart (DOCX) · Enol interconversion"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkynes",
+      "Compare and choose"
+    ],
+    "structures": {
+      "question": {
+        "src": "structures/ch8-compare-butanone-enol.svg",
+        "alt": "CH₂=C(OH)CH₂CH₃"
+      },
+      "answer": {
+        "src": "structures/ch8-compare-butanone.svg",
+        "alt": "Butan-2-one"
+      }
+    },
+    "reaction": {
+      "reagents": "Tautomerization",
+      "hide": "product",
+      "prompt": "Each structure is an enol. For each one, mark the carbon that becomes C=O and draw the carbonyl product.",
+      "examples": [
+        {
+          "structures": {
+            "question": {
+              "src": "structures/ch8-compare-butanal-enol.svg",
+              "alt": "HOCH=CHCH₂CH₃"
+            },
+            "answer": {
+              "src": "structures/ch8-compare-butanal.svg",
+              "alt": "Butanal"
+            }
+          },
+          "reaction": {
+            "reagents": "Tautomerization",
+            "hide": "product"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "oc.docx.compare.halogen-equivalents",
+    "type": "comparison",
+    "stage": 2,
+    "topic": "Alkynes",
+    "difficulty": "applied",
+    "front": "If you double the amount of Br₂ from one to two equivalents, what happens to the remaining multiple bond? 1-Butyne with 1 equiv Br₂ | 1-Butyne with 2 equiv Br₂",
+    "back": "One equivalent typically adds anti and leaves the E dibromoalkene. A second equivalent consumes the C=C bond and gives the saturated tetrabromoalkane.",
+    "source": {
+      "note": "Combined alkene and alkyne reaction chart (DOCX) · Two successive additions of halogen to an alkyne"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkynes",
+      "Compare and choose"
+    ],
+    "structures": {
+      "question": {
+        "src": "structures/ch8-compare-1-butyne.svg",
+        "alt": "1-Butyne",
+        "caption": "A (blue) is terminal. B (orange) is internal."
+      },
+      "answer": {
+        "src": "structures/ch8-compare-dibromoalkene.svg",
+        "alt": "(E)-1,2-Dibromobut-1-ene",
+        "caption": "Typical anti-addition product."
+      }
+    },
+    "reaction": {
+      "reagents": "1 equiv Br₂",
+      "hide": "product",
+      "prompt": "If you double the amount of Br₂ from one to two equivalents, what happens to the remaining multiple bond?",
+      "examples": [
+        {
+          "structures": {
+            "question": {
+              "src": "structures/ch8-compare-1-butyne.svg",
+              "alt": "1-Butyne",
+              "caption": "A (blue) is terminal. B (orange) is internal."
+            },
+            "answer": {
+              "src": "structures/ch8-compare-tetrabromoalkane.svg",
+              "alt": "1,1,2,2-Tetrabromobutane"
+            }
+          },
+          "reaction": {
+            "reagents": "2 equiv Br₂",
+            "hide": "product"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "oc.docx.compare.choose-z-reduction",
+    "type": "comparison",
+    "stage": 2,
+    "topic": "Alkynes",
+    "difficulty": "applied",
+    "front": "Which conditions give this Z alkene while keeping the carbon skeleton? 2-Pentyne → (Z)-2-Pentene",
+    "back": "H₂ with Lindlar catalyst. Syn delivery from the catalyst surface gives the Z alkene. Sodium or lithium in liquid NH₃ gives the E alkene, while H₂/Pt gives pentane.",
+    "source": {
+      "note": "Combined alkene and alkyne reaction chart (DOCX) · Partial and complete alkyne reductions"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkynes",
+      "Compare and choose"
+    ],
+    "structures": {
+      "question": {
+        "src": "structures/ch8-compare-2-pentyne.svg",
+        "alt": "2-Pentyne",
+        "caption": "A and B are the original triple-bond carbons."
+      },
+      "answer": {
+        "src": "structures/ch8-compare-z-pentene.svg",
+        "alt": "(Z)-2-Pentene"
+      }
+    },
+    "reaction": {
+      "reagents": "H₂, Lindlar catalyst",
+      "hide": "reagents",
+      "prompt": "Which conditions give this Z alkene while keeping the carbon skeleton?"
+    }
+  },
+  {
+    "id": "oc.docx.compare.choose-e-reduction",
+    "type": "comparison",
+    "stage": 2,
+    "topic": "Alkynes",
+    "difficulty": "applied",
+    "front": "Which conditions give this E alkene? 2-Pentyne → (E)-2-Pentene",
+    "back": "Na or Li in liquid NH₃. The dissolving-metal reduction gives net anti addition and produces the E alkene from this internal alkyne.",
+    "source": {
+      "note": "Combined alkene and alkyne reaction chart (DOCX) · Dissolving-metal reduction"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkynes",
+      "Compare and choose"
+    ],
+    "structures": {
+      "question": {
+        "src": "structures/ch8-compare-2-pentyne.svg",
+        "alt": "2-Pentyne",
+        "caption": "A and B are the original triple-bond carbons."
+      },
+      "answer": {
+        "src": "structures/ch8-compare-e-pentene.svg",
+        "alt": "(E)-2-Pentene"
+      }
+    },
+    "reaction": {
+      "reagents": "Li, NH₃(l)",
+      "hide": "reagents",
+      "prompt": "Which conditions give this E alkene?"
+    }
+  },
+  {
+    "id": "oc.docx.compare.complete-reduction",
+    "type": "comparison",
+    "stage": 2,
+    "topic": "Alkynes",
+    "difficulty": "applied",
+    "front": "What happens to the triple bond with H₂/Pt instead of H₂/Lindlar catalyst? 2-Pentyne with Excess H₂, Pt | 2-Pentyne with H₂, Lindlar catalyst",
+    "back": "Both π bonds are reduced with H₂/Pt, giving pentane. Lindlar catalyst stops at the Z alkene.",
+    "source": {
+      "note": "Combined alkene and alkyne reaction chart (DOCX) · Platinum and Lindlar reductions"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkynes",
+      "Compare and choose"
+    ],
+    "structures": {
+      "question": {
+        "src": "structures/ch8-compare-2-pentyne.svg",
+        "alt": "2-Pentyne",
+        "caption": "A and B are the original triple-bond carbons."
+      },
+      "answer": {
+        "src": "structures/ch8-compare-pentane.svg",
+        "alt": "Pentane"
+      }
+    },
+    "reaction": {
+      "reagents": "Excess H₂, Pt",
+      "hide": "product",
+      "prompt": "What happens to the triple bond with H₂/Pt instead of H₂/Lindlar catalyst?",
+      "examples": [
+        {
+          "structures": {
+            "question": {
+              "src": "structures/ch8-compare-2-pentyne.svg",
+              "alt": "2-Pentyne",
+              "caption": "A and B are the original triple-bond carbons."
+            },
+            "answer": {
+              "src": "structures/ch8-compare-z-pentene.svg",
+              "alt": "(Z)-2-Pentene"
+            }
+          },
+          "reaction": {
+            "reagents": "H₂, Lindlar catalyst",
+            "hide": "product"
+          }
+        }
+      ]
+    }
   }
 ]

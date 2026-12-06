@@ -1,0 +1,59 @@
+<?xml version='1.0' encoding='iso-8859-1'?>
+<svg version='1.1' baseProfile='full'
+              xmlns='http://www.w3.org/2000/svg'
+                      xmlns:rdkit='http://www.rdkit.org/xml'
+                      xmlns:xlink='http://www.w3.org/1999/xlink'
+                  xml:space='preserve'
+width='400px' height='180px' viewBox='0 0 400 180'>
+<!-- END OF HEADER -->
+<ellipse cx='154.5' cy='76.9' rx='9.1' ry='9.1' class='atom-1'  style='fill:#82BCF9;fill-rule:evenodd;stroke:#82BCF9;stroke-width:1.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<ellipse cx='200.0' cy='103.1' rx='9.1' ry='9.1' class='atom-2'  style='fill:#FFB77A;fill-rule:evenodd;stroke:#FFB77A;stroke-width:1.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-0 atom-0 atom-1' d='M 109.1,103.1 L 154.5,76.9' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-1 atom-1 atom-2' d='M 154.5,76.9 L 200.0,103.1' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-2 atom-2 atom-3' d='M 200.0,103.1 L 245.5,76.9' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-3 atom-3 atom-4' d='M 245.5,76.9 L 290.9,103.1' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path d='M 152.3,78.2 L 154.5,76.9 L 156.8,78.2' style='fill:none;stroke:#000000;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 197.7,101.8 L 200.0,103.1 L 202.3,101.8' style='fill:none;stroke:#000000;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 243.2,78.2 L 245.5,76.9 L 247.7,78.2' style='fill:none;stroke:#000000;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path class='note' d='M 157.9 73.7
+L 156.7 70.4
+L 152.3 70.4
+L 151.2 73.7
+L 149.7 73.7
+L 153.5 62.5
+L 155.4 62.5
+L 159.4 73.7
+L 157.9 73.7
+M 152.8 69.2
+L 156.3 69.2
+L 154.5 64.1
+L 152.8 69.2
+' fill='#000000'/>
+<path class='note' d='M 201.6 111.6
+Q 202.7 111.9, 203.2 112.6
+Q 203.8 113.2, 203.8 114.2
+Q 203.8 115.7, 202.8 116.6
+Q 201.8 117.5, 200.0 117.5
+L 196.2 117.5
+L 196.2 106.3
+L 199.5 106.3
+Q 201.4 106.3, 202.4 107.1
+Q 203.3 107.8, 203.3 109.3
+Q 203.3 110.9, 201.6 111.6
+M 197.7 107.6
+L 197.7 111.1
+L 199.5 111.1
+Q 200.6 111.1, 201.2 110.6
+Q 201.8 110.2, 201.8 109.3
+Q 201.8 107.6, 199.5 107.6
+L 197.7 107.6
+M 200.0 116.2
+Q 201.0 116.2, 201.6 115.7
+Q 202.2 115.2, 202.2 114.2
+Q 202.2 113.2, 201.6 112.8
+Q 200.9 112.3, 199.7 112.3
+L 197.7 112.3
+L 197.7 116.2
+L 200.0 116.2
+' fill='#000000'/>
+</svg>
