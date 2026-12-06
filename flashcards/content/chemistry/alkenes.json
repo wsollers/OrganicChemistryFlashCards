@@ -1,0 +1,1586 @@
+[
+  {
+    "id": "oc.a01.reagents",
+    "type": "concept",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "basic",
+    "front": "Alkenes — Hydrohalogenation: recall reagents.",
+    "back": "HX",
+    "source": {
+      "note": "Chapter 8 #1"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ]
+  },
+  {
+    "id": "oc.a01.regio",
+    "type": "concept",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "basic",
+    "front": "Alkenes — Hydrohalogenation: recall regioselectivity.",
+    "back": "Markovnikov",
+    "source": {
+      "note": "Chapter 8 #1"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ]
+  },
+  {
+    "id": "oc.a01.stereo",
+    "type": "concept",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "basic",
+    "front": "Alkenes — Hydrohalogenation: recall stereochemistry.",
+    "back": "Nonstereospecific",
+    "source": {
+      "note": "Chapter 8 #1"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ]
+  },
+  {
+    "id": "oc.a01.product",
+    "type": "concept",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "basic",
+    "front": "Alkenes — Hydrohalogenation: recall product class.",
+    "back": "Alkyl halide",
+    "source": {
+      "note": "Chapter 8 #1"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ]
+  },
+  {
+    "id": "oc.a01.master",
+    "type": "concept",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "basic",
+    "front": "Alkenes — Hydrohalogenation: recall reagents, product and applicable selectivity.",
+    "back": "HX\nAlkyl halide\nMarkovnikov\nNonstereospecific",
+    "source": {
+      "note": "Chapter 8 #1"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ]
+  },
+  {
+    "id": "oc.a02.reagents",
+    "type": "concept",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "basic",
+    "front": "Alkenes — Radical hydrohalogenation: recall reagents.",
+    "back": "HBr, ROOR",
+    "source": {
+      "note": "Chapter 8 #2"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ]
+  },
+  {
+    "id": "oc.a02.regio",
+    "type": "concept",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "basic",
+    "front": "Alkenes — Radical hydrohalogenation: recall regioselectivity.",
+    "back": "Anti-Markovnikov",
+    "source": {
+      "note": "Chapter 8 #2"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ]
+  },
+  {
+    "id": "oc.a02.stereo",
+    "type": "concept",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "basic",
+    "front": "Alkenes — Radical hydrohalogenation: recall stereochemistry.",
+    "back": "Nonstereospecific",
+    "source": {
+      "note": "Chapter 8 #2"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ]
+  },
+  {
+    "id": "oc.a02.product",
+    "type": "concept",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "basic",
+    "front": "Alkenes — Radical hydrohalogenation: recall product class.",
+    "back": "Alkyl bromide",
+    "source": {
+      "note": "Chapter 8 #2"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ]
+  },
+  {
+    "id": "oc.a02.master",
+    "type": "concept",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "basic",
+    "front": "Alkenes — Radical hydrohalogenation: recall reagents, product and applicable selectivity.",
+    "back": "HBr, ROOR\nAlkyl bromide\nAnti-Markovnikov\nNonstereospecific",
+    "source": {
+      "note": "Chapter 8 #2"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ]
+  },
+  {
+    "id": "oc.a03a.reagents",
+    "type": "concept",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "basic",
+    "front": "Alkenes — Acid-catalyzed hydration: recall reagents.",
+    "back": "H₃O⁺",
+    "source": {
+      "note": "Chapter 8 #3"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ]
+  },
+  {
+    "id": "oc.a03a.regio",
+    "type": "concept",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "basic",
+    "front": "Alkenes — Acid-catalyzed hydration: recall regioselectivity.",
+    "back": "Markovnikov",
+    "source": {
+      "note": "Chapter 8 #3"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ]
+  },
+  {
+    "id": "oc.a03a.stereo",
+    "type": "concept",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "basic",
+    "front": "Alkenes — Acid-catalyzed hydration: recall stereochemistry.",
+    "back": "Nonstereospecific",
+    "source": {
+      "note": "Chapter 8 #3"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ]
+  },
+  {
+    "id": "oc.a03a.product",
+    "type": "concept",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "basic",
+    "front": "Alkenes — Acid-catalyzed hydration: recall product class.",
+    "back": "Alcohol",
+    "source": {
+      "note": "Chapter 8 #3"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ]
+  },
+  {
+    "id": "oc.a03a.master",
+    "type": "concept",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "basic",
+    "front": "Alkenes — Acid-catalyzed hydration: recall reagents, product and applicable selectivity.",
+    "back": "H₃O⁺\nAlcohol\nMarkovnikov\nNonstereospecific",
+    "source": {
+      "note": "Chapter 8 #3"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ]
+  },
+  {
+    "id": "oc.a03b.reagents",
+    "type": "concept",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "basic",
+    "front": "Alkenes — Oxymercuration–demercuration: recall reagents.",
+    "back": "1) Hg(OAc)₂, H₂O; 2) NaBH₄",
+    "source": {
+      "note": "Chapter 8 #3"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ]
+  },
+  {
+    "id": "oc.a03b.regio",
+    "type": "concept",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "basic",
+    "front": "Alkenes — Oxymercuration–demercuration: recall regioselectivity.",
+    "back": "Markovnikov",
+    "source": {
+      "note": "Chapter 8 #3"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ]
+  },
+  {
+    "id": "oc.a03b.stereo",
+    "type": "concept",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "basic",
+    "front": "Alkenes — Oxymercuration–demercuration: recall stereochemistry.",
+    "back": "Nonstereospecific overall",
+    "source": {
+      "note": "Chapter 8 #3"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ]
+  },
+  {
+    "id": "oc.a03b.product",
+    "type": "concept",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "basic",
+    "front": "Alkenes — Oxymercuration–demercuration: recall product class.",
+    "back": "Alcohol",
+    "source": {
+      "note": "Chapter 8 #3"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ]
+  },
+  {
+    "id": "oc.a03b.master",
+    "type": "concept",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "basic",
+    "front": "Alkenes — Oxymercuration–demercuration: recall reagents, product and applicable selectivity.",
+    "back": "1) Hg(OAc)₂, H₂O; 2) NaBH₄\nAlcohol\nMarkovnikov\nNonstereospecific overall",
+    "source": {
+      "note": "Chapter 8 #3"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ]
+  },
+  {
+    "id": "oc.a04.reagents",
+    "type": "concept",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "basic",
+    "front": "Alkenes — Hydroboration–oxidation: recall reagents.",
+    "back": "1) BH₃·THF; 2) H₂O₂, NaOH",
+    "source": {
+      "note": "Chapter 8 #4"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ]
+  },
+  {
+    "id": "oc.a04.regio",
+    "type": "concept",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "basic",
+    "front": "Alkenes — Hydroboration–oxidation: recall regioselectivity.",
+    "back": "Anti-Markovnikov",
+    "source": {
+      "note": "Chapter 8 #4"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ]
+  },
+  {
+    "id": "oc.a04.stereo",
+    "type": "concept",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "basic",
+    "front": "Alkenes — Hydroboration–oxidation: recall stereochemistry.",
+    "back": "Syn",
+    "source": {
+      "note": "Chapter 8 #4"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ]
+  },
+  {
+    "id": "oc.a04.product",
+    "type": "concept",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "basic",
+    "front": "Alkenes — Hydroboration–oxidation: recall product class.",
+    "back": "Alcohol",
+    "source": {
+      "note": "Chapter 8 #4"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ]
+  },
+  {
+    "id": "oc.a04.master",
+    "type": "concept",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "basic",
+    "front": "Alkenes — Hydroboration–oxidation: recall reagents, product and applicable selectivity.",
+    "back": "1) BH₃·THF; 2) H₂O₂, NaOH\nAlcohol\nAnti-Markovnikov\nSyn",
+    "source": {
+      "note": "Chapter 8 #4"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ]
+  },
+  {
+    "id": "oc.a05.reagents",
+    "type": "concept",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "basic",
+    "front": "Alkenes — Hydrogenation: recall reagents.",
+    "back": "H₂, Pt",
+    "source": {
+      "note": "Chapter 8 #5"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ]
+  },
+  {
+    "id": "oc.a05.stereo",
+    "type": "concept",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "basic",
+    "front": "Alkenes — Hydrogenation: recall stereochemistry.",
+    "back": "Syn",
+    "source": {
+      "note": "Chapter 8 #5"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ]
+  },
+  {
+    "id": "oc.a05.product",
+    "type": "concept",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "basic",
+    "front": "Alkenes — Hydrogenation: recall product class.",
+    "back": "Alkane",
+    "source": {
+      "note": "Chapter 8 #5"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ]
+  },
+  {
+    "id": "oc.a05.master",
+    "type": "concept",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "basic",
+    "front": "Alkenes — Hydrogenation: recall reagents, product and applicable selectivity.",
+    "back": "H₂, Pt\nAlkane\nNot applicable\nSyn",
+    "source": {
+      "note": "Chapter 8 #5"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ]
+  },
+  {
+    "id": "oc.a06.reagents",
+    "type": "concept",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "basic",
+    "front": "Alkenes — Halogenation: recall reagents.",
+    "back": "Br₂",
+    "source": {
+      "note": "Chapter 8 #6"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ]
+  },
+  {
+    "id": "oc.a06.stereo",
+    "type": "concept",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "basic",
+    "front": "Alkenes — Halogenation: recall stereochemistry.",
+    "back": "Anti",
+    "source": {
+      "note": "Chapter 8 #6"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ]
+  },
+  {
+    "id": "oc.a06.product",
+    "type": "concept",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "basic",
+    "front": "Alkenes — Halogenation: recall product class.",
+    "back": "Vicinal dibromide",
+    "source": {
+      "note": "Chapter 8 #6"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ]
+  },
+  {
+    "id": "oc.a06.master",
+    "type": "concept",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "basic",
+    "front": "Alkenes — Halogenation: recall reagents, product and applicable selectivity.",
+    "back": "Br₂\nVicinal dibromide\nNot applicable\nAnti",
+    "source": {
+      "note": "Chapter 8 #6"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ]
+  },
+  {
+    "id": "oc.a07.reagents",
+    "type": "concept",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "basic",
+    "front": "Alkenes — Halohydrin formation: recall reagents.",
+    "back": "Br₂, H₂O",
+    "source": {
+      "note": "Chapter 8 #7"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ]
+  },
+  {
+    "id": "oc.a07.regio",
+    "type": "concept",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "basic",
+    "front": "Alkenes — Halohydrin formation: recall regioselectivity.",
+    "back": "OH on more substituted carbon",
+    "source": {
+      "note": "Chapter 8 #7"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ]
+  },
+  {
+    "id": "oc.a07.stereo",
+    "type": "concept",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "basic",
+    "front": "Alkenes — Halohydrin formation: recall stereochemistry.",
+    "back": "Anti",
+    "source": {
+      "note": "Chapter 8 #7"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ]
+  },
+  {
+    "id": "oc.a07.product",
+    "type": "concept",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "basic",
+    "front": "Alkenes — Halohydrin formation: recall product class.",
+    "back": "Halohydrin",
+    "source": {
+      "note": "Chapter 8 #7"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ]
+  },
+  {
+    "id": "oc.a07.master",
+    "type": "concept",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "basic",
+    "front": "Alkenes — Halohydrin formation: recall reagents, product and applicable selectivity.",
+    "back": "Br₂, H₂O\nHalohydrin\nOH on more substituted carbon\nAnti",
+    "source": {
+      "note": "Chapter 8 #7"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ]
+  },
+  {
+    "id": "oc.a08.reagents",
+    "type": "concept",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "basic",
+    "front": "Alkenes — Anti dihydroxylation: recall reagents.",
+    "back": "1) RCO₃H; 2) H₃O⁺",
+    "source": {
+      "note": "Chapter 8 #8"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ]
+  },
+  {
+    "id": "oc.a08.stereo",
+    "type": "concept",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "basic",
+    "front": "Alkenes — Anti dihydroxylation: recall stereochemistry.",
+    "back": "Anti",
+    "source": {
+      "note": "Chapter 8 #8"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ]
+  },
+  {
+    "id": "oc.a08.product",
+    "type": "concept",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "basic",
+    "front": "Alkenes — Anti dihydroxylation: recall product class.",
+    "back": "Vicinal diol",
+    "source": {
+      "note": "Chapter 8 #8"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ]
+  },
+  {
+    "id": "oc.a08.master",
+    "type": "concept",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "basic",
+    "front": "Alkenes — Anti dihydroxylation: recall reagents, product and applicable selectivity.",
+    "back": "1) RCO₃H; 2) H₃O⁺\nVicinal diol\nNot applicable\nAnti",
+    "source": {
+      "note": "Chapter 8 #8"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ]
+  },
+  {
+    "id": "oc.a09a.reagents",
+    "type": "concept",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "basic",
+    "front": "Alkenes — Syn dihydroxylation (osmium): recall reagents.",
+    "back": "1) OsO₄; 2) NaHSO₃, H₂O",
+    "source": {
+      "note": "Chapter 8 #9"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ]
+  },
+  {
+    "id": "oc.a09a.stereo",
+    "type": "concept",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "basic",
+    "front": "Alkenes — Syn dihydroxylation (osmium): recall stereochemistry.",
+    "back": "Syn",
+    "source": {
+      "note": "Chapter 8 #9"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ]
+  },
+  {
+    "id": "oc.a09a.product",
+    "type": "concept",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "basic",
+    "front": "Alkenes — Syn dihydroxylation (osmium): recall product class.",
+    "back": "Vicinal diol",
+    "source": {
+      "note": "Chapter 8 #9"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ]
+  },
+  {
+    "id": "oc.a09a.master",
+    "type": "concept",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "basic",
+    "front": "Alkenes — Syn dihydroxylation (osmium): recall reagents, product and applicable selectivity.",
+    "back": "1) OsO₄; 2) NaHSO₃, H₂O\nVicinal diol\nNot applicable\nSyn",
+    "source": {
+      "note": "Chapter 8 #9"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ]
+  },
+  {
+    "id": "oc.a09b.reagents",
+    "type": "concept",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "basic",
+    "front": "Alkenes — Syn dihydroxylation (permanganate): recall reagents.",
+    "back": "KMnO₄, NaOH, cold",
+    "source": {
+      "note": "Chapter 8 #9"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ]
+  },
+  {
+    "id": "oc.a09b.stereo",
+    "type": "concept",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "basic",
+    "front": "Alkenes — Syn dihydroxylation (permanganate): recall stereochemistry.",
+    "back": "Syn",
+    "source": {
+      "note": "Chapter 8 #9"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ]
+  },
+  {
+    "id": "oc.a09b.product",
+    "type": "concept",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "basic",
+    "front": "Alkenes — Syn dihydroxylation (permanganate): recall product class.",
+    "back": "Vicinal diol",
+    "source": {
+      "note": "Chapter 8 #9"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ]
+  },
+  {
+    "id": "oc.a09b.master",
+    "type": "concept",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "basic",
+    "front": "Alkenes — Syn dihydroxylation (permanganate): recall reagents, product and applicable selectivity.",
+    "back": "KMnO₄, NaOH, cold\nVicinal diol\nNot applicable\nSyn",
+    "source": {
+      "note": "Chapter 8 #9"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ]
+  },
+  {
+    "id": "oc.a10.reagents",
+    "type": "concept",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "basic",
+    "front": "Alkenes — Reductive ozonolysis (DMS workup): recall reagents.",
+    "back": "1) O₃; 2) DMS",
+    "source": {
+      "note": "Chapter 8 #10"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ]
+  },
+  {
+    "id": "oc.a10.product",
+    "type": "concept",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "basic",
+    "front": "Alkenes — Reductive ozonolysis (DMS workup): recall product class.",
+    "back": "Aldehydes and/or ketones",
+    "source": {
+      "note": "Chapter 8 #10"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ]
+  },
+  {
+    "id": "oc.a10.master",
+    "type": "concept",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "basic",
+    "front": "Alkenes — Reductive ozonolysis (DMS workup): recall reagents, product and applicable selectivity.",
+    "back": "1) O₃; 2) DMS\nAldehydes and/or ketones\nNot applicable\nNot applicable",
+    "source": {
+      "note": "Chapter 8 #10"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ]
+  },
+  {
+    "id": "oc.a11.reagents",
+    "type": "concept",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "basic",
+    "front": "Alkenes — Dichlorocyclopropanation: recall reagents.",
+    "back": "CHCl₃, KOH",
+    "source": {
+      "note": "General chart p. 1"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ]
+  },
+  {
+    "id": "oc.a11.product",
+    "type": "concept",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "basic",
+    "front": "Alkenes — Dichlorocyclopropanation: recall product class.",
+    "back": "Dichlorocyclopropane derivative",
+    "source": {
+      "note": "General chart p. 1"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ]
+  },
+  {
+    "id": "oc.a11.master",
+    "type": "concept",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "basic",
+    "front": "Alkenes — Dichlorocyclopropanation: recall reagents, product and applicable selectivity.",
+    "back": "CHCl₃, KOH\nDichlorocyclopropane derivative\nNot applicable",
+    "source": {
+      "note": "General chart p. 1"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ]
+  },
+  {
+    "id": "oc.a12.reagents",
+    "type": "concept",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "basic",
+    "front": "Alkenes — Simmons–Smith cyclopropanation: recall reagents.",
+    "back": "CH₂I₂, Zn(Cu), ether",
+    "source": {
+      "note": "General chart p. 1"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ]
+  },
+  {
+    "id": "oc.a12.product",
+    "type": "concept",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "basic",
+    "front": "Alkenes — Simmons–Smith cyclopropanation: recall product class.",
+    "back": "Cyclopropane derivative",
+    "source": {
+      "note": "General chart p. 1"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ]
+  },
+  {
+    "id": "oc.a12.master",
+    "type": "concept",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "basic",
+    "front": "Alkenes — Simmons–Smith cyclopropanation: recall reagents, product and applicable selectivity.",
+    "back": "CH₂I₂, Zn(Cu), ether\nCyclopropane derivative\nNot applicable",
+    "source": {
+      "note": "General chart p. 1"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ]
+  },
+  {
+    "id": "oc.a13.reagents",
+    "type": "concept",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "basic",
+    "front": "Alkenes — Reductive ozonolysis (zinc workup): recall reagents.",
+    "back": "1) O₃; 2) Zn/H₃O⁺",
+    "source": {
+      "note": "General chart p. 2"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ]
+  },
+  {
+    "id": "oc.a13.product",
+    "type": "concept",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "basic",
+    "front": "Alkenes — Reductive ozonolysis (zinc workup): recall product class.",
+    "back": "Aldehydes and/or ketones",
+    "source": {
+      "note": "General chart p. 2"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ]
+  },
+  {
+    "id": "oc.a13.master",
+    "type": "concept",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "basic",
+    "front": "Alkenes — Reductive ozonolysis (zinc workup): recall reagents, product and applicable selectivity.",
+    "back": "1) O₃; 2) Zn/H₃O⁺\nAldehydes and/or ketones\nNot applicable\nNot applicable",
+    "source": {
+      "note": "General chart p. 2"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ]
+  },
+  {
+    "id": "oc.a14.reagents",
+    "type": "concept",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "basic",
+    "front": "Alkenes — Oxidative cleavage: recall reagents.",
+    "back": "KMnO₄, H₃O⁺",
+    "source": {
+      "note": "General chart p. 2"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ]
+  },
+  {
+    "id": "oc.a14.product",
+    "type": "concept",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "basic",
+    "front": "Alkenes — Oxidative cleavage: recall product class.",
+    "back": "Carboxylic acids, ketones and/or CO₂ depending on substitution",
+    "source": {
+      "note": "General chart p. 2"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ]
+  },
+  {
+    "id": "oc.a14.master",
+    "type": "concept",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "basic",
+    "front": "Alkenes — Oxidative cleavage: recall reagents, product and applicable selectivity.",
+    "back": "KMnO₄, H₃O⁺\nCarboxylic acids, ketones and/or CO₂ depending on substitution\nNot applicable\nNot applicable",
+    "source": {
+      "note": "General chart p. 2"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ]
+  },
+  {
+    "id": "oc.alkenes.reverse.reagents.1",
+    "type": "concept",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "basic",
+    "front": "Alkenes: which chart reactions match reagents HX?",
+    "back": "Hydrohalogenation",
+    "source": {
+      "note": "Chapter 8 #1"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ]
+  },
+  {
+    "id": "oc.alkenes.reverse.reagents.2",
+    "type": "concept",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "basic",
+    "front": "Alkenes: which chart reactions match reagents HBr, ROOR?",
+    "back": "Radical hydrohalogenation",
+    "source": {
+      "note": "Chapter 8 #2"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ]
+  },
+  {
+    "id": "oc.alkenes.reverse.reagents.3",
+    "type": "concept",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "basic",
+    "front": "Alkenes: which chart reactions match reagents H₃O⁺?",
+    "back": "Acid-catalyzed hydration",
+    "source": {
+      "note": "Chapter 8 #3"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ]
+  },
+  {
+    "id": "oc.alkenes.reverse.reagents.4",
+    "type": "concept",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "basic",
+    "front": "Alkenes: which chart reactions match reagents 1) Hg(OAc)₂, H₂O; 2) NaBH₄?",
+    "back": "Oxymercuration–demercuration",
+    "source": {
+      "note": "Chapter 8 #3"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ]
+  },
+  {
+    "id": "oc.alkenes.reverse.reagents.5",
+    "type": "concept",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "basic",
+    "front": "Alkenes: which chart reactions match reagents 1) BH₃·THF; 2) H₂O₂, NaOH?",
+    "back": "Hydroboration–oxidation",
+    "source": {
+      "note": "Chapter 8 #4"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ]
+  },
+  {
+    "id": "oc.alkenes.reverse.reagents.6",
+    "type": "concept",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "basic",
+    "front": "Alkenes: which chart reactions match reagents H₂, Pt?",
+    "back": "Hydrogenation",
+    "source": {
+      "note": "Chapter 8 #5"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ]
+  },
+  {
+    "id": "oc.alkenes.reverse.reagents.7",
+    "type": "concept",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "basic",
+    "front": "Alkenes: which chart reactions match reagents Br₂?",
+    "back": "Halogenation",
+    "source": {
+      "note": "Chapter 8 #6"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ]
+  },
+  {
+    "id": "oc.alkenes.reverse.reagents.8",
+    "type": "concept",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "basic",
+    "front": "Alkenes: which chart reactions match reagents Br₂, H₂O?",
+    "back": "Halohydrin formation",
+    "source": {
+      "note": "Chapter 8 #7"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ]
+  },
+  {
+    "id": "oc.alkenes.reverse.reagents.9",
+    "type": "concept",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "basic",
+    "front": "Alkenes: which chart reactions match reagents 1) RCO₃H; 2) H₃O⁺?",
+    "back": "Anti dihydroxylation",
+    "source": {
+      "note": "Chapter 8 #8"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ]
+  },
+  {
+    "id": "oc.alkenes.reverse.reagents.10",
+    "type": "concept",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "basic",
+    "front": "Alkenes: which chart reactions match reagents 1) OsO₄; 2) NaHSO₃, H₂O?",
+    "back": "Syn dihydroxylation (osmium)",
+    "source": {
+      "note": "Chapter 8 #9"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ]
+  },
+  {
+    "id": "oc.alkenes.reverse.reagents.11",
+    "type": "concept",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "basic",
+    "front": "Alkenes: which chart reactions match reagents KMnO₄, NaOH, cold?",
+    "back": "Syn dihydroxylation (permanganate)",
+    "source": {
+      "note": "Chapter 8 #9"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ]
+  },
+  {
+    "id": "oc.alkenes.reverse.reagents.12",
+    "type": "concept",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "basic",
+    "front": "Alkenes: which chart reactions match reagents 1) O₃; 2) DMS?",
+    "back": "Reductive ozonolysis (DMS workup)",
+    "source": {
+      "note": "Chapter 8 #10"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ]
+  },
+  {
+    "id": "oc.alkenes.reverse.reagents.13",
+    "type": "concept",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "basic",
+    "front": "Alkenes: which chart reactions match reagents CHCl₃, KOH?",
+    "back": "Dichlorocyclopropanation",
+    "source": {
+      "note": "General chart p. 1"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ]
+  },
+  {
+    "id": "oc.alkenes.reverse.reagents.14",
+    "type": "concept",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "basic",
+    "front": "Alkenes: which chart reactions match reagents CH₂I₂, Zn(Cu), ether?",
+    "back": "Simmons–Smith cyclopropanation",
+    "source": {
+      "note": "General chart p. 1"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ]
+  },
+  {
+    "id": "oc.alkenes.reverse.reagents.15",
+    "type": "concept",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "basic",
+    "front": "Alkenes: which chart reactions match reagents 1) O₃; 2) Zn/H₃O⁺?",
+    "back": "Reductive ozonolysis (zinc workup)",
+    "source": {
+      "note": "General chart p. 2"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ]
+  },
+  {
+    "id": "oc.alkenes.reverse.reagents.16",
+    "type": "concept",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "basic",
+    "front": "Alkenes: which chart reactions match reagents KMnO₄, H₃O⁺?",
+    "back": "Oxidative cleavage",
+    "source": {
+      "note": "General chart p. 2"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ]
+  },
+  {
+    "id": "oc.alkenes.reverse.regio.1",
+    "type": "concept",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "basic",
+    "front": "Alkenes: which chart reactions match regioselectivity Markovnikov?",
+    "back": "Hydrohalogenation\nAcid-catalyzed hydration\nOxymercuration–demercuration",
+    "source": {
+      "note": "Chapter 8 #1; Chapter 8 #3; Chapter 8 #3"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ]
+  },
+  {
+    "id": "oc.alkenes.reverse.regio.2",
+    "type": "concept",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "basic",
+    "front": "Alkenes: which chart reactions match regioselectivity Anti-Markovnikov?",
+    "back": "Radical hydrohalogenation\nHydroboration–oxidation",
+    "source": {
+      "note": "Chapter 8 #2; Chapter 8 #4"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ]
+  },
+  {
+    "id": "oc.alkenes.reverse.regio.3",
+    "type": "concept",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "basic",
+    "front": "Alkenes: which chart reactions match regioselectivity OH on more substituted carbon?",
+    "back": "Halohydrin formation",
+    "source": {
+      "note": "Chapter 8 #7"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ]
+  },
+  {
+    "id": "oc.alkenes.reverse.stereo.1",
+    "type": "concept",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "basic",
+    "front": "Alkenes: which chart reactions match stereochemistry Nonstereospecific?",
+    "back": "Hydrohalogenation\nRadical hydrohalogenation\nAcid-catalyzed hydration",
+    "source": {
+      "note": "Chapter 8 #1; Chapter 8 #2; Chapter 8 #3"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ]
+  },
+  {
+    "id": "oc.alkenes.reverse.stereo.2",
+    "type": "concept",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "basic",
+    "front": "Alkenes: which chart reactions match stereochemistry Nonstereospecific overall?",
+    "back": "Oxymercuration–demercuration",
+    "source": {
+      "note": "Chapter 8 #3"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ]
+  },
+  {
+    "id": "oc.alkenes.reverse.stereo.3",
+    "type": "concept",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "basic",
+    "front": "Alkenes: which chart reactions match stereochemistry Syn?",
+    "back": "Hydroboration–oxidation\nHydrogenation\nSyn dihydroxylation (osmium)\nSyn dihydroxylation (permanganate)",
+    "source": {
+      "note": "Chapter 8 #4; Chapter 8 #5; Chapter 8 #9; Chapter 8 #9"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ]
+  },
+  {
+    "id": "oc.alkenes.reverse.stereo.4",
+    "type": "concept",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "basic",
+    "front": "Alkenes: which chart reactions match stereochemistry Anti?",
+    "back": "Halogenation\nHalohydrin formation\nAnti dihydroxylation",
+    "source": {
+      "note": "Chapter 8 #6; Chapter 8 #7; Chapter 8 #8"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ]
+  },
+  {
+    "id": "oc.alkenes.reverse.product.1",
+    "type": "concept",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "basic",
+    "front": "Alkenes: which chart reactions match product class Alkyl halide?",
+    "back": "Hydrohalogenation",
+    "source": {
+      "note": "Chapter 8 #1"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ]
+  },
+  {
+    "id": "oc.alkenes.reverse.product.2",
+    "type": "concept",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "basic",
+    "front": "Alkenes: which chart reactions match product class Alkyl bromide?",
+    "back": "Radical hydrohalogenation",
+    "source": {
+      "note": "Chapter 8 #2"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ]
+  },
+  {
+    "id": "oc.alkenes.reverse.product.3",
+    "type": "concept",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "basic",
+    "front": "Alkenes: which chart reactions match product class Alcohol?",
+    "back": "Acid-catalyzed hydration\nOxymercuration–demercuration\nHydroboration–oxidation",
+    "source": {
+      "note": "Chapter 8 #3; Chapter 8 #3; Chapter 8 #4"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ]
+  },
+  {
+    "id": "oc.alkenes.reverse.product.4",
+    "type": "concept",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "basic",
+    "front": "Alkenes: which chart reactions match product class Alkane?",
+    "back": "Hydrogenation",
+    "source": {
+      "note": "Chapter 8 #5"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ]
+  },
+  {
+    "id": "oc.alkenes.reverse.product.5",
+    "type": "concept",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "basic",
+    "front": "Alkenes: which chart reactions match product class Vicinal dibromide?",
+    "back": "Halogenation",
+    "source": {
+      "note": "Chapter 8 #6"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ]
+  },
+  {
+    "id": "oc.alkenes.reverse.product.6",
+    "type": "concept",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "basic",
+    "front": "Alkenes: which chart reactions match product class Halohydrin?",
+    "back": "Halohydrin formation",
+    "source": {
+      "note": "Chapter 8 #7"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ]
+  },
+  {
+    "id": "oc.alkenes.reverse.product.7",
+    "type": "concept",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "basic",
+    "front": "Alkenes: which chart reactions match product class Vicinal diol?",
+    "back": "Anti dihydroxylation\nSyn dihydroxylation (osmium)\nSyn dihydroxylation (permanganate)",
+    "source": {
+      "note": "Chapter 8 #8; Chapter 8 #9; Chapter 8 #9"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ]
+  },
+  {
+    "id": "oc.alkenes.reverse.product.8",
+    "type": "concept",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "basic",
+    "front": "Alkenes: which chart reactions match product class Aldehydes and/or ketones?",
+    "back": "Reductive ozonolysis (DMS workup)\nReductive ozonolysis (zinc workup)",
+    "source": {
+      "note": "Chapter 8 #10; General chart p. 2"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ]
+  },
+  {
+    "id": "oc.alkenes.reverse.product.9",
+    "type": "concept",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "basic",
+    "front": "Alkenes: which chart reactions match product class Dichlorocyclopropane derivative?",
+    "back": "Dichlorocyclopropanation",
+    "source": {
+      "note": "General chart p. 1"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ]
+  },
+  {
+    "id": "oc.alkenes.reverse.product.10",
+    "type": "concept",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "basic",
+    "front": "Alkenes: which chart reactions match product class Cyclopropane derivative?",
+    "back": "Simmons–Smith cyclopropanation",
+    "source": {
+      "note": "General chart p. 1"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ]
+  },
+  {
+    "id": "oc.alkenes.reverse.product.11",
+    "type": "concept",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "basic",
+    "front": "Alkenes: which chart reactions match product class Carboxylic acids, ketones and/or CO₂ depending on substitution?",
+    "back": "Oxidative cleavage",
+    "source": {
+      "note": "General chart p. 2"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ]
+  }
+]
