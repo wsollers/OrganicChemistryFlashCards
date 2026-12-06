@@ -1,0 +1,302 @@
+[
+  {
+    "id": "a01",
+    "subject": "Alkenes",
+    "name": "Hydrohalogenation",
+    "reagents": "HX",
+    "regio": "Markovnikov",
+    "stereo": "Nonstereospecific",
+    "product": "Alkyl halide",
+    "source": "Chapter 8 #1"
+  },
+  {
+    "id": "a02",
+    "subject": "Alkenes",
+    "name": "Radical hydrohalogenation",
+    "reagents": "HBr, ROOR",
+    "regio": "Anti-Markovnikov",
+    "stereo": "Nonstereospecific",
+    "product": "Alkyl bromide",
+    "source": "Chapter 8 #2"
+  },
+  {
+    "id": "a03a",
+    "subject": "Alkenes",
+    "name": "Acid-catalyzed hydration",
+    "reagents": "H₃O⁺",
+    "regio": "Markovnikov",
+    "stereo": "Nonstereospecific",
+    "product": "Alcohol",
+    "source": "Chapter 8 #3"
+  },
+  {
+    "id": "a03b",
+    "subject": "Alkenes",
+    "name": "Oxymercuration–demercuration",
+    "reagents": "1) Hg(OAc)₂, H₂O; 2) NaBH₄",
+    "regio": "Markovnikov",
+    "stereo": "Nonstereospecific overall",
+    "product": "Alcohol",
+    "source": "Chapter 8 #3"
+  },
+  {
+    "id": "a04",
+    "subject": "Alkenes",
+    "name": "Hydroboration–oxidation",
+    "reagents": "1) BH₃·THF; 2) H₂O₂, NaOH",
+    "regio": "Anti-Markovnikov",
+    "stereo": "Syn",
+    "product": "Alcohol",
+    "source": "Chapter 8 #4"
+  },
+  {
+    "id": "a05",
+    "subject": "Alkenes",
+    "name": "Hydrogenation",
+    "reagents": "H₂, Pt",
+    "regio": "Not applicable",
+    "stereo": "Syn",
+    "product": "Alkane",
+    "source": "Chapter 8 #5"
+  },
+  {
+    "id": "a06",
+    "subject": "Alkenes",
+    "name": "Halogenation",
+    "reagents": "Br₂",
+    "regio": "Not applicable",
+    "stereo": "Anti",
+    "product": "Vicinal dibromide",
+    "source": "Chapter 8 #6"
+  },
+  {
+    "id": "a07",
+    "subject": "Alkenes",
+    "name": "Halohydrin formation",
+    "reagents": "Br₂, H₂O",
+    "regio": "OH on more substituted carbon",
+    "stereo": "Anti",
+    "product": "Halohydrin",
+    "source": "Chapter 8 #7"
+  },
+  {
+    "id": "a08",
+    "subject": "Alkenes",
+    "name": "Anti dihydroxylation",
+    "reagents": "1) RCO₃H; 2) H₃O⁺",
+    "regio": "Not applicable",
+    "stereo": "Anti",
+    "product": "Vicinal diol",
+    "source": "Chapter 8 #8"
+  },
+  {
+    "id": "a09a",
+    "subject": "Alkenes",
+    "name": "Syn dihydroxylation (osmium)",
+    "reagents": "1) OsO₄; 2) NaHSO₃, H₂O",
+    "regio": "Not applicable",
+    "stereo": "Syn",
+    "product": "Vicinal diol",
+    "source": "Chapter 8 #9"
+  },
+  {
+    "id": "a09b",
+    "subject": "Alkenes",
+    "name": "Syn dihydroxylation (permanganate)",
+    "reagents": "KMnO₄, NaOH, cold",
+    "regio": "Not applicable",
+    "stereo": "Syn",
+    "product": "Vicinal diol",
+    "source": "Chapter 8 #9"
+  },
+  {
+    "id": "a10",
+    "subject": "Alkenes",
+    "name": "Reductive ozonolysis (DMS workup)",
+    "reagents": "1) O₃; 2) DMS",
+    "regio": "Not applicable",
+    "stereo": "Not applicable",
+    "product": "Aldehydes and/or ketones",
+    "source": "Chapter 8 #10"
+  },
+  {
+    "id": "a11",
+    "subject": "Alkenes",
+    "name": "Dichlorocyclopropanation",
+    "reagents": "CHCl₃, KOH",
+    "regio": "Not applicable",
+    "stereo": null,
+    "product": "Dichlorocyclopropane derivative",
+    "source": "General chart p. 1"
+  },
+  {
+    "id": "a12",
+    "subject": "Alkenes",
+    "name": "Simmons–Smith cyclopropanation",
+    "reagents": "CH₂I₂, Zn(Cu), ether",
+    "regio": "Not applicable",
+    "stereo": null,
+    "product": "Cyclopropane derivative",
+    "source": "General chart p. 1"
+  },
+  {
+    "id": "a13",
+    "subject": "Alkenes",
+    "name": "Reductive ozonolysis (zinc workup)",
+    "reagents": "1) O₃; 2) Zn/H₃O⁺",
+    "regio": "Not applicable",
+    "stereo": "Not applicable",
+    "product": "Aldehydes and/or ketones",
+    "source": "General chart p. 2"
+  },
+  {
+    "id": "a14",
+    "subject": "Alkenes",
+    "name": "Oxidative cleavage",
+    "reagents": "KMnO₄, H₃O⁺",
+    "regio": "Not applicable",
+    "stereo": "Not applicable",
+    "product": "Carboxylic acids, ketones and/or CO₂ depending on substitution",
+    "source": "General chart p. 2"
+  },
+  {
+    "id": "b01a",
+    "subject": "Alkynes",
+    "name": "Double elimination of geminal dihalide",
+    "reagents": "1) excess NaNH₂; 2) H₂O",
+    "regio": null,
+    "stereo": null,
+    "product": "Alkyne",
+    "source": "Chapter 9 #1"
+  },
+  {
+    "id": "b01b",
+    "subject": "Alkynes",
+    "name": "Double elimination of vicinal dihalide",
+    "reagents": "1) excess NaNH₂; 2) H₂O",
+    "regio": null,
+    "stereo": null,
+    "product": "Alkyne",
+    "source": "Chapter 9 #1"
+  },
+  {
+    "id": "b02",
+    "subject": "Alkynes",
+    "name": "Hydrohalogenation (double addition)",
+    "reagents": "Excess HX",
+    "regio": "Markovnikov",
+    "stereo": null,
+    "product": "Geminal dihalide",
+    "source": "Chapter 9 #2"
+  },
+  {
+    "id": "b03",
+    "subject": "Alkynes",
+    "name": "Hydrohalogenation (single addition)",
+    "reagents": "One equivalent HX",
+    "regio": "Markovnikov",
+    "stereo": null,
+    "product": "Vinyl halide",
+    "source": "Chapter 9 #3"
+  },
+  {
+    "id": "b04",
+    "subject": "Alkynes",
+    "name": "Mercury-catalyzed hydration",
+    "reagents": "HgSO₄, H₂SO₄, H₂O",
+    "regio": "Markovnikov",
+    "stereo": null,
+    "product": "Ketone (terminal alkyne shown)",
+    "source": "Chapter 9 #4"
+  },
+  {
+    "id": "b05",
+    "subject": "Alkynes",
+    "name": "Hydroboration–oxidation",
+    "reagents": "1) R₂BH; 2) H₂O₂, NaOH",
+    "regio": "Anti-Markovnikov",
+    "stereo": null,
+    "product": "Aldehyde (terminal alkyne shown)",
+    "source": "Chapter 9 #5"
+  },
+  {
+    "id": "b06",
+    "subject": "Alkynes",
+    "name": "Halogenation (single addition)",
+    "reagents": "One equivalent X₂, CCl₄",
+    "regio": "Not applicable",
+    "stereo": "Anti (typically)",
+    "product": "Vicinal dihaloalkene",
+    "source": "Chapter 9 #6"
+  },
+  {
+    "id": "b07",
+    "subject": "Alkynes",
+    "name": "Halogenation (double addition)",
+    "reagents": "Excess X₂, CCl₄",
+    "regio": "Not applicable",
+    "stereo": null,
+    "product": "Tetrahaloalkane",
+    "source": "Chapter 9 #7"
+  },
+  {
+    "id": "b08",
+    "subject": "Alkynes",
+    "name": "Ozonolysis",
+    "reagents": "1) O₃; 2) H₂O",
+    "regio": "Not applicable",
+    "stereo": "Not applicable",
+    "product": "Carboxylic acid + CO₂ for terminal alkyne",
+    "source": "Chapter 9 #8"
+  },
+  {
+    "id": "b09",
+    "subject": "Alkynes",
+    "name": "Terminal alkyne alkylation",
+    "reagents": "1) NaNH₂; 2) RX",
+    "regio": null,
+    "stereo": null,
+    "product": "Carbon-chain-extended alkyne",
+    "source": "Chapter 9 #9"
+  },
+  {
+    "id": "b10",
+    "subject": "Alkynes",
+    "name": "Dissolving-metal reduction",
+    "reagents": "Na, NH₃(l)",
+    "regio": "Not applicable",
+    "stereo": "Anti",
+    "product": "Trans alkene (internal alkyne)",
+    "source": "Chapter 9 #10"
+  },
+  {
+    "id": "b11",
+    "subject": "Alkynes",
+    "name": "Complete hydrogenation",
+    "reagents": "H₂, Pt",
+    "regio": "Not applicable",
+    "stereo": null,
+    "product": "Alkane",
+    "source": "Chapter 9 #11"
+  },
+  {
+    "id": "b12",
+    "subject": "Alkynes",
+    "name": "Partial hydrogenation",
+    "reagents": "H₂, Lindlar catalyst",
+    "regio": "Not applicable",
+    "stereo": "Syn",
+    "product": "Cis alkene (internal alkyne)",
+    "source": "Chapter 9 #12"
+  },
+  {
+    "id": "b13",
+    "subject": "Alkynes",
+    "name": "Oxidative cleavage of internal alkyne",
+    "reagents": "KMnO₄, H₃O⁺",
+    "regio": "Not applicable",
+    "stereo": "Not applicable",
+    "product": "Carboxylic acids",
+    "source": "General chart p. 2"
+  }
+]
