@@ -12,9 +12,12 @@ assert.deepEqual(
   drawingCards.map(card => card.id).sort(),
   catalog.map(reaction => `oc.${reaction.id}.draw-product`).sort()
 );
-for (const card of drawingCards) {
-  for (const side of ["question", "answer"]) {
-    const {src, alt} = card.structures[side];
+for (const card of cards) {
+  if (card.reaction) {
+    assert.ok(card.reaction.reagents && card.reaction.prompt, card.id);
+    assert.ok(card.structures?.question && card.structures?.answer, card.id);
+  }
+  for (const {src, alt} of Object.values(card.structures ?? {})) {
     assert.match(src, /^structures\/[a-z0-9-]+\.svg$/);
     assert.ok(alt, card.id);
     assert.ok(fs.existsSync(new URL("../web/" + src, import.meta.url)), src);

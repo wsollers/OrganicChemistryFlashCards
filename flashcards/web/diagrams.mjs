@@ -32,3 +32,30 @@ export function renderStructure(container, structure) {
   }
   container.hidden = false;
 }
+
+export function renderReaction(container, card, side, math) {
+  const doc = container.ownerDocument;
+  const layout = doc.createElement("div");
+  layout.className = "reaction-schema";
+  const substrate = doc.createElement("div");
+  renderStructure(substrate, card.structures.question);
+  const arrow = doc.createElement("div");
+  arrow.className = "reaction-arrow";
+  const reagents = doc.createElement("div");
+  math(reagents, card.reaction.reagents);
+  const direction = doc.createElement("span");
+  direction.className = "reaction-direction";
+  direction.setAttribute("aria-hidden", "true");
+  arrow.append(reagents, direction);
+  const product = doc.createElement("div");
+  if (side === "answer") {
+    renderStructure(product, card.structures.answer);
+  } else {
+    product.className = "reaction-unknown";
+    product.textContent = "?";
+    product.setAttribute("aria-label", "Product to determine");
+  }
+  layout.append(substrate, arrow, product);
+  container.replaceChildren(layout);
+  container.hidden = false;
+}

@@ -5,7 +5,7 @@
     "stage": 2,
     "topic": "Alkynes",
     "difficulty": "basic",
-    "front": "Alkynes — Double elimination of geminal dihalide: recall reagents.",
+    "front": "This substrate is converted into a terminal alkyne. What are the two reagent steps, in order?",
     "back": "1) excess NaNH₂; 2) H₂O",
     "source": {
       "note": "Chapter 9 #1"
@@ -13,7 +13,13 @@
     "prerequisites": [],
     "tags": [
       "Alkynes"
-    ]
+    ],
+    "structures": {
+      "question": {
+        "src": "structures/generic-geminal.svg",
+        "alt": "R attached to a two-carbon chain with both X labels on the same carbon"
+      }
+    }
   },
   {
     "id": "oc.b01a.product",
@@ -53,7 +59,7 @@
     "stage": 2,
     "topic": "Alkynes",
     "difficulty": "basic",
-    "front": "Alkynes — Double elimination of vicinal dihalide: recall reagents.",
+    "front": "This substrate is converted into a terminal alkyne. What are the two reagent steps, in order?",
     "back": "1) excess NaNH₂; 2) H₂O",
     "source": {
       "note": "Chapter 9 #1"
@@ -61,7 +67,13 @@
     "prerequisites": [],
     "tags": [
       "Alkynes"
-    ]
+    ],
+    "structures": {
+      "question": {
+        "src": "structures/generic-vicinal.svg",
+        "alt": "R attached to a two-carbon chain with one X on each of the two neighboring carbons"
+      }
+    }
   },
   {
     "id": "oc.b01b.product",
@@ -1285,9 +1297,9 @@
     "stage": 2,
     "topic": "Alkynes",
     "difficulty": "applied",
-    "front": "Draw or name the organic product(s) from 1,1-Dibromobutane with 1) excess NaNH₂; 2) H₂O.",
-    "back": "1-Butyne",
-    "explanation": "Double elimination of geminal dihalide.",
+    "front": "Draw or name the product of the generic geminal dihalide shown with excess NaNH₂ followed by H₂O.",
+    "back": "Terminal alkyne, R–C≡C–H.",
+    "explanation": "Two eliminations form the triple bond. The water workup reprotonates the terminal acetylide.",
     "source": {
       "note": "Chapter 9 #1"
     },
@@ -1297,13 +1309,17 @@
     ],
     "structures": {
       "question": {
-        "src": "structures/b01a-substrate.svg",
-        "alt": "1,1-Dibromobutane"
+        "src": "structures/generic-geminal.svg",
+        "alt": "R attached to a two-carbon chain with both X labels on the same carbon"
       },
       "answer": {
-        "src": "structures/b01a-product.svg",
-        "alt": "1-Butyne"
+        "src": "structures/generic-terminal-alkyne.svg",
+        "alt": "R group attached to a carbon–carbon triple bond ending in H"
       }
+    },
+    "reaction": {
+      "prompt": "Draw the organic product(s).",
+      "reagents": "1) excess NaNH₂\n2) H₂O"
     }
   },
   {
@@ -1312,9 +1328,9 @@
     "stage": 2,
     "topic": "Alkynes",
     "difficulty": "applied",
-    "front": "Draw or name the organic product(s) from 1,2-Dibromobutane with 1) excess NaNH₂; 2) H₂O.",
-    "back": "1-Butyne",
-    "explanation": "Double elimination of vicinal dihalide.",
+    "front": "Draw or name the product of the generic vicinal dihalide shown with excess NaNH₂ followed by H₂O.",
+    "back": "Terminal alkyne, R–C≡C–H.",
+    "explanation": "Two eliminations form the triple bond. The water workup reprotonates the terminal acetylide.",
     "source": {
       "note": "Chapter 9 #1"
     },
@@ -1324,13 +1340,17 @@
     ],
     "structures": {
       "question": {
-        "src": "structures/b01b-substrate.svg",
-        "alt": "1,2-Dibromobutane"
+        "src": "structures/generic-vicinal.svg",
+        "alt": "R attached to a two-carbon chain with one X on each of the two neighboring carbons"
       },
       "answer": {
-        "src": "structures/b01a-product.svg",
-        "alt": "1-Butyne"
+        "src": "structures/generic-terminal-alkyne.svg",
+        "alt": "R group attached to a carbon–carbon triple bond ending in H"
       }
+    },
+    "reaction": {
+      "prompt": "Draw the organic product(s).",
+      "reagents": "1) excess NaNH₂\n2) H₂O"
     }
   },
   {
@@ -1358,6 +1378,10 @@
         "src": "structures/b02-product.svg",
         "alt": "2,2-Dibromobutane"
       }
+    },
+    "reaction": {
+      "prompt": "Draw the organic product(s).",
+      "reagents": "Excess HBr"
     }
   },
   {
@@ -1385,6 +1409,10 @@
         "src": "structures/b03-product.svg",
         "alt": "2-Bromobut-1-ene"
       }
+    },
+    "reaction": {
+      "prompt": "Draw the organic product(s).",
+      "reagents": "1 equiv HBr"
     }
   },
   {
@@ -1412,6 +1440,10 @@
         "src": "structures/b04-product.svg",
         "alt": "Butan-2-one"
       }
+    },
+    "reaction": {
+      "prompt": "Draw the final carbonyl product after tautomerization.",
+      "reagents": "HgSO₄, H₂SO₄, H₂O"
     }
   },
   {
@@ -1439,6 +1471,10 @@
         "src": "structures/b05-product.svg",
         "alt": "Butanal"
       }
+    },
+    "reaction": {
+      "prompt": "Draw the final carbonyl product after tautomerization.",
+      "reagents": "1) R₂BH\n2) H₂O₂, NaOH"
     }
   },
   {
@@ -1466,6 +1502,10 @@
         "src": "structures/b06-product.svg",
         "alt": "(E)-1,2-Dibromobut-1-ene as the typical anti-addition product"
       }
+    },
+    "reaction": {
+      "prompt": "Draw the organic product(s).",
+      "reagents": "1 equiv Br₂, CCl₄"
     }
   },
   {
@@ -1493,6 +1533,10 @@
         "src": "structures/b07-product.svg",
         "alt": "1,1,2,2-Tetrabromobutane"
       }
+    },
+    "reaction": {
+      "prompt": "Draw the organic product(s).",
+      "reagents": "Excess Br₂, CCl₄"
     }
   },
   {
@@ -1520,6 +1564,10 @@
         "src": "structures/a14-product.svg",
         "alt": "Propanoic acid and carbon dioxide"
       }
+    },
+    "reaction": {
+      "prompt": "Draw the organic product(s).",
+      "reagents": "1) O₃\n2) H₂O"
     }
   },
   {
@@ -1547,6 +1595,10 @@
         "src": "structures/b09-product.svg",
         "alt": "2-Pentyne"
       }
+    },
+    "reaction": {
+      "prompt": "Draw the organic product(s).",
+      "reagents": "1) NaNH₂\n2) CH₃I"
     }
   },
   {
@@ -1574,6 +1626,10 @@
         "src": "structures/b10-product.svg",
         "alt": "(E)-2-Pentene"
       }
+    },
+    "reaction": {
+      "prompt": "Draw the organic product(s).",
+      "reagents": "Na, NH₃(l)"
     }
   },
   {
@@ -1601,6 +1657,10 @@
         "src": "structures/b11-product.svg",
         "alt": "Pentane"
       }
+    },
+    "reaction": {
+      "prompt": "Draw the organic product(s).",
+      "reagents": "H₂, Pt"
     }
   },
   {
@@ -1628,6 +1688,10 @@
         "src": "structures/b12-product.svg",
         "alt": "(Z)-2-Pentene"
       }
+    },
+    "reaction": {
+      "prompt": "Draw the organic product(s).",
+      "reagents": "H₂, Lindlar catalyst"
     }
   },
   {
@@ -1655,6 +1719,10 @@
         "src": "structures/b13-product.svg",
         "alt": "Acetic acid and propanoic acid"
       }
+    },
+    "reaction": {
+      "prompt": "Draw the organic product(s).",
+      "reagents": "KMnO₄, H₃O⁺"
     }
   },
   {
@@ -1810,5 +1878,315 @@
     "tags": [
       "Alkynes"
     ]
+  },
+  {
+    "id": "oc.notation.x",
+    "type": "notation",
+    "stage": 2,
+    "topic": "Alkynes",
+    "difficulty": "basic",
+    "front": "What does X denote in a generic alkene or alkyne reaction scheme?",
+    "back": "A halogen atom, commonly Cl, Br, or I in these schemes.",
+    "source": {
+      "note": "Chapter 9 reaction summary"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkynes"
+    ]
+  },
+  {
+    "id": "oc.notation.x2",
+    "type": "notation",
+    "stage": 2,
+    "topic": "Alkynes",
+    "difficulty": "basic",
+    "front": "What does X₂ denote above a reaction arrow?",
+    "back": "A diatomic halogen reagent, such as Br₂ or Cl₂.",
+    "source": {
+      "note": "Chapter 9 reaction summary"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkynes"
+    ]
+  },
+  {
+    "id": "oc.notation.hx",
+    "type": "notation",
+    "stage": 2,
+    "topic": "Alkynes",
+    "difficulty": "basic",
+    "front": "What does HX denote above a reaction arrow?",
+    "back": "A hydrogen halide, such as HCl, HBr, or HI.",
+    "source": {
+      "note": "Chapter 9 reaction summary"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkynes"
+    ]
+  },
+  {
+    "id": "oc.notation.r",
+    "type": "notation",
+    "stage": 2,
+    "topic": "Alkynes",
+    "difficulty": "basic",
+    "front": "What does R denote in the structure R–C≡C–H?",
+    "back": "An unspecified organic substituent. In the chart the focus is on the terminal triple bond, so the rest of the molecule is represented by R.",
+    "source": {
+      "note": "Chapter 9 reaction summary"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkynes"
+    ]
+  },
+  {
+    "id": "oc.notation.r-prime",
+    "type": "notation",
+    "stage": 2,
+    "topic": "Alkynes",
+    "difficulty": "basic",
+    "front": "What do R and R′ mean in R–C≡C–R′?",
+    "back": "They label two unspecified organic groups. The prime distinguishes the positions. The groups may be the same or different.",
+    "source": {
+      "note": "Chapter 9 reaction summary"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkynes"
+    ]
+  },
+  {
+    "id": "oc.notation.xs",
+    "type": "notation",
+    "stage": 2,
+    "topic": "Alkynes",
+    "difficulty": "basic",
+    "front": "What does “xs” mean next to a reagent?",
+    "back": "Excess reagent. For example, xs NaNH₂ means excess sodium amide.",
+    "source": {
+      "note": "Chapter 9 reaction summary"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkynes"
+    ]
+  },
+  {
+    "id": "oc.notation.equiv",
+    "type": "notation",
+    "stage": 2,
+    "topic": "Alkynes",
+    "difficulty": "basic",
+    "front": "What does “one equivalent of X₂” mean relative to the alkyne?",
+    "back": "One mole of X₂ per mole of alkyne.",
+    "source": {
+      "note": "Chapter 9 reaction summary"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkynes"
+    ]
+  },
+  {
+    "id": "oc.vicinal.draw",
+    "type": "vocabulary",
+    "stage": 2,
+    "topic": "Alkynes",
+    "difficulty": "basic",
+    "front": "Draw a generic vicinal dihalide.",
+    "back": "The halogens are on adjacent carbons.",
+    "source": {
+      "note": "Chapter 9 reaction summary"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkynes"
+    ],
+    "structures": {
+      "answer": {
+        "src": "structures/generic-vicinal.svg",
+        "alt": "R attached to a two-carbon chain with one X on each of the two neighboring carbons"
+      }
+    }
+  },
+  {
+    "id": "oc.vicinal.identify",
+    "type": "vocabulary",
+    "stage": 2,
+    "topic": "Alkynes",
+    "difficulty": "basic",
+    "front": "Name the structural class shown.",
+    "back": "Vicinal dihalide. The halogens are on adjacent carbons.",
+    "source": {
+      "note": "Chapter 9 reaction summary"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkynes"
+    ],
+    "structures": {
+      "question": {
+        "src": "structures/generic-vicinal.svg",
+        "alt": "R attached to a two-carbon chain with one X on each of the two neighboring carbons"
+      }
+    }
+  },
+  {
+    "id": "oc.geminal.draw",
+    "type": "vocabulary",
+    "stage": 2,
+    "topic": "Alkynes",
+    "difficulty": "basic",
+    "front": "Draw a generic geminal dihalide.",
+    "back": "Both halogens are on the same carbon.",
+    "source": {
+      "note": "Chapter 9 reaction summary"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkynes"
+    ],
+    "structures": {
+      "answer": {
+        "src": "structures/generic-geminal.svg",
+        "alt": "R attached to a two-carbon chain with both X labels on the same carbon"
+      }
+    }
+  },
+  {
+    "id": "oc.geminal.identify",
+    "type": "vocabulary",
+    "stage": 2,
+    "topic": "Alkynes",
+    "difficulty": "basic",
+    "front": "Name the structural class shown.",
+    "back": "Geminal dihalide. Both halogens are on the same carbon.",
+    "source": {
+      "note": "Chapter 9 reaction summary"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkynes"
+    ],
+    "structures": {
+      "question": {
+        "src": "structures/generic-geminal.svg",
+        "alt": "R attached to a two-carbon chain with both X labels on the same carbon"
+      }
+    }
+  },
+  {
+    "id": "oc.terminal-alkyne.draw",
+    "type": "vocabulary",
+    "stage": 2,
+    "topic": "Alkynes",
+    "difficulty": "basic",
+    "front": "Draw a generic terminal alkyne.",
+    "back": "One of the triple-bond carbons is bonded to hydrogen.",
+    "source": {
+      "note": "Chapter 9 reaction summary"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkynes"
+    ],
+    "structures": {
+      "answer": {
+        "src": "structures/generic-terminal-alkyne.svg",
+        "alt": "R group attached to a carbon–carbon triple bond ending in H"
+      }
+    }
+  },
+  {
+    "id": "oc.terminal-alkyne.identify",
+    "type": "vocabulary",
+    "stage": 2,
+    "topic": "Alkynes",
+    "difficulty": "basic",
+    "front": "Name the structural class shown.",
+    "back": "Terminal alkyne. One of the triple-bond carbons is bonded to hydrogen.",
+    "source": {
+      "note": "Chapter 9 reaction summary"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkynes"
+    ],
+    "structures": {
+      "question": {
+        "src": "structures/generic-terminal-alkyne.svg",
+        "alt": "R group attached to a carbon–carbon triple bond ending in H"
+      }
+    }
+  },
+  {
+    "id": "oc.vicinal.bond",
+    "type": "property",
+    "stage": 2,
+    "topic": "Alkynes",
+    "difficulty": "basic",
+    "front": "Which two carbons form the triple bond after double elimination of the vicinal dihalide shown?",
+    "back": "The adjacent carbons that each originally carried X.",
+    "source": {
+      "note": "Chapter 9 reaction summary"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkynes"
+    ],
+    "structures": {
+      "question": {
+        "src": "structures/generic-vicinal.svg",
+        "alt": "R attached to a two-carbon chain with one X on each of the two neighboring carbons"
+      }
+    }
+  },
+  {
+    "id": "oc.vicinal.workup",
+    "type": "property",
+    "stage": 2,
+    "topic": "Alkynes",
+    "difficulty": "basic",
+    "front": "Why is water added after excess sodium amide in this terminal alkyne synthesis?",
+    "back": "Water protonates the terminal acetylide that remains after treatment with excess base.",
+    "source": {
+      "note": "Chapter 9 reaction summary"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkynes"
+    ],
+    "structures": {
+      "question": {
+        "src": "structures/generic-vicinal.svg",
+        "alt": "R attached to a two-carbon chain with one X on each of the two neighboring carbons"
+      }
+    }
+  },
+  {
+    "id": "oc.vicinal.intermediate",
+    "type": "property",
+    "stage": 2,
+    "topic": "Alkynes",
+    "difficulty": "basic",
+    "front": "After the first elimination of HX, what type of intermediate remains?",
+    "back": "A vinyl halide. The remaining X is bonded to an alkene carbon.",
+    "source": {
+      "note": "Chapter 9 reaction summary"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkynes"
+    ],
+    "structures": {
+      "question": {
+        "src": "structures/generic-vicinal.svg",
+        "alt": "R attached to a two-carbon chain with one X on each of the two neighboring carbons"
+      }
+    }
   }
 ]

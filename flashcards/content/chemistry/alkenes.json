@@ -1608,6 +1608,10 @@
         "src": "structures/a01-product.svg",
         "alt": "1-Bromo-1-methylcyclohexane"
       }
+    },
+    "reaction": {
+      "prompt": "Draw the organic product(s).",
+      "reagents": "HBr (no peroxide)"
     }
   },
   {
@@ -1635,6 +1639,10 @@
         "src": "structures/a02-product.svg",
         "alt": "1-Bromo-2-methylcyclohexane"
       }
+    },
+    "reaction": {
+      "prompt": "Draw the connectivity of the organic product.",
+      "reagents": "HBr, ROOR"
     }
   },
   {
@@ -1662,6 +1670,10 @@
         "src": "structures/a03a-product.svg",
         "alt": "1-Methylcyclohexan-1-ol"
       }
+    },
+    "reaction": {
+      "prompt": "Draw the organic product(s).",
+      "reagents": "H₃O⁺"
     }
   },
   {
@@ -1689,6 +1701,10 @@
         "src": "structures/a03a-product.svg",
         "alt": "1-Methylcyclohexan-1-ol"
       }
+    },
+    "reaction": {
+      "prompt": "Draw the organic product(s).",
+      "reagents": "1) Hg(OAc)₂, H₂O\n2) NaBH₄"
     }
   },
   {
@@ -1717,6 +1733,10 @@
         "alt": "trans-2-Methylcyclohexan-1-ol, both enantiomers",
         "caption": "One enantiomer shown. Include its mirror image."
       }
+    },
+    "reaction": {
+      "prompt": "Draw the organic product(s).",
+      "reagents": "1) BH₃·THF\n2) H₂O₂, NaOH"
     }
   },
   {
@@ -1744,6 +1764,10 @@
         "src": "structures/a05-product.svg",
         "alt": "Methylcyclohexane"
       }
+    },
+    "reaction": {
+      "prompt": "Draw the organic product(s).",
+      "reagents": "H₂, Pt"
     }
   },
   {
@@ -1772,6 +1796,10 @@
         "alt": "trans-1,2-Dibromo-1-methylcyclohexane, both enantiomers",
         "caption": "One enantiomer shown. Include its mirror image."
       }
+    },
+    "reaction": {
+      "prompt": "Draw the organic product(s).",
+      "reagents": "Br₂"
     }
   },
   {
@@ -1800,6 +1828,10 @@
         "alt": "trans-2-Bromo-1-methylcyclohexan-1-ol, both enantiomers",
         "caption": "One enantiomer shown. Include its mirror image."
       }
+    },
+    "reaction": {
+      "prompt": "Draw the organic product(s).",
+      "reagents": "Br₂, H₂O"
     }
   },
   {
@@ -1828,6 +1860,10 @@
         "alt": "trans-1-Methylcyclohexane-1,2-diol, both enantiomers",
         "caption": "One enantiomer shown. Include its mirror image."
       }
+    },
+    "reaction": {
+      "prompt": "Draw the organic product(s).",
+      "reagents": "1) RCO₃H\n2) H₃O⁺"
     }
   },
   {
@@ -1856,6 +1892,10 @@
         "alt": "cis-1-Methylcyclohexane-1,2-diol, both enantiomers",
         "caption": "One enantiomer shown. Include its mirror image."
       }
+    },
+    "reaction": {
+      "prompt": "Draw the organic product(s).",
+      "reagents": "1) OsO₄\n2) NaHSO₃, H₂O"
     }
   },
   {
@@ -1884,6 +1924,10 @@
         "alt": "cis-1-Methylcyclohexane-1,2-diol, both enantiomers",
         "caption": "One enantiomer shown. Include its mirror image."
       }
+    },
+    "reaction": {
+      "prompt": "Draw the organic product(s).",
+      "reagents": "KMnO₄, NaOH, cold"
     }
   },
   {
@@ -1911,6 +1955,10 @@
         "src": "structures/a10-product.svg",
         "alt": "6-Oxoheptanal"
       }
+    },
+    "reaction": {
+      "prompt": "Draw the organic product(s).",
+      "reagents": "1) O₃\n2) DMS"
     }
   },
   {
@@ -1938,6 +1986,10 @@
         "src": "structures/a11-product.svg",
         "alt": "7,7-Dichlorobicyclo[4.1.0]heptane"
       }
+    },
+    "reaction": {
+      "prompt": "Draw the organic product(s).",
+      "reagents": "CHCl₃, KOH"
     }
   },
   {
@@ -1965,6 +2017,10 @@
         "src": "structures/a12-product.svg",
         "alt": "Bicyclo[4.1.0]heptane"
       }
+    },
+    "reaction": {
+      "prompt": "Draw the organic product(s).",
+      "reagents": "CH₂I₂, Zn(Cu), ether"
     }
   },
   {
@@ -1992,6 +2048,10 @@
         "src": "structures/a13-product.svg",
         "alt": "Propanal and formaldehyde"
       }
+    },
+    "reaction": {
+      "prompt": "Draw the organic product(s).",
+      "reagents": "1) O₃\n2) Zn/H₃O⁺"
     }
   },
   {
@@ -2019,6 +2079,10 @@
         "src": "structures/a14-product.svg",
         "alt": "Propanoic acid and carbon dioxide"
       }
+    },
+    "reaction": {
+      "prompt": "Draw the organic product(s).",
+      "reagents": "KMnO₄, H₃O⁺"
     }
   },
   {
@@ -2132,5 +2196,74 @@
     "tags": [
       "Alkenes"
     ]
+  },
+  {
+    "id": "oc.property.syn",
+    "type": "property",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "basic",
+    "front": "For the illustrated diol, are the two OH groups on the same or opposite faces of the ring? Is the addition syn or anti?",
+    "back": "Same face (cis diol). The addition is syn.",
+    "source": {
+      "note": "Chapter 8 #9"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ],
+    "structures": {
+      "question": {
+        "src": "structures/a09a-product.svg",
+        "alt": "Skeletal product with wedges and dashes indicating the relative orientation of substituents",
+        "caption": "One enantiomer shown. Include its mirror image."
+      }
+    }
+  },
+  {
+    "id": "oc.property.anti",
+    "type": "property",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "basic",
+    "front": "For the illustrated diol, are the two OH groups on the same or opposite faces of the ring? Is the net addition syn or anti?",
+    "back": "Opposite faces (trans diol). The net addition is anti.",
+    "source": {
+      "note": "Chapter 8 #8"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ],
+    "structures": {
+      "question": {
+        "src": "structures/a08-product.svg",
+        "alt": "Skeletal product with wedges and dashes indicating the relative orientation of substituents",
+        "caption": "One enantiomer shown. Include its mirror image."
+      }
+    }
+  },
+  {
+    "id": "oc.property.halohydrin",
+    "type": "property",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "basic",
+    "front": "Which original alkene carbon bears OH in this halohydrin, and how is OH oriented relative to Br?",
+    "back": "OH is on the more substituted carbon, the one bearing methyl. OH and Br are on opposite faces (anti addition).",
+    "source": {
+      "note": "Chapter 8 #7"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ],
+    "structures": {
+      "question": {
+        "src": "structures/a07-product.svg",
+        "alt": "Skeletal product with wedges and dashes indicating the relative orientation of substituents",
+        "caption": "One enantiomer shown. Include its mirror image."
+      }
+    }
   }
 ]

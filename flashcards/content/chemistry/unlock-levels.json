@@ -131,7 +131,10 @@
         "oc.alkenes.compare.diol-comparison",
         "oc.alkenes.compare.cleavage-substitution",
         "oc.alkenes.compare.terminal-cleavage",
-        "oc.alkenes.compare.carbene-comparison"
+        "oc.alkenes.compare.carbene-comparison",
+        "oc.property.syn",
+        "oc.property.anti",
+        "oc.property.halohydrin"
       ]
     },
     {
@@ -238,7 +241,23 @@
         "oc.alkynes.compare.electrophile-limit",
         "oc.alkynes.compare.metal-variants",
         "oc.alkynes.compare.three-reductions",
-        "oc.alkynes.compare.double-elimination"
+        "oc.alkynes.compare.double-elimination",
+        "oc.notation.x",
+        "oc.notation.x2",
+        "oc.notation.hx",
+        "oc.notation.r",
+        "oc.notation.r-prime",
+        "oc.notation.xs",
+        "oc.notation.equiv",
+        "oc.vicinal.draw",
+        "oc.vicinal.identify",
+        "oc.geminal.draw",
+        "oc.geminal.identify",
+        "oc.terminal-alkyne.draw",
+        "oc.terminal-alkyne.identify",
+        "oc.vicinal.bond",
+        "oc.vicinal.workup",
+        "oc.vicinal.intermediate"
       ]
     }
   ]

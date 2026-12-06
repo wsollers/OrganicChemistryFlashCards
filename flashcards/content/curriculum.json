@@ -147,6 +147,16 @@
             "oc.alkenes.compare.carbene-comparison"
           ],
           "future": false
+        },
+        {
+          "id": "alkenes-reaction-properties",
+          "title": "Reaction properties",
+          "card_ids": [
+            "oc.property.syn",
+            "oc.property.anti",
+            "oc.property.halohydrin"
+          ],
+          "future": false
         }
       ]
     },
@@ -272,6 +282,43 @@
             "oc.alkynes.compare.metal-variants",
             "oc.alkynes.compare.three-reductions",
             "oc.alkynes.compare.double-elimination"
+          ],
+          "future": false
+        },
+        {
+          "id": "alkynes-reaction-notation",
+          "title": "Reaction notation",
+          "card_ids": [
+            "oc.notation.x",
+            "oc.notation.x2",
+            "oc.notation.hx",
+            "oc.notation.r",
+            "oc.notation.r-prime",
+            "oc.notation.xs",
+            "oc.notation.equiv"
+          ],
+          "future": false
+        },
+        {
+          "id": "alkynes-structure-and-name",
+          "title": "Structure and name",
+          "card_ids": [
+            "oc.vicinal.draw",
+            "oc.vicinal.identify",
+            "oc.geminal.draw",
+            "oc.geminal.identify",
+            "oc.terminal-alkyne.draw",
+            "oc.terminal-alkyne.identify"
+          ],
+          "future": false
+        },
+        {
+          "id": "alkynes-reaction-properties",
+          "title": "Reaction properties",
+          "card_ids": [
+            "oc.vicinal.bond",
+            "oc.vicinal.workup",
+            "oc.vicinal.intermediate"
           ],
           "future": false
         }

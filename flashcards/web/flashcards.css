@@ -93,3 +93,51 @@
 .stats span,.card-info,.hint,#study-status{font-size:.875rem}
 .flashcard:focus-visible,.card-link:focus-visible,.topic-study:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
 @media(max-width:999px){.study-layout{grid-template-columns:1fr}.study-sidebar{position:static;max-height:none;overflow:visible}.study-menu{padding:16px}.study-menu>summary{min-height:44px;display:list-item;padding:10px 0}.study-menu[open] .settings-area{max-height:65vh;overflow:auto;padding:3px 5px 8px 0}.card-info{flex-wrap:wrap}}
+
+.card-diagram:has(.reaction-schema) { max-width: none; }
+.reaction-schema {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(110px, .9fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 12px;
+}
+.reaction-schema > div { min-width: 0; }
+.reaction-arrow {
+  text-align: center;
+  white-space: pre-line;
+  overflow-wrap: anywhere;
+  color: var(--accent);
+  font-weight: 600;
+}
+.reaction-direction {
+  display: block;
+  position: relative;
+  border-top: 2px solid currentColor;
+  margin: 10px 5px;
+}
+.reaction-direction::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  top: -6px;
+  border-block: 5px solid transparent;
+  border-left: 10px solid currentColor;
+}
+.reaction-unknown {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 400 / 180;
+  border: 1px dashed var(--line);
+  border-radius: 8px;
+  font-size: 1.8rem;
+  color: var(--muted);
+}
+@media (max-width: 560px) {
+  .reaction-schema { grid-template-columns: minmax(0, 1fr); justify-items: center; }
+  .reaction-schema > div { width: min(100%, 240px); }
+  .reaction-direction {
+    width: 24px;
+    margin: 15px auto 7px;
+    transform: rotate(90deg);
+  }
+}

@@ -1,7 +1,7 @@
 import {schedule, selectCards, stats, levelCardIds} from "./scheduler.mjs";
 import {setupResponse} from "./response.mjs";
 import {indexCurriculum, buildCurriculum} from "./curriculum.mjs";
-import {renderDiagram, renderStructure} from "./diagrams.mjs";
+import {renderDiagram, renderStructure, renderReaction} from "./diagrams.mjs";
 
 const $ = id => document.getElementById(id);
 const response = setupResponse(document, window);
@@ -235,7 +235,9 @@ function showAnswer() {
   state.flipped = true;
   $("answer-section").hidden = false;
   math($("card-back"), state.current.back);
-  if (state.current.structures?.answer) {
+  if (state.current.reaction) {
+    renderReaction($("answer-diagram"), state.current, "answer", math);
+  } else if (state.current.structures?.answer) {
     renderStructure($("answer-diagram"), state.current.structures.answer);
   } else {
     renderDiagram($("answer-diagram"), state.current.answerDiagram ? {diagram: state.current.answerDiagram} : null);
@@ -298,8 +300,10 @@ function render() {
   $("response-workspace").hidden = $("mode").value === "browse";
   $("submit-answer").hidden = $("mode").value === "browse";
   const title = state.current ? state.current.front : "No cards in this selection.";
-  math($("card-front"), title);
-  if (state.current?.structures?.question) {
+  math($("card-front"), state.current?.reaction?.prompt || title);
+  if (state.current?.reaction) {
+    renderReaction($("card-diagram"), state.current, "question", math);
+  } else if (state.current?.structures?.question) {
     renderStructure($("card-diagram"), state.current.structures.question);
   } else {
     renderDiagram($("card-diagram"), state.current);

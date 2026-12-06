@@ -128,7 +128,10 @@
         "oc.alkenes.compare.diol-comparison",
         "oc.alkenes.compare.cleavage-substitution",
         "oc.alkenes.compare.terminal-cleavage",
-        "oc.alkenes.compare.carbene-comparison"
+        "oc.alkenes.compare.carbene-comparison",
+        "oc.property.syn",
+        "oc.property.anti",
+        "oc.property.halohydrin"
       ]
     },
     {
@@ -235,7 +238,23 @@
         "oc.alkynes.compare.electrophile-limit",
         "oc.alkynes.compare.metal-variants",
         "oc.alkynes.compare.three-reductions",
-        "oc.alkynes.compare.double-elimination"
+        "oc.alkynes.compare.double-elimination",
+        "oc.notation.x",
+        "oc.notation.x2",
+        "oc.notation.hx",
+        "oc.notation.r",
+        "oc.notation.r-prime",
+        "oc.notation.xs",
+        "oc.notation.equiv",
+        "oc.vicinal.draw",
+        "oc.vicinal.identify",
+        "oc.geminal.draw",
+        "oc.geminal.identify",
+        "oc.terminal-alkyne.draw",
+        "oc.terminal-alkyne.identify",
+        "oc.vicinal.bond",
+        "oc.vicinal.workup",
+        "oc.vicinal.intermediate"
       ]
     }
   ],
@@ -851,6 +870,21 @@
       "type": "comparison"
     },
     {
+      "id": "oc.property.syn",
+      "stage": 1,
+      "type": "property"
+    },
+    {
+      "id": "oc.property.anti",
+      "stage": 1,
+      "type": "property"
+    },
+    {
+      "id": "oc.property.halohydrin",
+      "stage": 1,
+      "type": "property"
+    },
+    {
       "id": "oc.b01a.reagents",
       "stage": 2,
       "type": "concept"
@@ -1349,6 +1383,86 @@
       "id": "oc.alkynes.compare.double-elimination",
       "stage": 2,
       "type": "comparison"
+    },
+    {
+      "id": "oc.notation.x",
+      "stage": 2,
+      "type": "notation"
+    },
+    {
+      "id": "oc.notation.x2",
+      "stage": 2,
+      "type": "notation"
+    },
+    {
+      "id": "oc.notation.hx",
+      "stage": 2,
+      "type": "notation"
+    },
+    {
+      "id": "oc.notation.r",
+      "stage": 2,
+      "type": "notation"
+    },
+    {
+      "id": "oc.notation.r-prime",
+      "stage": 2,
+      "type": "notation"
+    },
+    {
+      "id": "oc.notation.xs",
+      "stage": 2,
+      "type": "notation"
+    },
+    {
+      "id": "oc.notation.equiv",
+      "stage": 2,
+      "type": "notation"
+    },
+    {
+      "id": "oc.vicinal.draw",
+      "stage": 2,
+      "type": "vocabulary"
+    },
+    {
+      "id": "oc.vicinal.identify",
+      "stage": 2,
+      "type": "vocabulary"
+    },
+    {
+      "id": "oc.geminal.draw",
+      "stage": 2,
+      "type": "vocabulary"
+    },
+    {
+      "id": "oc.geminal.identify",
+      "stage": 2,
+      "type": "vocabulary"
+    },
+    {
+      "id": "oc.terminal-alkyne.draw",
+      "stage": 2,
+      "type": "vocabulary"
+    },
+    {
+      "id": "oc.terminal-alkyne.identify",
+      "stage": 2,
+      "type": "vocabulary"
+    },
+    {
+      "id": "oc.vicinal.bond",
+      "stage": 2,
+      "type": "property"
+    },
+    {
+      "id": "oc.vicinal.workup",
+      "stage": 2,
+      "type": "property"
+    },
+    {
+      "id": "oc.vicinal.intermediate",
+      "stage": 2,
+      "type": "property"
     }
   ]
 }
