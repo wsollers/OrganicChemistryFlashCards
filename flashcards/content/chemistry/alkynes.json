@@ -1,0 +1,1282 @@
+[
+  {
+    "id": "oc.b01a.reagents",
+    "type": "concept",
+    "stage": 2,
+    "topic": "Alkynes",
+    "difficulty": "basic",
+    "front": "Alkynes — Double elimination of geminal dihalide: recall reagents.",
+    "back": "1) excess NaNH₂; 2) H₂O",
+    "source": {
+      "note": "Chapter 9 #1"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkynes"
+    ]
+  },
+  {
+    "id": "oc.b01a.product",
+    "type": "concept",
+    "stage": 2,
+    "topic": "Alkynes",
+    "difficulty": "basic",
+    "front": "Alkynes — Double elimination of geminal dihalide: recall product class.",
+    "back": "Alkyne",
+    "source": {
+      "note": "Chapter 9 #1"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkynes"
+    ]
+  },
+  {
+    "id": "oc.b01a.master",
+    "type": "concept",
+    "stage": 2,
+    "topic": "Alkynes",
+    "difficulty": "basic",
+    "front": "Alkynes — Double elimination of geminal dihalide: recall reagents, product and applicable selectivity.",
+    "back": "1) excess NaNH₂; 2) H₂O\nAlkyne",
+    "source": {
+      "note": "Chapter 9 #1"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkynes"
+    ]
+  },
+  {
+    "id": "oc.b01b.reagents",
+    "type": "concept",
+    "stage": 2,
+    "topic": "Alkynes",
+    "difficulty": "basic",
+    "front": "Alkynes — Double elimination of vicinal dihalide: recall reagents.",
+    "back": "1) excess NaNH₂; 2) H₂O",
+    "source": {
+      "note": "Chapter 9 #1"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkynes"
+    ]
+  },
+  {
+    "id": "oc.b01b.product",
+    "type": "concept",
+    "stage": 2,
+    "topic": "Alkynes",
+    "difficulty": "basic",
+    "front": "Alkynes — Double elimination of vicinal dihalide: recall product class.",
+    "back": "Alkyne",
+    "source": {
+      "note": "Chapter 9 #1"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkynes"
+    ]
+  },
+  {
+    "id": "oc.b01b.master",
+    "type": "concept",
+    "stage": 2,
+    "topic": "Alkynes",
+    "difficulty": "basic",
+    "front": "Alkynes — Double elimination of vicinal dihalide: recall reagents, product and applicable selectivity.",
+    "back": "1) excess NaNH₂; 2) H₂O\nAlkyne",
+    "source": {
+      "note": "Chapter 9 #1"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkynes"
+    ]
+  },
+  {
+    "id": "oc.b02.reagents",
+    "type": "concept",
+    "stage": 2,
+    "topic": "Alkynes",
+    "difficulty": "basic",
+    "front": "Alkynes — Hydrohalogenation (double addition): recall reagents.",
+    "back": "Excess HX",
+    "source": {
+      "note": "Chapter 9 #2"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkynes"
+    ]
+  },
+  {
+    "id": "oc.b02.regio",
+    "type": "concept",
+    "stage": 2,
+    "topic": "Alkynes",
+    "difficulty": "basic",
+    "front": "Alkynes — Hydrohalogenation (double addition): recall regioselectivity.",
+    "back": "Markovnikov",
+    "source": {
+      "note": "Chapter 9 #2"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkynes"
+    ]
+  },
+  {
+    "id": "oc.b02.product",
+    "type": "concept",
+    "stage": 2,
+    "topic": "Alkynes",
+    "difficulty": "basic",
+    "front": "Alkynes — Hydrohalogenation (double addition): recall product class.",
+    "back": "Geminal dihalide",
+    "source": {
+      "note": "Chapter 9 #2"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkynes"
+    ]
+  },
+  {
+    "id": "oc.b02.master",
+    "type": "concept",
+    "stage": 2,
+    "topic": "Alkynes",
+    "difficulty": "basic",
+    "front": "Alkynes — Hydrohalogenation (double addition): recall reagents, product and applicable selectivity.",
+    "back": "Excess HX\nGeminal dihalide\nMarkovnikov",
+    "source": {
+      "note": "Chapter 9 #2"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkynes"
+    ]
+  },
+  {
+    "id": "oc.b03.reagents",
+    "type": "concept",
+    "stage": 2,
+    "topic": "Alkynes",
+    "difficulty": "basic",
+    "front": "Alkynes — Hydrohalogenation (single addition): recall reagents.",
+    "back": "One equivalent HX",
+    "source": {
+      "note": "Chapter 9 #3"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkynes"
+    ]
+  },
+  {
+    "id": "oc.b03.regio",
+    "type": "concept",
+    "stage": 2,
+    "topic": "Alkynes",
+    "difficulty": "basic",
+    "front": "Alkynes — Hydrohalogenation (single addition): recall regioselectivity.",
+    "back": "Markovnikov",
+    "source": {
+      "note": "Chapter 9 #3"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkynes"
+    ]
+  },
+  {
+    "id": "oc.b03.product",
+    "type": "concept",
+    "stage": 2,
+    "topic": "Alkynes",
+    "difficulty": "basic",
+    "front": "Alkynes — Hydrohalogenation (single addition): recall product class.",
+    "back": "Vinyl halide",
+    "source": {
+      "note": "Chapter 9 #3"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkynes"
+    ]
+  },
+  {
+    "id": "oc.b03.master",
+    "type": "concept",
+    "stage": 2,
+    "topic": "Alkynes",
+    "difficulty": "basic",
+    "front": "Alkynes — Hydrohalogenation (single addition): recall reagents, product and applicable selectivity.",
+    "back": "One equivalent HX\nVinyl halide\nMarkovnikov",
+    "source": {
+      "note": "Chapter 9 #3"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkynes"
+    ]
+  },
+  {
+    "id": "oc.b04.reagents",
+    "type": "concept",
+    "stage": 2,
+    "topic": "Alkynes",
+    "difficulty": "basic",
+    "front": "Alkynes — Mercury-catalyzed hydration: recall reagents.",
+    "back": "HgSO₄, H₂SO₄, H₂O",
+    "source": {
+      "note": "Chapter 9 #4"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkynes"
+    ]
+  },
+  {
+    "id": "oc.b04.regio",
+    "type": "concept",
+    "stage": 2,
+    "topic": "Alkynes",
+    "difficulty": "basic",
+    "front": "Alkynes — Mercury-catalyzed hydration: recall regioselectivity.",
+    "back": "Markovnikov",
+    "source": {
+      "note": "Chapter 9 #4"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkynes"
+    ]
+  },
+  {
+    "id": "oc.b04.product",
+    "type": "concept",
+    "stage": 2,
+    "topic": "Alkynes",
+    "difficulty": "basic",
+    "front": "Alkynes — Mercury-catalyzed hydration: recall product class.",
+    "back": "Ketone (terminal alkyne shown)",
+    "source": {
+      "note": "Chapter 9 #4"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkynes"
+    ]
+  },
+  {
+    "id": "oc.b04.master",
+    "type": "concept",
+    "stage": 2,
+    "topic": "Alkynes",
+    "difficulty": "basic",
+    "front": "Alkynes — Mercury-catalyzed hydration: recall reagents, product and applicable selectivity.",
+    "back": "HgSO₄, H₂SO₄, H₂O\nKetone (terminal alkyne shown)\nMarkovnikov",
+    "source": {
+      "note": "Chapter 9 #4"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkynes"
+    ]
+  },
+  {
+    "id": "oc.b05.reagents",
+    "type": "concept",
+    "stage": 2,
+    "topic": "Alkynes",
+    "difficulty": "basic",
+    "front": "Alkynes — Hydroboration–oxidation: recall reagents.",
+    "back": "1) R₂BH; 2) H₂O₂, NaOH",
+    "source": {
+      "note": "Chapter 9 #5"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkynes"
+    ]
+  },
+  {
+    "id": "oc.b05.regio",
+    "type": "concept",
+    "stage": 2,
+    "topic": "Alkynes",
+    "difficulty": "basic",
+    "front": "Alkynes — Hydroboration–oxidation: recall regioselectivity.",
+    "back": "Anti-Markovnikov",
+    "source": {
+      "note": "Chapter 9 #5"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkynes"
+    ]
+  },
+  {
+    "id": "oc.b05.product",
+    "type": "concept",
+    "stage": 2,
+    "topic": "Alkynes",
+    "difficulty": "basic",
+    "front": "Alkynes — Hydroboration–oxidation: recall product class.",
+    "back": "Aldehyde (terminal alkyne shown)",
+    "source": {
+      "note": "Chapter 9 #5"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkynes"
+    ]
+  },
+  {
+    "id": "oc.b05.master",
+    "type": "concept",
+    "stage": 2,
+    "topic": "Alkynes",
+    "difficulty": "basic",
+    "front": "Alkynes — Hydroboration–oxidation: recall reagents, product and applicable selectivity.",
+    "back": "1) R₂BH; 2) H₂O₂, NaOH\nAldehyde (terminal alkyne shown)\nAnti-Markovnikov",
+    "source": {
+      "note": "Chapter 9 #5"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkynes"
+    ]
+  },
+  {
+    "id": "oc.b06.reagents",
+    "type": "concept",
+    "stage": 2,
+    "topic": "Alkynes",
+    "difficulty": "basic",
+    "front": "Alkynes — Halogenation (single addition): recall reagents.",
+    "back": "One equivalent X₂, CCl₄",
+    "source": {
+      "note": "Chapter 9 #6"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkynes"
+    ]
+  },
+  {
+    "id": "oc.b06.stereo",
+    "type": "concept",
+    "stage": 2,
+    "topic": "Alkynes",
+    "difficulty": "basic",
+    "front": "Alkynes — Halogenation (single addition): recall stereochemistry.",
+    "back": "Anti (typically)",
+    "source": {
+      "note": "Chapter 9 #6"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkynes"
+    ]
+  },
+  {
+    "id": "oc.b06.product",
+    "type": "concept",
+    "stage": 2,
+    "topic": "Alkynes",
+    "difficulty": "basic",
+    "front": "Alkynes — Halogenation (single addition): recall product class.",
+    "back": "Vicinal dihaloalkene",
+    "source": {
+      "note": "Chapter 9 #6"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkynes"
+    ]
+  },
+  {
+    "id": "oc.b06.master",
+    "type": "concept",
+    "stage": 2,
+    "topic": "Alkynes",
+    "difficulty": "basic",
+    "front": "Alkynes — Halogenation (single addition): recall reagents, product and applicable selectivity.",
+    "back": "One equivalent X₂, CCl₄\nVicinal dihaloalkene\nNot applicable\nAnti (typically)",
+    "source": {
+      "note": "Chapter 9 #6"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkynes"
+    ]
+  },
+  {
+    "id": "oc.b07.reagents",
+    "type": "concept",
+    "stage": 2,
+    "topic": "Alkynes",
+    "difficulty": "basic",
+    "front": "Alkynes — Halogenation (double addition): recall reagents.",
+    "back": "Excess X₂, CCl₄",
+    "source": {
+      "note": "Chapter 9 #7"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkynes"
+    ]
+  },
+  {
+    "id": "oc.b07.product",
+    "type": "concept",
+    "stage": 2,
+    "topic": "Alkynes",
+    "difficulty": "basic",
+    "front": "Alkynes — Halogenation (double addition): recall product class.",
+    "back": "Tetrahaloalkane",
+    "source": {
+      "note": "Chapter 9 #7"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkynes"
+    ]
+  },
+  {
+    "id": "oc.b07.master",
+    "type": "concept",
+    "stage": 2,
+    "topic": "Alkynes",
+    "difficulty": "basic",
+    "front": "Alkynes — Halogenation (double addition): recall reagents, product and applicable selectivity.",
+    "back": "Excess X₂, CCl₄\nTetrahaloalkane\nNot applicable",
+    "source": {
+      "note": "Chapter 9 #7"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkynes"
+    ]
+  },
+  {
+    "id": "oc.b08.reagents",
+    "type": "concept",
+    "stage": 2,
+    "topic": "Alkynes",
+    "difficulty": "basic",
+    "front": "Alkynes — Ozonolysis: recall reagents.",
+    "back": "1) O₃; 2) H₂O",
+    "source": {
+      "note": "Chapter 9 #8"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkynes"
+    ]
+  },
+  {
+    "id": "oc.b08.product",
+    "type": "concept",
+    "stage": 2,
+    "topic": "Alkynes",
+    "difficulty": "basic",
+    "front": "Alkynes — Ozonolysis: recall product class.",
+    "back": "Carboxylic acid + CO₂ for terminal alkyne",
+    "source": {
+      "note": "Chapter 9 #8"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkynes"
+    ]
+  },
+  {
+    "id": "oc.b08.master",
+    "type": "concept",
+    "stage": 2,
+    "topic": "Alkynes",
+    "difficulty": "basic",
+    "front": "Alkynes — Ozonolysis: recall reagents, product and applicable selectivity.",
+    "back": "1) O₃; 2) H₂O\nCarboxylic acid + CO₂ for terminal alkyne\nNot applicable\nNot applicable",
+    "source": {
+      "note": "Chapter 9 #8"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkynes"
+    ]
+  },
+  {
+    "id": "oc.b09.reagents",
+    "type": "concept",
+    "stage": 2,
+    "topic": "Alkynes",
+    "difficulty": "basic",
+    "front": "Alkynes — Terminal alkyne alkylation: recall reagents.",
+    "back": "1) NaNH₂; 2) RX",
+    "source": {
+      "note": "Chapter 9 #9"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkynes"
+    ]
+  },
+  {
+    "id": "oc.b09.product",
+    "type": "concept",
+    "stage": 2,
+    "topic": "Alkynes",
+    "difficulty": "basic",
+    "front": "Alkynes — Terminal alkyne alkylation: recall product class.",
+    "back": "Carbon-chain-extended alkyne",
+    "source": {
+      "note": "Chapter 9 #9"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkynes"
+    ]
+  },
+  {
+    "id": "oc.b09.master",
+    "type": "concept",
+    "stage": 2,
+    "topic": "Alkynes",
+    "difficulty": "basic",
+    "front": "Alkynes — Terminal alkyne alkylation: recall reagents, product and applicable selectivity.",
+    "back": "1) NaNH₂; 2) RX\nCarbon-chain-extended alkyne",
+    "source": {
+      "note": "Chapter 9 #9"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkynes"
+    ]
+  },
+  {
+    "id": "oc.b10.reagents",
+    "type": "concept",
+    "stage": 2,
+    "topic": "Alkynes",
+    "difficulty": "basic",
+    "front": "Alkynes — Dissolving-metal reduction: recall reagents.",
+    "back": "Na, NH₃(l)",
+    "source": {
+      "note": "Chapter 9 #10"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkynes"
+    ]
+  },
+  {
+    "id": "oc.b10.stereo",
+    "type": "concept",
+    "stage": 2,
+    "topic": "Alkynes",
+    "difficulty": "basic",
+    "front": "Alkynes — Dissolving-metal reduction: recall stereochemistry.",
+    "back": "Anti",
+    "source": {
+      "note": "Chapter 9 #10"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkynes"
+    ]
+  },
+  {
+    "id": "oc.b10.product",
+    "type": "concept",
+    "stage": 2,
+    "topic": "Alkynes",
+    "difficulty": "basic",
+    "front": "Alkynes — Dissolving-metal reduction: recall product class.",
+    "back": "Trans alkene (internal alkyne)",
+    "source": {
+      "note": "Chapter 9 #10"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkynes"
+    ]
+  },
+  {
+    "id": "oc.b10.master",
+    "type": "concept",
+    "stage": 2,
+    "topic": "Alkynes",
+    "difficulty": "basic",
+    "front": "Alkynes — Dissolving-metal reduction: recall reagents, product and applicable selectivity.",
+    "back": "Na, NH₃(l)\nTrans alkene (internal alkyne)\nNot applicable\nAnti",
+    "source": {
+      "note": "Chapter 9 #10"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkynes"
+    ]
+  },
+  {
+    "id": "oc.b11.reagents",
+    "type": "concept",
+    "stage": 2,
+    "topic": "Alkynes",
+    "difficulty": "basic",
+    "front": "Alkynes — Complete hydrogenation: recall reagents.",
+    "back": "H₂, Pt",
+    "source": {
+      "note": "Chapter 9 #11"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkynes"
+    ]
+  },
+  {
+    "id": "oc.b11.product",
+    "type": "concept",
+    "stage": 2,
+    "topic": "Alkynes",
+    "difficulty": "basic",
+    "front": "Alkynes — Complete hydrogenation: recall product class.",
+    "back": "Alkane",
+    "source": {
+      "note": "Chapter 9 #11"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkynes"
+    ]
+  },
+  {
+    "id": "oc.b11.master",
+    "type": "concept",
+    "stage": 2,
+    "topic": "Alkynes",
+    "difficulty": "basic",
+    "front": "Alkynes — Complete hydrogenation: recall reagents, product and applicable selectivity.",
+    "back": "H₂, Pt\nAlkane\nNot applicable",
+    "source": {
+      "note": "Chapter 9 #11"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkynes"
+    ]
+  },
+  {
+    "id": "oc.b12.reagents",
+    "type": "concept",
+    "stage": 2,
+    "topic": "Alkynes",
+    "difficulty": "basic",
+    "front": "Alkynes — Partial hydrogenation: recall reagents.",
+    "back": "H₂, Lindlar catalyst",
+    "source": {
+      "note": "Chapter 9 #12"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkynes"
+    ]
+  },
+  {
+    "id": "oc.b12.stereo",
+    "type": "concept",
+    "stage": 2,
+    "topic": "Alkynes",
+    "difficulty": "basic",
+    "front": "Alkynes — Partial hydrogenation: recall stereochemistry.",
+    "back": "Syn",
+    "source": {
+      "note": "Chapter 9 #12"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkynes"
+    ]
+  },
+  {
+    "id": "oc.b12.product",
+    "type": "concept",
+    "stage": 2,
+    "topic": "Alkynes",
+    "difficulty": "basic",
+    "front": "Alkynes — Partial hydrogenation: recall product class.",
+    "back": "Cis alkene (internal alkyne)",
+    "source": {
+      "note": "Chapter 9 #12"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkynes"
+    ]
+  },
+  {
+    "id": "oc.b12.master",
+    "type": "concept",
+    "stage": 2,
+    "topic": "Alkynes",
+    "difficulty": "basic",
+    "front": "Alkynes — Partial hydrogenation: recall reagents, product and applicable selectivity.",
+    "back": "H₂, Lindlar catalyst\nCis alkene (internal alkyne)\nNot applicable\nSyn",
+    "source": {
+      "note": "Chapter 9 #12"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkynes"
+    ]
+  },
+  {
+    "id": "oc.b13.reagents",
+    "type": "concept",
+    "stage": 2,
+    "topic": "Alkynes",
+    "difficulty": "basic",
+    "front": "Alkynes — Oxidative cleavage of internal alkyne: recall reagents.",
+    "back": "KMnO₄, H₃O⁺",
+    "source": {
+      "note": "General chart p. 2"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkynes"
+    ]
+  },
+  {
+    "id": "oc.b13.product",
+    "type": "concept",
+    "stage": 2,
+    "topic": "Alkynes",
+    "difficulty": "basic",
+    "front": "Alkynes — Oxidative cleavage of internal alkyne: recall product class.",
+    "back": "Carboxylic acids",
+    "source": {
+      "note": "General chart p. 2"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkynes"
+    ]
+  },
+  {
+    "id": "oc.b13.master",
+    "type": "concept",
+    "stage": 2,
+    "topic": "Alkynes",
+    "difficulty": "basic",
+    "front": "Alkynes — Oxidative cleavage of internal alkyne: recall reagents, product and applicable selectivity.",
+    "back": "KMnO₄, H₃O⁺\nCarboxylic acids\nNot applicable\nNot applicable",
+    "source": {
+      "note": "General chart p. 2"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkynes"
+    ]
+  },
+  {
+    "id": "oc.alkynes.reverse.reagents.1",
+    "type": "concept",
+    "stage": 2,
+    "topic": "Alkynes",
+    "difficulty": "basic",
+    "front": "Alkynes: which chart reactions match reagents 1) excess NaNH₂; 2) H₂O?",
+    "back": "Double elimination of geminal dihalide\nDouble elimination of vicinal dihalide",
+    "source": {
+      "note": "Chapter 9 #1; Chapter 9 #1"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkynes"
+    ]
+  },
+  {
+    "id": "oc.alkynes.reverse.reagents.2",
+    "type": "concept",
+    "stage": 2,
+    "topic": "Alkynes",
+    "difficulty": "basic",
+    "front": "Alkynes: which chart reactions match reagents Excess HX?",
+    "back": "Hydrohalogenation (double addition)",
+    "source": {
+      "note": "Chapter 9 #2"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkynes"
+    ]
+  },
+  {
+    "id": "oc.alkynes.reverse.reagents.3",
+    "type": "concept",
+    "stage": 2,
+    "topic": "Alkynes",
+    "difficulty": "basic",
+    "front": "Alkynes: which chart reactions match reagents One equivalent HX?",
+    "back": "Hydrohalogenation (single addition)",
+    "source": {
+      "note": "Chapter 9 #3"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkynes"
+    ]
+  },
+  {
+    "id": "oc.alkynes.reverse.reagents.4",
+    "type": "concept",
+    "stage": 2,
+    "topic": "Alkynes",
+    "difficulty": "basic",
+    "front": "Alkynes: which chart reactions match reagents HgSO₄, H₂SO₄, H₂O?",
+    "back": "Mercury-catalyzed hydration",
+    "source": {
+      "note": "Chapter 9 #4"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkynes"
+    ]
+  },
+  {
+    "id": "oc.alkynes.reverse.reagents.5",
+    "type": "concept",
+    "stage": 2,
+    "topic": "Alkynes",
+    "difficulty": "basic",
+    "front": "Alkynes: which chart reactions match reagents 1) R₂BH; 2) H₂O₂, NaOH?",
+    "back": "Hydroboration–oxidation",
+    "source": {
+      "note": "Chapter 9 #5"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkynes"
+    ]
+  },
+  {
+    "id": "oc.alkynes.reverse.reagents.6",
+    "type": "concept",
+    "stage": 2,
+    "topic": "Alkynes",
+    "difficulty": "basic",
+    "front": "Alkynes: which chart reactions match reagents One equivalent X₂, CCl₄?",
+    "back": "Halogenation (single addition)",
+    "source": {
+      "note": "Chapter 9 #6"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkynes"
+    ]
+  },
+  {
+    "id": "oc.alkynes.reverse.reagents.7",
+    "type": "concept",
+    "stage": 2,
+    "topic": "Alkynes",
+    "difficulty": "basic",
+    "front": "Alkynes: which chart reactions match reagents Excess X₂, CCl₄?",
+    "back": "Halogenation (double addition)",
+    "source": {
+      "note": "Chapter 9 #7"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkynes"
+    ]
+  },
+  {
+    "id": "oc.alkynes.reverse.reagents.8",
+    "type": "concept",
+    "stage": 2,
+    "topic": "Alkynes",
+    "difficulty": "basic",
+    "front": "Alkynes: which chart reactions match reagents 1) O₃; 2) H₂O?",
+    "back": "Ozonolysis",
+    "source": {
+      "note": "Chapter 9 #8"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkynes"
+    ]
+  },
+  {
+    "id": "oc.alkynes.reverse.reagents.9",
+    "type": "concept",
+    "stage": 2,
+    "topic": "Alkynes",
+    "difficulty": "basic",
+    "front": "Alkynes: which chart reactions match reagents 1) NaNH₂; 2) RX?",
+    "back": "Terminal alkyne alkylation",
+    "source": {
+      "note": "Chapter 9 #9"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkynes"
+    ]
+  },
+  {
+    "id": "oc.alkynes.reverse.reagents.10",
+    "type": "concept",
+    "stage": 2,
+    "topic": "Alkynes",
+    "difficulty": "basic",
+    "front": "Alkynes: which chart reactions match reagents Na, NH₃(l)?",
+    "back": "Dissolving-metal reduction",
+    "source": {
+      "note": "Chapter 9 #10"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkynes"
+    ]
+  },
+  {
+    "id": "oc.alkynes.reverse.reagents.11",
+    "type": "concept",
+    "stage": 2,
+    "topic": "Alkynes",
+    "difficulty": "basic",
+    "front": "Alkynes: which chart reactions match reagents H₂, Pt?",
+    "back": "Complete hydrogenation",
+    "source": {
+      "note": "Chapter 9 #11"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkynes"
+    ]
+  },
+  {
+    "id": "oc.alkynes.reverse.reagents.12",
+    "type": "concept",
+    "stage": 2,
+    "topic": "Alkynes",
+    "difficulty": "basic",
+    "front": "Alkynes: which chart reactions match reagents H₂, Lindlar catalyst?",
+    "back": "Partial hydrogenation",
+    "source": {
+      "note": "Chapter 9 #12"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkynes"
+    ]
+  },
+  {
+    "id": "oc.alkynes.reverse.reagents.13",
+    "type": "concept",
+    "stage": 2,
+    "topic": "Alkynes",
+    "difficulty": "basic",
+    "front": "Alkynes: which chart reactions match reagents KMnO₄, H₃O⁺?",
+    "back": "Oxidative cleavage of internal alkyne",
+    "source": {
+      "note": "General chart p. 2"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkynes"
+    ]
+  },
+  {
+    "id": "oc.alkynes.reverse.regio.1",
+    "type": "concept",
+    "stage": 2,
+    "topic": "Alkynes",
+    "difficulty": "basic",
+    "front": "Alkynes: which chart reactions match regioselectivity Markovnikov?",
+    "back": "Hydrohalogenation (double addition)\nHydrohalogenation (single addition)\nMercury-catalyzed hydration",
+    "source": {
+      "note": "Chapter 9 #2; Chapter 9 #3; Chapter 9 #4"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkynes"
+    ]
+  },
+  {
+    "id": "oc.alkynes.reverse.regio.2",
+    "type": "concept",
+    "stage": 2,
+    "topic": "Alkynes",
+    "difficulty": "basic",
+    "front": "Alkynes: which chart reactions match regioselectivity Anti-Markovnikov?",
+    "back": "Hydroboration–oxidation",
+    "source": {
+      "note": "Chapter 9 #5"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkynes"
+    ]
+  },
+  {
+    "id": "oc.alkynes.reverse.stereo.1",
+    "type": "concept",
+    "stage": 2,
+    "topic": "Alkynes",
+    "difficulty": "basic",
+    "front": "Alkynes: which chart reactions match stereochemistry Anti (typically)?",
+    "back": "Halogenation (single addition)",
+    "source": {
+      "note": "Chapter 9 #6"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkynes"
+    ]
+  },
+  {
+    "id": "oc.alkynes.reverse.stereo.2",
+    "type": "concept",
+    "stage": 2,
+    "topic": "Alkynes",
+    "difficulty": "basic",
+    "front": "Alkynes: which chart reactions match stereochemistry Anti?",
+    "back": "Dissolving-metal reduction",
+    "source": {
+      "note": "Chapter 9 #10"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkynes"
+    ]
+  },
+  {
+    "id": "oc.alkynes.reverse.stereo.3",
+    "type": "concept",
+    "stage": 2,
+    "topic": "Alkynes",
+    "difficulty": "basic",
+    "front": "Alkynes: which chart reactions match stereochemistry Syn?",
+    "back": "Partial hydrogenation",
+    "source": {
+      "note": "Chapter 9 #12"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkynes"
+    ]
+  },
+  {
+    "id": "oc.alkynes.reverse.product.1",
+    "type": "concept",
+    "stage": 2,
+    "topic": "Alkynes",
+    "difficulty": "basic",
+    "front": "Alkynes: which chart reactions match product class Alkyne?",
+    "back": "Double elimination of geminal dihalide\nDouble elimination of vicinal dihalide",
+    "source": {
+      "note": "Chapter 9 #1; Chapter 9 #1"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkynes"
+    ]
+  },
+  {
+    "id": "oc.alkynes.reverse.product.2",
+    "type": "concept",
+    "stage": 2,
+    "topic": "Alkynes",
+    "difficulty": "basic",
+    "front": "Alkynes: which chart reactions match product class Geminal dihalide?",
+    "back": "Hydrohalogenation (double addition)",
+    "source": {
+      "note": "Chapter 9 #2"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkynes"
+    ]
+  },
+  {
+    "id": "oc.alkynes.reverse.product.3",
+    "type": "concept",
+    "stage": 2,
+    "topic": "Alkynes",
+    "difficulty": "basic",
+    "front": "Alkynes: which chart reactions match product class Vinyl halide?",
+    "back": "Hydrohalogenation (single addition)",
+    "source": {
+      "note": "Chapter 9 #3"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkynes"
+    ]
+  },
+  {
+    "id": "oc.alkynes.reverse.product.4",
+    "type": "concept",
+    "stage": 2,
+    "topic": "Alkynes",
+    "difficulty": "basic",
+    "front": "Alkynes: which chart reactions match product class Ketone (terminal alkyne shown)?",
+    "back": "Mercury-catalyzed hydration",
+    "source": {
+      "note": "Chapter 9 #4"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkynes"
+    ]
+  },
+  {
+    "id": "oc.alkynes.reverse.product.5",
+    "type": "concept",
+    "stage": 2,
+    "topic": "Alkynes",
+    "difficulty": "basic",
+    "front": "Alkynes: which chart reactions match product class Aldehyde (terminal alkyne shown)?",
+    "back": "Hydroboration–oxidation",
+    "source": {
+      "note": "Chapter 9 #5"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkynes"
+    ]
+  },
+  {
+    "id": "oc.alkynes.reverse.product.6",
+    "type": "concept",
+    "stage": 2,
+    "topic": "Alkynes",
+    "difficulty": "basic",
+    "front": "Alkynes: which chart reactions match product class Vicinal dihaloalkene?",
+    "back": "Halogenation (single addition)",
+    "source": {
+      "note": "Chapter 9 #6"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkynes"
+    ]
+  },
+  {
+    "id": "oc.alkynes.reverse.product.7",
+    "type": "concept",
+    "stage": 2,
+    "topic": "Alkynes",
+    "difficulty": "basic",
+    "front": "Alkynes: which chart reactions match product class Tetrahaloalkane?",
+    "back": "Halogenation (double addition)",
+    "source": {
+      "note": "Chapter 9 #7"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkynes"
+    ]
+  },
+  {
+    "id": "oc.alkynes.reverse.product.8",
+    "type": "concept",
+    "stage": 2,
+    "topic": "Alkynes",
+    "difficulty": "basic",
+    "front": "Alkynes: which chart reactions match product class Carboxylic acid + CO₂ for terminal alkyne?",
+    "back": "Ozonolysis",
+    "source": {
+      "note": "Chapter 9 #8"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkynes"
+    ]
+  },
+  {
+    "id": "oc.alkynes.reverse.product.9",
+    "type": "concept",
+    "stage": 2,
+    "topic": "Alkynes",
+    "difficulty": "basic",
+    "front": "Alkynes: which chart reactions match product class Carbon-chain-extended alkyne?",
+    "back": "Terminal alkyne alkylation",
+    "source": {
+      "note": "Chapter 9 #9"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkynes"
+    ]
+  },
+  {
+    "id": "oc.alkynes.reverse.product.10",
+    "type": "concept",
+    "stage": 2,
+    "topic": "Alkynes",
+    "difficulty": "basic",
+    "front": "Alkynes: which chart reactions match product class Trans alkene (internal alkyne)?",
+    "back": "Dissolving-metal reduction",
+    "source": {
+      "note": "Chapter 9 #10"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkynes"
+    ]
+  },
+  {
+    "id": "oc.alkynes.reverse.product.11",
+    "type": "concept",
+    "stage": 2,
+    "topic": "Alkynes",
+    "difficulty": "basic",
+    "front": "Alkynes: which chart reactions match product class Alkane?",
+    "back": "Complete hydrogenation",
+    "source": {
+      "note": "Chapter 9 #11"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkynes"
+    ]
+  },
+  {
+    "id": "oc.alkynes.reverse.product.12",
+    "type": "concept",
+    "stage": 2,
+    "topic": "Alkynes",
+    "difficulty": "basic",
+    "front": "Alkynes: which chart reactions match product class Cis alkene (internal alkyne)?",
+    "back": "Partial hydrogenation",
+    "source": {
+      "note": "Chapter 9 #12"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkynes"
+    ]
+  },
+  {
+    "id": "oc.alkynes.reverse.product.13",
+    "type": "concept",
+    "stage": 2,
+    "topic": "Alkynes",
+    "difficulty": "basic",
+    "front": "Alkynes: which chart reactions match product class Carboxylic acids?",
+    "back": "Oxidative cleavage of internal alkyne",
+    "source": {
+      "note": "General chart p. 2"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkynes"
+    ]
+  }
+]
