@@ -88,6 +88,12 @@
 .card-question{display:block;line-height:1.65;overflow-x:auto}
 .card-lock{display:block;font-size:.875rem;color:var(--muted);margin-top:6px}
 .empty-topic{font-size:.95rem;color:var(--muted);line-height:1.6}
+.chemical-illustration{margin:1.2rem 0;padding:1rem .5rem;border:1px solid var(--line);border-radius:10px;background:var(--surface)}
+.chemical-illustration[hidden]{display:none}
+.chemical-svg{display:block;width:100%;max-width:440px;height:auto;margin:auto;color:var(--text)}
+.chemical-atom{font:22px system-ui,sans-serif;fill:currentColor}
+.chemical-panel-label,.chemical-reagent{font:16px system-ui,sans-serif;fill:currentColor}
+.chemical-illustration figcaption{font-size:.9rem;line-height:1.5;color:var(--muted);margin:.5rem;text-align:center}
 .levels{margin-top:14px}.level-row{display:block}.level-row button{min-height:44px;font-size:.875rem}
 .level-row h3,.level-row p,.level-row .unlocked,.backup p,.levels p{font-size:.875rem}
 .stats span,.card-info,.hint,#study-status{font-size:.875rem}

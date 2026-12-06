@@ -285,6 +285,555 @@
         "oc.docx.compare.choose-e-reduction",
         "oc.docx.compare.complete-reduction"
       ]
+    },
+    {
+      "stage": 3,
+      "title": "Functional groups & substituents",
+      "file": "functional-groups.json",
+      "card_ids": [
+        "oc.group.alkene.name-to-structure",
+        "oc.group.alkene.structure-to-name",
+        "oc.group.alkyne.name-to-structure",
+        "oc.group.alkyne.structure-to-name",
+        "oc.group.arene.name-to-structure",
+        "oc.group.arene.structure-to-name",
+        "oc.group.haloalkane.name-to-structure",
+        "oc.group.haloalkane.structure-to-name",
+        "oc.group.alcohol.name-to-structure",
+        "oc.group.alcohol.structure-to-name",
+        "oc.group.phenol.name-to-structure",
+        "oc.group.phenol.structure-to-name",
+        "oc.group.ether.name-to-structure",
+        "oc.group.ether.structure-to-name",
+        "oc.group.epoxide.name-to-structure",
+        "oc.group.epoxide.structure-to-name",
+        "oc.group.peroxide.name-to-structure",
+        "oc.group.peroxide.structure-to-name",
+        "oc.group.thiol.name-to-structure",
+        "oc.group.thiol.structure-to-name",
+        "oc.group.sulfide.name-to-structure",
+        "oc.group.sulfide.structure-to-name",
+        "oc.group.disulfide.name-to-structure",
+        "oc.group.disulfide.structure-to-name",
+        "oc.group.sulfoxide.name-to-structure",
+        "oc.group.sulfoxide.structure-to-name",
+        "oc.group.sulfone.name-to-structure",
+        "oc.group.sulfone.structure-to-name",
+        "oc.group.sulfonic-acid.name-to-structure",
+        "oc.group.sulfonic-acid.structure-to-name",
+        "oc.group.primary-amine.name-to-structure",
+        "oc.group.primary-amine.structure-to-name",
+        "oc.group.secondary-amine.name-to-structure",
+        "oc.group.secondary-amine.structure-to-name",
+        "oc.group.tertiary-amine.name-to-structure",
+        "oc.group.tertiary-amine.structure-to-name",
+        "oc.group.ammonium.name-to-structure",
+        "oc.group.ammonium.structure-to-name",
+        "oc.group.nitrile.name-to-structure",
+        "oc.group.nitrile.structure-to-name",
+        "oc.group.nitro.name-to-structure",
+        "oc.group.nitro.structure-to-name",
+        "oc.group.imine.name-to-structure",
+        "oc.group.imine.structure-to-name",
+        "oc.group.enamine.name-to-structure",
+        "oc.group.enamine.structure-to-name",
+        "oc.group.aldehyde.name-to-structure",
+        "oc.group.aldehyde.structure-to-name",
+        "oc.group.ketone.name-to-structure",
+        "oc.group.ketone.structure-to-name",
+        "oc.group.carboxylic-acid.name-to-structure",
+        "oc.group.carboxylic-acid.structure-to-name",
+        "oc.group.carboxylate.name-to-structure",
+        "oc.group.carboxylate.structure-to-name",
+        "oc.group.ester.name-to-structure",
+        "oc.group.ester.structure-to-name",
+        "oc.group.amide.name-to-structure",
+        "oc.group.amide.structure-to-name",
+        "oc.group.acyl-halide.name-to-structure",
+        "oc.group.acyl-halide.structure-to-name",
+        "oc.group.anhydride.name-to-structure",
+        "oc.group.anhydride.structure-to-name",
+        "oc.group.thioester.name-to-structure",
+        "oc.group.thioester.structure-to-name",
+        "oc.group.hemiacetal.name-to-structure",
+        "oc.group.hemiacetal.structure-to-name",
+        "oc.group.acetal.name-to-structure",
+        "oc.group.acetal.structure-to-name",
+        "oc.group.phosphate.name-to-structure",
+        "oc.group.phosphate.structure-to-name",
+        "oc.group.carbonyl.name-to-structure",
+        "oc.group.carbonyl.structure-to-name",
+        "oc.group.hydroxyl.name-to-structure",
+        "oc.group.hydroxyl.structure-to-name",
+        "oc.group.methyl.name-to-structure",
+        "oc.group.methyl.structure-to-name",
+        "oc.group.ethyl.name-to-structure",
+        "oc.group.ethyl.structure-to-name",
+        "oc.group.propyl.name-to-structure",
+        "oc.group.propyl.structure-to-name",
+        "oc.group.isopropyl.name-to-structure",
+        "oc.group.isopropyl.structure-to-name",
+        "oc.group.butyl.name-to-structure",
+        "oc.group.butyl.structure-to-name",
+        "oc.group.sec-butyl.name-to-structure",
+        "oc.group.sec-butyl.structure-to-name",
+        "oc.group.isobutyl.name-to-structure",
+        "oc.group.isobutyl.structure-to-name",
+        "oc.group.tert-butyl.name-to-structure",
+        "oc.group.tert-butyl.structure-to-name",
+        "oc.group.vinyl.name-to-structure",
+        "oc.group.vinyl.structure-to-name",
+        "oc.group.allyl.name-to-structure",
+        "oc.group.allyl.structure-to-name",
+        "oc.group.phenyl.name-to-structure",
+        "oc.group.phenyl.structure-to-name",
+        "oc.group.benzyl.name-to-structure",
+        "oc.group.benzyl.structure-to-name"
+      ]
+    },
+    {
+      "stage": 4,
+      "title": "Reaction vocabulary",
+      "file": "reaction-vocabulary.json",
+      "card_ids": [
+        "oc.vocab.markovnikov.term-to-picture",
+        "oc.vocab.markovnikov.picture-to-term",
+        "oc.vocab.anti-markovnikov.term-to-picture",
+        "oc.vocab.anti-markovnikov.picture-to-term",
+        "oc.vocab.hydrohalogenation.term-to-picture",
+        "oc.vocab.hydrohalogenation.picture-to-term",
+        "oc.vocab.hydration.term-to-picture",
+        "oc.vocab.hydration.picture-to-term",
+        "oc.vocab.hydrogenation.term-to-picture",
+        "oc.vocab.hydrogenation.picture-to-term",
+        "oc.vocab.halogenation.term-to-picture",
+        "oc.vocab.halogenation.picture-to-term",
+        "oc.vocab.hydroboration-oxidation.term-to-picture",
+        "oc.vocab.hydroboration-oxidation.picture-to-term",
+        "oc.vocab.acid-hydration.term-to-picture",
+        "oc.vocab.acid-hydration.picture-to-term",
+        "oc.vocab.syn-addition.term-to-picture",
+        "oc.vocab.syn-addition.picture-to-term",
+        "oc.vocab.anti-addition.term-to-picture",
+        "oc.vocab.anti-addition.picture-to-term",
+        "oc.vocab.addition.term-to-picture",
+        "oc.vocab.addition.picture-to-term",
+        "oc.vocab.elimination.term-to-picture",
+        "oc.vocab.elimination.picture-to-term",
+        "oc.vocab.substitution.term-to-picture",
+        "oc.vocab.substitution.picture-to-term",
+        "oc.vocab.oxidation.term-to-picture",
+        "oc.vocab.oxidation.picture-to-term",
+        "oc.vocab.reduction.term-to-picture",
+        "oc.vocab.reduction.picture-to-term",
+        "oc.vocab.geminal.term-to-picture",
+        "oc.vocab.geminal.picture-to-term",
+        "oc.vocab.vicinal.term-to-picture",
+        "oc.vocab.vicinal.picture-to-term",
+        "oc.vocab.terminal-alkyne.term-to-picture",
+        "oc.vocab.terminal-alkyne.picture-to-term",
+        "oc.vocab.internal-alkyne.term-to-picture",
+        "oc.vocab.internal-alkyne.picture-to-term",
+        "oc.vocab.tautomerization.term-to-picture",
+        "oc.vocab.tautomerization.picture-to-term",
+        "oc.vocab.epoxidation.term-to-picture",
+        "oc.vocab.epoxidation.picture-to-term",
+        "oc.vocab.dihydroxylation.term-to-picture",
+        "oc.vocab.dihydroxylation.picture-to-term"
+      ]
+    },
+    {
+      "stage": 5,
+      "title": "Generic reaction processes",
+      "file": "generic-processes.json",
+      "card_ids": [
+        "oc.process.a01.name-to-process",
+        "oc.process.a01.process-to-name",
+        "oc.process.a01.example-to-process",
+        "oc.process.a02.name-to-process",
+        "oc.process.a02.process-to-name",
+        "oc.process.a02.example-to-process",
+        "oc.process.a03a.name-to-process",
+        "oc.process.a03a.process-to-name",
+        "oc.process.a03a.example-to-process",
+        "oc.process.a03b.name-to-process",
+        "oc.process.a03b.process-to-name",
+        "oc.process.a03b.example-to-process",
+        "oc.process.a04.name-to-process",
+        "oc.process.a04.process-to-name",
+        "oc.process.a04.example-to-process",
+        "oc.process.a05.name-to-process",
+        "oc.process.a05.process-to-name",
+        "oc.process.a05.example-to-process",
+        "oc.process.a06.name-to-process",
+        "oc.process.a06.process-to-name",
+        "oc.process.a06.example-to-process",
+        "oc.process.a07.name-to-process",
+        "oc.process.a07.process-to-name",
+        "oc.process.a07.example-to-process",
+        "oc.process.a08.name-to-process",
+        "oc.process.a08.process-to-name",
+        "oc.process.a08.example-to-process",
+        "oc.process.a09a.name-to-process",
+        "oc.process.a09a.process-to-name",
+        "oc.process.a09a.example-to-process",
+        "oc.process.a09b.name-to-process",
+        "oc.process.a09b.process-to-name",
+        "oc.process.a09b.example-to-process",
+        "oc.process.a10.name-to-process",
+        "oc.process.a10.process-to-name",
+        "oc.process.a10.example-to-process",
+        "oc.process.a11.name-to-process",
+        "oc.process.a11.process-to-name",
+        "oc.process.a11.example-to-process",
+        "oc.process.a12.name-to-process",
+        "oc.process.a12.process-to-name",
+        "oc.process.a12.example-to-process",
+        "oc.process.a13.name-to-process",
+        "oc.process.a13.process-to-name",
+        "oc.process.a13.example-to-process",
+        "oc.process.a14.name-to-process",
+        "oc.process.a14.process-to-name",
+        "oc.process.a14.example-to-process",
+        "oc.process.b01a.name-to-process",
+        "oc.process.b01a.process-to-name",
+        "oc.process.b01a.example-to-process",
+        "oc.process.b01b.name-to-process",
+        "oc.process.b01b.process-to-name",
+        "oc.process.b01b.example-to-process",
+        "oc.process.b02.name-to-process",
+        "oc.process.b02.process-to-name",
+        "oc.process.b02.example-to-process",
+        "oc.process.b03.name-to-process",
+        "oc.process.b03.process-to-name",
+        "oc.process.b03.example-to-process",
+        "oc.process.b04.name-to-process",
+        "oc.process.b04.process-to-name",
+        "oc.process.b04.example-to-process",
+        "oc.process.b05.name-to-process",
+        "oc.process.b05.process-to-name",
+        "oc.process.b05.example-to-process",
+        "oc.process.b06.name-to-process",
+        "oc.process.b06.process-to-name",
+        "oc.process.b06.example-to-process",
+        "oc.process.b07.name-to-process",
+        "oc.process.b07.process-to-name",
+        "oc.process.b07.example-to-process",
+        "oc.process.b08.name-to-process",
+        "oc.process.b08.process-to-name",
+        "oc.process.b08.example-to-process",
+        "oc.process.b09.name-to-process",
+        "oc.process.b09.process-to-name",
+        "oc.process.b09.example-to-process",
+        "oc.process.b10.name-to-process",
+        "oc.process.b10.process-to-name",
+        "oc.process.b10.example-to-process",
+        "oc.process.b11.name-to-process",
+        "oc.process.b11.process-to-name",
+        "oc.process.b11.example-to-process",
+        "oc.process.b12.name-to-process",
+        "oc.process.b12.process-to-name",
+        "oc.process.b12.example-to-process",
+        "oc.process.b13.name-to-process",
+        "oc.process.b13.process-to-name",
+        "oc.process.b13.example-to-process",
+        "oc.process.a07-nbs.name-to-process",
+        "oc.process.a07-nbs.process-to-name",
+        "oc.process.a07-nbs.example-to-process",
+        "oc.process.a08-epoxide.name-to-process",
+        "oc.process.a08-epoxide.process-to-name"
+      ]
+    },
+    {
+      "stage": 6,
+      "title": "Terminology & reagent names",
+      "file": "terminology.json",
+      "card_ids": [
+        "oc.term.substrate.term-to-definition",
+        "oc.term.substrate.definition-to-term",
+        "oc.term.reagent.term-to-definition",
+        "oc.term.reagent.definition-to-term",
+        "oc.term.product.term-to-definition",
+        "oc.term.product.definition-to-term",
+        "oc.term.intermediate.term-to-definition",
+        "oc.term.intermediate.definition-to-term",
+        "oc.term.mechanism.term-to-definition",
+        "oc.term.mechanism.definition-to-term",
+        "oc.term.nucleophile.term-to-definition",
+        "oc.term.nucleophile.definition-to-term",
+        "oc.term.electrophile.term-to-definition",
+        "oc.term.electrophile.definition-to-term",
+        "oc.term.carbocation.term-to-definition",
+        "oc.term.carbocation.definition-to-term",
+        "oc.term.carbanion.term-to-definition",
+        "oc.term.carbanion.definition-to-term",
+        "oc.term.radical.term-to-definition",
+        "oc.term.radical.definition-to-term",
+        "oc.term.radical-initiator.term-to-definition",
+        "oc.term.radical-initiator.definition-to-term",
+        "oc.term.homolysis.term-to-definition",
+        "oc.term.homolysis.definition-to-term",
+        "oc.term.heterolysis.term-to-definition",
+        "oc.term.heterolysis.definition-to-term",
+        "oc.term.halonium.term-to-definition",
+        "oc.term.halonium.definition-to-term",
+        "oc.term.bromonium.term-to-definition",
+        "oc.term.bromonium.definition-to-term",
+        "oc.term.carbocation-rearrangement.term-to-definition",
+        "oc.term.carbocation-rearrangement.definition-to-term",
+        "oc.term.hydride-shift.term-to-definition",
+        "oc.term.hydride-shift.definition-to-term",
+        "oc.term.alkyl-shift.term-to-definition",
+        "oc.term.alkyl-shift.definition-to-term",
+        "oc.term.leaving-group.term-to-definition",
+        "oc.term.leaving-group.definition-to-term",
+        "oc.term.sn2.term-to-definition",
+        "oc.term.sn2.definition-to-term",
+        "oc.term.e2.term-to-definition",
+        "oc.term.e2.definition-to-term",
+        "oc.term.dehydrohalogenation.term-to-definition",
+        "oc.term.dehydrohalogenation.definition-to-term",
+        "oc.term.alkylation.term-to-definition",
+        "oc.term.alkylation.definition-to-term",
+        "oc.term.cleavage.term-to-definition",
+        "oc.term.cleavage.definition-to-term",
+        "oc.term.ring-opening.term-to-definition",
+        "oc.term.ring-opening.definition-to-term",
+        "oc.term.tautomer.term-to-definition",
+        "oc.term.tautomer.definition-to-term",
+        "oc.term.resonance.term-to-definition",
+        "oc.term.resonance.definition-to-term",
+        "oc.term.protonation.term-to-definition",
+        "oc.term.protonation.definition-to-term",
+        "oc.term.deprotonation.term-to-definition",
+        "oc.term.deprotonation.definition-to-term",
+        "oc.term.acid.term-to-definition",
+        "oc.term.acid.definition-to-term",
+        "oc.term.base.term-to-definition",
+        "oc.term.base.definition-to-term",
+        "oc.term.catalyst.term-to-definition",
+        "oc.term.catalyst.definition-to-term",
+        "oc.term.poisoned-catalyst.term-to-definition",
+        "oc.term.poisoned-catalyst.definition-to-term",
+        "oc.term.solvent.term-to-definition",
+        "oc.term.solvent.definition-to-term",
+        "oc.term.nonnucleophilic.term-to-definition",
+        "oc.term.nonnucleophilic.definition-to-term",
+        "oc.term.workup.term-to-definition",
+        "oc.term.workup.definition-to-term",
+        "oc.term.reductive-workup.term-to-definition",
+        "oc.term.reductive-workup.definition-to-term",
+        "oc.term.oxidant.term-to-definition",
+        "oc.term.oxidant.definition-to-term",
+        "oc.term.reductant.term-to-definition",
+        "oc.term.reductant.definition-to-term",
+        "oc.term.concerted.term-to-definition",
+        "oc.term.concerted.definition-to-term",
+        "oc.term.stepwise.term-to-definition",
+        "oc.term.stepwise.definition-to-term",
+        "oc.term.transition-state.term-to-definition",
+        "oc.term.transition-state.definition-to-term",
+        "oc.term.chain-reaction.term-to-definition",
+        "oc.term.chain-reaction.definition-to-term",
+        "oc.term.initiation.term-to-definition",
+        "oc.term.initiation.definition-to-term",
+        "oc.term.propagation.term-to-definition",
+        "oc.term.propagation.definition-to-term",
+        "oc.term.termination.term-to-definition",
+        "oc.term.termination.definition-to-term",
+        "oc.term.regioisomer.term-to-definition",
+        "oc.term.regioisomer.definition-to-term",
+        "oc.term.major-product.term-to-definition",
+        "oc.term.major-product.definition-to-term",
+        "oc.term.minor-product.term-to-definition",
+        "oc.term.minor-product.definition-to-term",
+        "oc.term.equilibrium.term-to-definition",
+        "oc.term.equilibrium.definition-to-term",
+        "oc.term.regioselectivity.term-to-definition",
+        "oc.term.regioselectivity.definition-to-term",
+        "oc.term.stereochemistry.term-to-definition",
+        "oc.term.stereochemistry.definition-to-term",
+        "oc.term.stereoselectivity.term-to-definition",
+        "oc.term.stereoselectivity.definition-to-term",
+        "oc.term.stereospecificity.term-to-definition",
+        "oc.term.stereospecificity.definition-to-term",
+        "oc.term.nonstereospecific.term-to-definition",
+        "oc.term.nonstereospecific.definition-to-term",
+        "oc.term.cis.term-to-definition",
+        "oc.term.cis.definition-to-term",
+        "oc.term.trans.term-to-definition",
+        "oc.term.trans.definition-to-term",
+        "oc.term.e-geometry.term-to-definition",
+        "oc.term.e-geometry.definition-to-term",
+        "oc.term.z-geometry.term-to-definition",
+        "oc.term.z-geometry.definition-to-term",
+        "oc.term.cip-priority.term-to-definition",
+        "oc.term.cip-priority.definition-to-term",
+        "oc.term.stereoisomer.term-to-definition",
+        "oc.term.stereoisomer.definition-to-term",
+        "oc.term.constitutional-isomer.term-to-definition",
+        "oc.term.constitutional-isomer.definition-to-term",
+        "oc.term.enantiomer.term-to-definition",
+        "oc.term.enantiomer.definition-to-term",
+        "oc.term.diastereomer.term-to-definition",
+        "oc.term.diastereomer.definition-to-term",
+        "oc.term.racemic.term-to-definition",
+        "oc.term.racemic.definition-to-term",
+        "oc.term.chiral.term-to-definition",
+        "oc.term.chiral.definition-to-term",
+        "oc.term.achiral.term-to-definition",
+        "oc.term.achiral.definition-to-term",
+        "oc.term.stereocenter.term-to-definition",
+        "oc.term.stereocenter.definition-to-term",
+        "oc.term.wedge.term-to-definition",
+        "oc.term.wedge.definition-to-term",
+        "oc.term.dash.term-to-definition",
+        "oc.term.dash.definition-to-term",
+        "oc.term.skeletal.term-to-definition",
+        "oc.term.skeletal.definition-to-term",
+        "oc.term.substituent.term-to-definition",
+        "oc.term.substituent.definition-to-term",
+        "oc.term.more-substituted.term-to-definition",
+        "oc.term.more-substituted.definition-to-term",
+        "oc.term.primary-carbon.term-to-definition",
+        "oc.term.primary-carbon.definition-to-term",
+        "oc.term.secondary-carbon.term-to-definition",
+        "oc.term.secondary-carbon.definition-to-term",
+        "oc.term.tertiary-carbon.term-to-definition",
+        "oc.term.tertiary-carbon.definition-to-term",
+        "oc.term.steric-hindrance.term-to-definition",
+        "oc.term.steric-hindrance.definition-to-term",
+        "oc.term.sigma-bond.term-to-definition",
+        "oc.term.sigma-bond.definition-to-term",
+        "oc.term.pi-bond.term-to-definition",
+        "oc.term.pi-bond.definition-to-term",
+        "oc.term.sp.term-to-definition",
+        "oc.term.sp.definition-to-term",
+        "oc.term.sp2.term-to-definition",
+        "oc.term.sp2.definition-to-term",
+        "oc.term.sp3.term-to-definition",
+        "oc.term.sp3.definition-to-term",
+        "oc.term.saturated.term-to-definition",
+        "oc.term.saturated.definition-to-term",
+        "oc.term.unsaturated.term-to-definition",
+        "oc.term.unsaturated.definition-to-term",
+        "oc.term.alkane.term-to-definition",
+        "oc.term.alkane.definition-to-term",
+        "oc.term.enol.term-to-definition",
+        "oc.term.enol.definition-to-term",
+        "oc.term.acetylide.term-to-definition",
+        "oc.term.acetylide.definition-to-term",
+        "oc.term.vinyl-halide.term-to-definition",
+        "oc.term.vinyl-halide.definition-to-term",
+        "oc.term.allylic.term-to-definition",
+        "oc.term.allylic.definition-to-term",
+        "oc.term.halohydrin.term-to-definition",
+        "oc.term.halohydrin.definition-to-term",
+        "oc.term.diol.term-to-definition",
+        "oc.term.diol.definition-to-term",
+        "oc.term.geminal-dihalide.term-to-definition",
+        "oc.term.geminal-dihalide.definition-to-term",
+        "oc.term.vicinal-dihalide.term-to-definition",
+        "oc.term.vicinal-dihalide.definition-to-term",
+        "oc.term.r-symbol.term-to-definition",
+        "oc.term.r-symbol.definition-to-term",
+        "oc.term.x-symbol.term-to-definition",
+        "oc.term.x-symbol.definition-to-term",
+        "oc.term.x2-symbol.term-to-definition",
+        "oc.term.x2-symbol.definition-to-term",
+        "oc.term.hx-symbol.term-to-definition",
+        "oc.term.hx-symbol.definition-to-term",
+        "oc.term.equivalent.term-to-definition",
+        "oc.term.equivalent.definition-to-term",
+        "oc.term.excess.term-to-definition",
+        "oc.term.excess.definition-to-term",
+        "oc.term.steps.term-to-definition",
+        "oc.term.steps.definition-to-term",
+        "oc.term.aqueous.term-to-definition",
+        "oc.term.aqueous.definition-to-term",
+        "oc.term.liquid-ammonia.term-to-definition",
+        "oc.term.liquid-ammonia.definition-to-term",
+        "oc.term.roor.term-to-definition",
+        "oc.term.roor.definition-to-term",
+        "oc.term.hbr.term-to-definition",
+        "oc.term.hbr.definition-to-term",
+        "oc.term.br2.term-to-definition",
+        "oc.term.br2.definition-to-term",
+        "oc.term.h3o.term-to-definition",
+        "oc.term.h3o.definition-to-term",
+        "oc.term.naoh.term-to-definition",
+        "oc.term.naoh.definition-to-term",
+        "oc.term.koh.term-to-definition",
+        "oc.term.koh.definition-to-term",
+        "oc.term.nanh2.term-to-definition",
+        "oc.term.nanh2.definition-to-term",
+        "oc.term.nabh4.term-to-definition",
+        "oc.term.nabh4.definition-to-term",
+        "oc.term.bh3.term-to-definition",
+        "oc.term.bh3.definition-to-term",
+        "oc.term.thf.term-to-definition",
+        "oc.term.thf.definition-to-term",
+        "oc.term.borane-complex.term-to-definition",
+        "oc.term.borane-complex.definition-to-term",
+        "oc.term.bulky-borane.term-to-definition",
+        "oc.term.bulky-borane.definition-to-term",
+        "oc.term.h2o2.term-to-definition",
+        "oc.term.h2o2.definition-to-term",
+        "oc.term.hgoac.term-to-definition",
+        "oc.term.hgoac.definition-to-term",
+        "oc.term.oac.term-to-definition",
+        "oc.term.oac.definition-to-term",
+        "oc.term.hgso4.term-to-definition",
+        "oc.term.hgso4.definition-to-term",
+        "oc.term.h2so4.term-to-definition",
+        "oc.term.h2so4.definition-to-term",
+        "oc.term.h2.term-to-definition",
+        "oc.term.h2.definition-to-term",
+        "oc.term.pt.term-to-definition",
+        "oc.term.pt.definition-to-term",
+        "oc.term.lindlar.term-to-definition",
+        "oc.term.lindlar.definition-to-term",
+        "oc.term.sodium-metal.term-to-definition",
+        "oc.term.sodium-metal.definition-to-term",
+        "oc.term.peroxyacid.term-to-definition",
+        "oc.term.peroxyacid.definition-to-term",
+        "oc.term.mcpba.term-to-definition",
+        "oc.term.mcpba.definition-to-term",
+        "oc.term.oso4.term-to-definition",
+        "oc.term.oso4.definition-to-term",
+        "oc.term.nahso3.term-to-definition",
+        "oc.term.nahso3.definition-to-term",
+        "oc.term.kmno4.term-to-definition",
+        "oc.term.kmno4.definition-to-term",
+        "oc.term.o3.term-to-definition",
+        "oc.term.o3.definition-to-term",
+        "oc.term.dms.term-to-definition",
+        "oc.term.dms.definition-to-term",
+        "oc.term.dmso.term-to-definition",
+        "oc.term.dmso.definition-to-term",
+        "oc.term.zn.term-to-definition",
+        "oc.term.zn.definition-to-term",
+        "oc.term.nbs.term-to-definition",
+        "oc.term.nbs.definition-to-term",
+        "oc.term.chcl3.term-to-definition",
+        "oc.term.chcl3.definition-to-term",
+        "oc.term.carbene.term-to-definition",
+        "oc.term.carbene.definition-to-term",
+        "oc.term.ch2i2.term-to-definition",
+        "oc.term.ch2i2.definition-to-term",
+        "oc.term.zncu.term-to-definition",
+        "oc.term.zncu.definition-to-term",
+        "oc.term.ccl4.term-to-definition",
+        "oc.term.ccl4.definition-to-term",
+        "oc.term.rx.term-to-definition",
+        "oc.term.rx.definition-to-term",
+        "oc.term.chi3.term-to-definition",
+        "oc.term.chi3.definition-to-term",
+        "oc.term.co2.term-to-definition",
+        "oc.term.co2.definition-to-term",
+        "oc.term.formaldehyde.term-to-definition",
+        "oc.term.formaldehyde.definition-to-term"
+      ]
     }
   ],
   "cards": [
@@ -1637,6 +2186,2611 @@
       "id": "oc.docx.compare.complete-reduction",
       "stage": 2,
       "type": "comparison"
+    },
+    {
+      "id": "oc.group.alkene.name-to-structure",
+      "stage": 3,
+      "type": "concept"
+    },
+    {
+      "id": "oc.group.alkene.structure-to-name",
+      "stage": 3,
+      "type": "concept"
+    },
+    {
+      "id": "oc.group.alkyne.name-to-structure",
+      "stage": 3,
+      "type": "concept"
+    },
+    {
+      "id": "oc.group.alkyne.structure-to-name",
+      "stage": 3,
+      "type": "concept"
+    },
+    {
+      "id": "oc.group.arene.name-to-structure",
+      "stage": 3,
+      "type": "concept"
+    },
+    {
+      "id": "oc.group.arene.structure-to-name",
+      "stage": 3,
+      "type": "concept"
+    },
+    {
+      "id": "oc.group.haloalkane.name-to-structure",
+      "stage": 3,
+      "type": "concept"
+    },
+    {
+      "id": "oc.group.haloalkane.structure-to-name",
+      "stage": 3,
+      "type": "concept"
+    },
+    {
+      "id": "oc.group.alcohol.name-to-structure",
+      "stage": 3,
+      "type": "concept"
+    },
+    {
+      "id": "oc.group.alcohol.structure-to-name",
+      "stage": 3,
+      "type": "concept"
+    },
+    {
+      "id": "oc.group.phenol.name-to-structure",
+      "stage": 3,
+      "type": "concept"
+    },
+    {
+      "id": "oc.group.phenol.structure-to-name",
+      "stage": 3,
+      "type": "concept"
+    },
+    {
+      "id": "oc.group.ether.name-to-structure",
+      "stage": 3,
+      "type": "concept"
+    },
+    {
+      "id": "oc.group.ether.structure-to-name",
+      "stage": 3,
+      "type": "concept"
+    },
+    {
+      "id": "oc.group.epoxide.name-to-structure",
+      "stage": 3,
+      "type": "concept"
+    },
+    {
+      "id": "oc.group.epoxide.structure-to-name",
+      "stage": 3,
+      "type": "concept"
+    },
+    {
+      "id": "oc.group.peroxide.name-to-structure",
+      "stage": 3,
+      "type": "concept"
+    },
+    {
+      "id": "oc.group.peroxide.structure-to-name",
+      "stage": 3,
+      "type": "concept"
+    },
+    {
+      "id": "oc.group.thiol.name-to-structure",
+      "stage": 3,
+      "type": "concept"
+    },
+    {
+      "id": "oc.group.thiol.structure-to-name",
+      "stage": 3,
+      "type": "concept"
+    },
+    {
+      "id": "oc.group.sulfide.name-to-structure",
+      "stage": 3,
+      "type": "concept"
+    },
+    {
+      "id": "oc.group.sulfide.structure-to-name",
+      "stage": 3,
+      "type": "concept"
+    },
+    {
+      "id": "oc.group.disulfide.name-to-structure",
+      "stage": 3,
+      "type": "concept"
+    },
+    {
+      "id": "oc.group.disulfide.structure-to-name",
+      "stage": 3,
+      "type": "concept"
+    },
+    {
+      "id": "oc.group.sulfoxide.name-to-structure",
+      "stage": 3,
+      "type": "concept"
+    },
+    {
+      "id": "oc.group.sulfoxide.structure-to-name",
+      "stage": 3,
+      "type": "concept"
+    },
+    {
+      "id": "oc.group.sulfone.name-to-structure",
+      "stage": 3,
+      "type": "concept"
+    },
+    {
+      "id": "oc.group.sulfone.structure-to-name",
+      "stage": 3,
+      "type": "concept"
+    },
+    {
+      "id": "oc.group.sulfonic-acid.name-to-structure",
+      "stage": 3,
+      "type": "concept"
+    },
+    {
+      "id": "oc.group.sulfonic-acid.structure-to-name",
+      "stage": 3,
+      "type": "concept"
+    },
+    {
+      "id": "oc.group.primary-amine.name-to-structure",
+      "stage": 3,
+      "type": "concept"
+    },
+    {
+      "id": "oc.group.primary-amine.structure-to-name",
+      "stage": 3,
+      "type": "concept"
+    },
+    {
+      "id": "oc.group.secondary-amine.name-to-structure",
+      "stage": 3,
+      "type": "concept"
+    },
+    {
+      "id": "oc.group.secondary-amine.structure-to-name",
+      "stage": 3,
+      "type": "concept"
+    },
+    {
+      "id": "oc.group.tertiary-amine.name-to-structure",
+      "stage": 3,
+      "type": "concept"
+    },
+    {
+      "id": "oc.group.tertiary-amine.structure-to-name",
+      "stage": 3,
+      "type": "concept"
+    },
+    {
+      "id": "oc.group.ammonium.name-to-structure",
+      "stage": 3,
+      "type": "concept"
+    },
+    {
+      "id": "oc.group.ammonium.structure-to-name",
+      "stage": 3,
+      "type": "concept"
+    },
+    {
+      "id": "oc.group.nitrile.name-to-structure",
+      "stage": 3,
+      "type": "concept"
+    },
+    {
+      "id": "oc.group.nitrile.structure-to-name",
+      "stage": 3,
+      "type": "concept"
+    },
+    {
+      "id": "oc.group.nitro.name-to-structure",
+      "stage": 3,
+      "type": "concept"
+    },
+    {
+      "id": "oc.group.nitro.structure-to-name",
+      "stage": 3,
+      "type": "concept"
+    },
+    {
+      "id": "oc.group.imine.name-to-structure",
+      "stage": 3,
+      "type": "concept"
+    },
+    {
+      "id": "oc.group.imine.structure-to-name",
+      "stage": 3,
+      "type": "concept"
+    },
+    {
+      "id": "oc.group.enamine.name-to-structure",
+      "stage": 3,
+      "type": "concept"
+    },
+    {
+      "id": "oc.group.enamine.structure-to-name",
+      "stage": 3,
+      "type": "concept"
+    },
+    {
+      "id": "oc.group.aldehyde.name-to-structure",
+      "stage": 3,
+      "type": "concept"
+    },
+    {
+      "id": "oc.group.aldehyde.structure-to-name",
+      "stage": 3,
+      "type": "concept"
+    },
+    {
+      "id": "oc.group.ketone.name-to-structure",
+      "stage": 3,
+      "type": "concept"
+    },
+    {
+      "id": "oc.group.ketone.structure-to-name",
+      "stage": 3,
+      "type": "concept"
+    },
+    {
+      "id": "oc.group.carboxylic-acid.name-to-structure",
+      "stage": 3,
+      "type": "concept"
+    },
+    {
+      "id": "oc.group.carboxylic-acid.structure-to-name",
+      "stage": 3,
+      "type": "concept"
+    },
+    {
+      "id": "oc.group.carboxylate.name-to-structure",
+      "stage": 3,
+      "type": "concept"
+    },
+    {
+      "id": "oc.group.carboxylate.structure-to-name",
+      "stage": 3,
+      "type": "concept"
+    },
+    {
+      "id": "oc.group.ester.name-to-structure",
+      "stage": 3,
+      "type": "concept"
+    },
+    {
+      "id": "oc.group.ester.structure-to-name",
+      "stage": 3,
+      "type": "concept"
+    },
+    {
+      "id": "oc.group.amide.name-to-structure",
+      "stage": 3,
+      "type": "concept"
+    },
+    {
+      "id": "oc.group.amide.structure-to-name",
+      "stage": 3,
+      "type": "concept"
+    },
+    {
+      "id": "oc.group.acyl-halide.name-to-structure",
+      "stage": 3,
+      "type": "concept"
+    },
+    {
+      "id": "oc.group.acyl-halide.structure-to-name",
+      "stage": 3,
+      "type": "concept"
+    },
+    {
+      "id": "oc.group.anhydride.name-to-structure",
+      "stage": 3,
+      "type": "concept"
+    },
+    {
+      "id": "oc.group.anhydride.structure-to-name",
+      "stage": 3,
+      "type": "concept"
+    },
+    {
+      "id": "oc.group.thioester.name-to-structure",
+      "stage": 3,
+      "type": "concept"
+    },
+    {
+      "id": "oc.group.thioester.structure-to-name",
+      "stage": 3,
+      "type": "concept"
+    },
+    {
+      "id": "oc.group.hemiacetal.name-to-structure",
+      "stage": 3,
+      "type": "concept"
+    },
+    {
+      "id": "oc.group.hemiacetal.structure-to-name",
+      "stage": 3,
+      "type": "concept"
+    },
+    {
+      "id": "oc.group.acetal.name-to-structure",
+      "stage": 3,
+      "type": "concept"
+    },
+    {
+      "id": "oc.group.acetal.structure-to-name",
+      "stage": 3,
+      "type": "concept"
+    },
+    {
+      "id": "oc.group.phosphate.name-to-structure",
+      "stage": 3,
+      "type": "concept"
+    },
+    {
+      "id": "oc.group.phosphate.structure-to-name",
+      "stage": 3,
+      "type": "concept"
+    },
+    {
+      "id": "oc.group.carbonyl.name-to-structure",
+      "stage": 3,
+      "type": "concept"
+    },
+    {
+      "id": "oc.group.carbonyl.structure-to-name",
+      "stage": 3,
+      "type": "concept"
+    },
+    {
+      "id": "oc.group.hydroxyl.name-to-structure",
+      "stage": 3,
+      "type": "concept"
+    },
+    {
+      "id": "oc.group.hydroxyl.structure-to-name",
+      "stage": 3,
+      "type": "concept"
+    },
+    {
+      "id": "oc.group.methyl.name-to-structure",
+      "stage": 3,
+      "type": "concept"
+    },
+    {
+      "id": "oc.group.methyl.structure-to-name",
+      "stage": 3,
+      "type": "concept"
+    },
+    {
+      "id": "oc.group.ethyl.name-to-structure",
+      "stage": 3,
+      "type": "concept"
+    },
+    {
+      "id": "oc.group.ethyl.structure-to-name",
+      "stage": 3,
+      "type": "concept"
+    },
+    {
+      "id": "oc.group.propyl.name-to-structure",
+      "stage": 3,
+      "type": "concept"
+    },
+    {
+      "id": "oc.group.propyl.structure-to-name",
+      "stage": 3,
+      "type": "concept"
+    },
+    {
+      "id": "oc.group.isopropyl.name-to-structure",
+      "stage": 3,
+      "type": "concept"
+    },
+    {
+      "id": "oc.group.isopropyl.structure-to-name",
+      "stage": 3,
+      "type": "concept"
+    },
+    {
+      "id": "oc.group.butyl.name-to-structure",
+      "stage": 3,
+      "type": "concept"
+    },
+    {
+      "id": "oc.group.butyl.structure-to-name",
+      "stage": 3,
+      "type": "concept"
+    },
+    {
+      "id": "oc.group.sec-butyl.name-to-structure",
+      "stage": 3,
+      "type": "concept"
+    },
+    {
+      "id": "oc.group.sec-butyl.structure-to-name",
+      "stage": 3,
+      "type": "concept"
+    },
+    {
+      "id": "oc.group.isobutyl.name-to-structure",
+      "stage": 3,
+      "type": "concept"
+    },
+    {
+      "id": "oc.group.isobutyl.structure-to-name",
+      "stage": 3,
+      "type": "concept"
+    },
+    {
+      "id": "oc.group.tert-butyl.name-to-structure",
+      "stage": 3,
+      "type": "concept"
+    },
+    {
+      "id": "oc.group.tert-butyl.structure-to-name",
+      "stage": 3,
+      "type": "concept"
+    },
+    {
+      "id": "oc.group.vinyl.name-to-structure",
+      "stage": 3,
+      "type": "concept"
+    },
+    {
+      "id": "oc.group.vinyl.structure-to-name",
+      "stage": 3,
+      "type": "concept"
+    },
+    {
+      "id": "oc.group.allyl.name-to-structure",
+      "stage": 3,
+      "type": "concept"
+    },
+    {
+      "id": "oc.group.allyl.structure-to-name",
+      "stage": 3,
+      "type": "concept"
+    },
+    {
+      "id": "oc.group.phenyl.name-to-structure",
+      "stage": 3,
+      "type": "concept"
+    },
+    {
+      "id": "oc.group.phenyl.structure-to-name",
+      "stage": 3,
+      "type": "concept"
+    },
+    {
+      "id": "oc.group.benzyl.name-to-structure",
+      "stage": 3,
+      "type": "concept"
+    },
+    {
+      "id": "oc.group.benzyl.structure-to-name",
+      "stage": 3,
+      "type": "concept"
+    },
+    {
+      "id": "oc.vocab.markovnikov.term-to-picture",
+      "stage": 4,
+      "type": "concept"
+    },
+    {
+      "id": "oc.vocab.markovnikov.picture-to-term",
+      "stage": 4,
+      "type": "concept"
+    },
+    {
+      "id": "oc.vocab.anti-markovnikov.term-to-picture",
+      "stage": 4,
+      "type": "concept"
+    },
+    {
+      "id": "oc.vocab.anti-markovnikov.picture-to-term",
+      "stage": 4,
+      "type": "concept"
+    },
+    {
+      "id": "oc.vocab.hydrohalogenation.term-to-picture",
+      "stage": 4,
+      "type": "concept"
+    },
+    {
+      "id": "oc.vocab.hydrohalogenation.picture-to-term",
+      "stage": 4,
+      "type": "concept"
+    },
+    {
+      "id": "oc.vocab.hydration.term-to-picture",
+      "stage": 4,
+      "type": "concept"
+    },
+    {
+      "id": "oc.vocab.hydration.picture-to-term",
+      "stage": 4,
+      "type": "concept"
+    },
+    {
+      "id": "oc.vocab.hydrogenation.term-to-picture",
+      "stage": 4,
+      "type": "concept"
+    },
+    {
+      "id": "oc.vocab.hydrogenation.picture-to-term",
+      "stage": 4,
+      "type": "concept"
+    },
+    {
+      "id": "oc.vocab.halogenation.term-to-picture",
+      "stage": 4,
+      "type": "concept"
+    },
+    {
+      "id": "oc.vocab.halogenation.picture-to-term",
+      "stage": 4,
+      "type": "concept"
+    },
+    {
+      "id": "oc.vocab.hydroboration-oxidation.term-to-picture",
+      "stage": 4,
+      "type": "concept"
+    },
+    {
+      "id": "oc.vocab.hydroboration-oxidation.picture-to-term",
+      "stage": 4,
+      "type": "concept"
+    },
+    {
+      "id": "oc.vocab.acid-hydration.term-to-picture",
+      "stage": 4,
+      "type": "concept"
+    },
+    {
+      "id": "oc.vocab.acid-hydration.picture-to-term",
+      "stage": 4,
+      "type": "concept"
+    },
+    {
+      "id": "oc.vocab.syn-addition.term-to-picture",
+      "stage": 4,
+      "type": "concept"
+    },
+    {
+      "id": "oc.vocab.syn-addition.picture-to-term",
+      "stage": 4,
+      "type": "concept"
+    },
+    {
+      "id": "oc.vocab.anti-addition.term-to-picture",
+      "stage": 4,
+      "type": "concept"
+    },
+    {
+      "id": "oc.vocab.anti-addition.picture-to-term",
+      "stage": 4,
+      "type": "concept"
+    },
+    {
+      "id": "oc.vocab.addition.term-to-picture",
+      "stage": 4,
+      "type": "concept"
+    },
+    {
+      "id": "oc.vocab.addition.picture-to-term",
+      "stage": 4,
+      "type": "concept"
+    },
+    {
+      "id": "oc.vocab.elimination.term-to-picture",
+      "stage": 4,
+      "type": "concept"
+    },
+    {
+      "id": "oc.vocab.elimination.picture-to-term",
+      "stage": 4,
+      "type": "concept"
+    },
+    {
+      "id": "oc.vocab.substitution.term-to-picture",
+      "stage": 4,
+      "type": "concept"
+    },
+    {
+      "id": "oc.vocab.substitution.picture-to-term",
+      "stage": 4,
+      "type": "concept"
+    },
+    {
+      "id": "oc.vocab.oxidation.term-to-picture",
+      "stage": 4,
+      "type": "concept"
+    },
+    {
+      "id": "oc.vocab.oxidation.picture-to-term",
+      "stage": 4,
+      "type": "concept"
+    },
+    {
+      "id": "oc.vocab.reduction.term-to-picture",
+      "stage": 4,
+      "type": "concept"
+    },
+    {
+      "id": "oc.vocab.reduction.picture-to-term",
+      "stage": 4,
+      "type": "concept"
+    },
+    {
+      "id": "oc.vocab.geminal.term-to-picture",
+      "stage": 4,
+      "type": "concept"
+    },
+    {
+      "id": "oc.vocab.geminal.picture-to-term",
+      "stage": 4,
+      "type": "concept"
+    },
+    {
+      "id": "oc.vocab.vicinal.term-to-picture",
+      "stage": 4,
+      "type": "concept"
+    },
+    {
+      "id": "oc.vocab.vicinal.picture-to-term",
+      "stage": 4,
+      "type": "concept"
+    },
+    {
+      "id": "oc.vocab.terminal-alkyne.term-to-picture",
+      "stage": 4,
+      "type": "concept"
+    },
+    {
+      "id": "oc.vocab.terminal-alkyne.picture-to-term",
+      "stage": 4,
+      "type": "concept"
+    },
+    {
+      "id": "oc.vocab.internal-alkyne.term-to-picture",
+      "stage": 4,
+      "type": "concept"
+    },
+    {
+      "id": "oc.vocab.internal-alkyne.picture-to-term",
+      "stage": 4,
+      "type": "concept"
+    },
+    {
+      "id": "oc.vocab.tautomerization.term-to-picture",
+      "stage": 4,
+      "type": "concept"
+    },
+    {
+      "id": "oc.vocab.tautomerization.picture-to-term",
+      "stage": 4,
+      "type": "concept"
+    },
+    {
+      "id": "oc.vocab.epoxidation.term-to-picture",
+      "stage": 4,
+      "type": "concept"
+    },
+    {
+      "id": "oc.vocab.epoxidation.picture-to-term",
+      "stage": 4,
+      "type": "concept"
+    },
+    {
+      "id": "oc.vocab.dihydroxylation.term-to-picture",
+      "stage": 4,
+      "type": "concept"
+    },
+    {
+      "id": "oc.vocab.dihydroxylation.picture-to-term",
+      "stage": 4,
+      "type": "concept"
+    },
+    {
+      "id": "oc.process.a01.name-to-process",
+      "stage": 5,
+      "type": "concept"
+    },
+    {
+      "id": "oc.process.a01.process-to-name",
+      "stage": 5,
+      "type": "concept"
+    },
+    {
+      "id": "oc.process.a01.example-to-process",
+      "stage": 5,
+      "type": "concept"
+    },
+    {
+      "id": "oc.process.a02.name-to-process",
+      "stage": 5,
+      "type": "concept"
+    },
+    {
+      "id": "oc.process.a02.process-to-name",
+      "stage": 5,
+      "type": "concept"
+    },
+    {
+      "id": "oc.process.a02.example-to-process",
+      "stage": 5,
+      "type": "concept"
+    },
+    {
+      "id": "oc.process.a03a.name-to-process",
+      "stage": 5,
+      "type": "concept"
+    },
+    {
+      "id": "oc.process.a03a.process-to-name",
+      "stage": 5,
+      "type": "concept"
+    },
+    {
+      "id": "oc.process.a03a.example-to-process",
+      "stage": 5,
+      "type": "concept"
+    },
+    {
+      "id": "oc.process.a03b.name-to-process",
+      "stage": 5,
+      "type": "concept"
+    },
+    {
+      "id": "oc.process.a03b.process-to-name",
+      "stage": 5,
+      "type": "concept"
+    },
+    {
+      "id": "oc.process.a03b.example-to-process",
+      "stage": 5,
+      "type": "concept"
+    },
+    {
+      "id": "oc.process.a04.name-to-process",
+      "stage": 5,
+      "type": "concept"
+    },
+    {
+      "id": "oc.process.a04.process-to-name",
+      "stage": 5,
+      "type": "concept"
+    },
+    {
+      "id": "oc.process.a04.example-to-process",
+      "stage": 5,
+      "type": "concept"
+    },
+    {
+      "id": "oc.process.a05.name-to-process",
+      "stage": 5,
+      "type": "concept"
+    },
+    {
+      "id": "oc.process.a05.process-to-name",
+      "stage": 5,
+      "type": "concept"
+    },
+    {
+      "id": "oc.process.a05.example-to-process",
+      "stage": 5,
+      "type": "concept"
+    },
+    {
+      "id": "oc.process.a06.name-to-process",
+      "stage": 5,
+      "type": "concept"
+    },
+    {
+      "id": "oc.process.a06.process-to-name",
+      "stage": 5,
+      "type": "concept"
+    },
+    {
+      "id": "oc.process.a06.example-to-process",
+      "stage": 5,
+      "type": "concept"
+    },
+    {
+      "id": "oc.process.a07.name-to-process",
+      "stage": 5,
+      "type": "concept"
+    },
+    {
+      "id": "oc.process.a07.process-to-name",
+      "stage": 5,
+      "type": "concept"
+    },
+    {
+      "id": "oc.process.a07.example-to-process",
+      "stage": 5,
+      "type": "concept"
+    },
+    {
+      "id": "oc.process.a08.name-to-process",
+      "stage": 5,
+      "type": "concept"
+    },
+    {
+      "id": "oc.process.a08.process-to-name",
+      "stage": 5,
+      "type": "concept"
+    },
+    {
+      "id": "oc.process.a08.example-to-process",
+      "stage": 5,
+      "type": "concept"
+    },
+    {
+      "id": "oc.process.a09a.name-to-process",
+      "stage": 5,
+      "type": "concept"
+    },
+    {
+      "id": "oc.process.a09a.process-to-name",
+      "stage": 5,
+      "type": "concept"
+    },
+    {
+      "id": "oc.process.a09a.example-to-process",
+      "stage": 5,
+      "type": "concept"
+    },
+    {
+      "id": "oc.process.a09b.name-to-process",
+      "stage": 5,
+      "type": "concept"
+    },
+    {
+      "id": "oc.process.a09b.process-to-name",
+      "stage": 5,
+      "type": "concept"
+    },
+    {
+      "id": "oc.process.a09b.example-to-process",
+      "stage": 5,
+      "type": "concept"
+    },
+    {
+      "id": "oc.process.a10.name-to-process",
+      "stage": 5,
+      "type": "concept"
+    },
+    {
+      "id": "oc.process.a10.process-to-name",
+      "stage": 5,
+      "type": "concept"
+    },
+    {
+      "id": "oc.process.a10.example-to-process",
+      "stage": 5,
+      "type": "concept"
+    },
+    {
+      "id": "oc.process.a11.name-to-process",
+      "stage": 5,
+      "type": "concept"
+    },
+    {
+      "id": "oc.process.a11.process-to-name",
+      "stage": 5,
+      "type": "concept"
+    },
+    {
+      "id": "oc.process.a11.example-to-process",
+      "stage": 5,
+      "type": "concept"
+    },
+    {
+      "id": "oc.process.a12.name-to-process",
+      "stage": 5,
+      "type": "concept"
+    },
+    {
+      "id": "oc.process.a12.process-to-name",
+      "stage": 5,
+      "type": "concept"
+    },
+    {
+      "id": "oc.process.a12.example-to-process",
+      "stage": 5,
+      "type": "concept"
+    },
+    {
+      "id": "oc.process.a13.name-to-process",
+      "stage": 5,
+      "type": "concept"
+    },
+    {
+      "id": "oc.process.a13.process-to-name",
+      "stage": 5,
+      "type": "concept"
+    },
+    {
+      "id": "oc.process.a13.example-to-process",
+      "stage": 5,
+      "type": "concept"
+    },
+    {
+      "id": "oc.process.a14.name-to-process",
+      "stage": 5,
+      "type": "concept"
+    },
+    {
+      "id": "oc.process.a14.process-to-name",
+      "stage": 5,
+      "type": "concept"
+    },
+    {
+      "id": "oc.process.a14.example-to-process",
+      "stage": 5,
+      "type": "concept"
+    },
+    {
+      "id": "oc.process.b01a.name-to-process",
+      "stage": 5,
+      "type": "concept"
+    },
+    {
+      "id": "oc.process.b01a.process-to-name",
+      "stage": 5,
+      "type": "concept"
+    },
+    {
+      "id": "oc.process.b01a.example-to-process",
+      "stage": 5,
+      "type": "concept"
+    },
+    {
+      "id": "oc.process.b01b.name-to-process",
+      "stage": 5,
+      "type": "concept"
+    },
+    {
+      "id": "oc.process.b01b.process-to-name",
+      "stage": 5,
+      "type": "concept"
+    },
+    {
+      "id": "oc.process.b01b.example-to-process",
+      "stage": 5,
+      "type": "concept"
+    },
+    {
+      "id": "oc.process.b02.name-to-process",
+      "stage": 5,
+      "type": "concept"
+    },
+    {
+      "id": "oc.process.b02.process-to-name",
+      "stage": 5,
+      "type": "concept"
+    },
+    {
+      "id": "oc.process.b02.example-to-process",
+      "stage": 5,
+      "type": "concept"
+    },
+    {
+      "id": "oc.process.b03.name-to-process",
+      "stage": 5,
+      "type": "concept"
+    },
+    {
+      "id": "oc.process.b03.process-to-name",
+      "stage": 5,
+      "type": "concept"
+    },
+    {
+      "id": "oc.process.b03.example-to-process",
+      "stage": 5,
+      "type": "concept"
+    },
+    {
+      "id": "oc.process.b04.name-to-process",
+      "stage": 5,
+      "type": "concept"
+    },
+    {
+      "id": "oc.process.b04.process-to-name",
+      "stage": 5,
+      "type": "concept"
+    },
+    {
+      "id": "oc.process.b04.example-to-process",
+      "stage": 5,
+      "type": "concept"
+    },
+    {
+      "id": "oc.process.b05.name-to-process",
+      "stage": 5,
+      "type": "concept"
+    },
+    {
+      "id": "oc.process.b05.process-to-name",
+      "stage": 5,
+      "type": "concept"
+    },
+    {
+      "id": "oc.process.b05.example-to-process",
+      "stage": 5,
+      "type": "concept"
+    },
+    {
+      "id": "oc.process.b06.name-to-process",
+      "stage": 5,
+      "type": "concept"
+    },
+    {
+      "id": "oc.process.b06.process-to-name",
+      "stage": 5,
+      "type": "concept"
+    },
+    {
+      "id": "oc.process.b06.example-to-process",
+      "stage": 5,
+      "type": "concept"
+    },
+    {
+      "id": "oc.process.b07.name-to-process",
+      "stage": 5,
+      "type": "concept"
+    },
+    {
+      "id": "oc.process.b07.process-to-name",
+      "stage": 5,
+      "type": "concept"
+    },
+    {
+      "id": "oc.process.b07.example-to-process",
+      "stage": 5,
+      "type": "concept"
+    },
+    {
+      "id": "oc.process.b08.name-to-process",
+      "stage": 5,
+      "type": "concept"
+    },
+    {
+      "id": "oc.process.b08.process-to-name",
+      "stage": 5,
+      "type": "concept"
+    },
+    {
+      "id": "oc.process.b08.example-to-process",
+      "stage": 5,
+      "type": "concept"
+    },
+    {
+      "id": "oc.process.b09.name-to-process",
+      "stage": 5,
+      "type": "concept"
+    },
+    {
+      "id": "oc.process.b09.process-to-name",
+      "stage": 5,
+      "type": "concept"
+    },
+    {
+      "id": "oc.process.b09.example-to-process",
+      "stage": 5,
+      "type": "concept"
+    },
+    {
+      "id": "oc.process.b10.name-to-process",
+      "stage": 5,
+      "type": "concept"
+    },
+    {
+      "id": "oc.process.b10.process-to-name",
+      "stage": 5,
+      "type": "concept"
+    },
+    {
+      "id": "oc.process.b10.example-to-process",
+      "stage": 5,
+      "type": "concept"
+    },
+    {
+      "id": "oc.process.b11.name-to-process",
+      "stage": 5,
+      "type": "concept"
+    },
+    {
+      "id": "oc.process.b11.process-to-name",
+      "stage": 5,
+      "type": "concept"
+    },
+    {
+      "id": "oc.process.b11.example-to-process",
+      "stage": 5,
+      "type": "concept"
+    },
+    {
+      "id": "oc.process.b12.name-to-process",
+      "stage": 5,
+      "type": "concept"
+    },
+    {
+      "id": "oc.process.b12.process-to-name",
+      "stage": 5,
+      "type": "concept"
+    },
+    {
+      "id": "oc.process.b12.example-to-process",
+      "stage": 5,
+      "type": "concept"
+    },
+    {
+      "id": "oc.process.b13.name-to-process",
+      "stage": 5,
+      "type": "concept"
+    },
+    {
+      "id": "oc.process.b13.process-to-name",
+      "stage": 5,
+      "type": "concept"
+    },
+    {
+      "id": "oc.process.b13.example-to-process",
+      "stage": 5,
+      "type": "concept"
+    },
+    {
+      "id": "oc.process.a07-nbs.name-to-process",
+      "stage": 5,
+      "type": "concept"
+    },
+    {
+      "id": "oc.process.a07-nbs.process-to-name",
+      "stage": 5,
+      "type": "concept"
+    },
+    {
+      "id": "oc.process.a07-nbs.example-to-process",
+      "stage": 5,
+      "type": "concept"
+    },
+    {
+      "id": "oc.process.a08-epoxide.name-to-process",
+      "stage": 5,
+      "type": "concept"
+    },
+    {
+      "id": "oc.process.a08-epoxide.process-to-name",
+      "stage": 5,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.substrate.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.substrate.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.reagent.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.reagent.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.product.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.product.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.intermediate.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.intermediate.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.mechanism.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.mechanism.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.nucleophile.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.nucleophile.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.electrophile.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.electrophile.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.carbocation.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.carbocation.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.carbanion.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.carbanion.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.radical.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.radical.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.radical-initiator.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.radical-initiator.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.homolysis.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.homolysis.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.heterolysis.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.heterolysis.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.halonium.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.halonium.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.bromonium.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.bromonium.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.carbocation-rearrangement.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.carbocation-rearrangement.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.hydride-shift.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.hydride-shift.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.alkyl-shift.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.alkyl-shift.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.leaving-group.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.leaving-group.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.sn2.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.sn2.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.e2.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.e2.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.dehydrohalogenation.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.dehydrohalogenation.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.alkylation.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.alkylation.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.cleavage.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.cleavage.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.ring-opening.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.ring-opening.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.tautomer.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.tautomer.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.resonance.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.resonance.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.protonation.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.protonation.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.deprotonation.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.deprotonation.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.acid.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.acid.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.base.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.base.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.catalyst.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.catalyst.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.poisoned-catalyst.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.poisoned-catalyst.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.solvent.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.solvent.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.nonnucleophilic.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.nonnucleophilic.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.workup.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.workup.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.reductive-workup.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.reductive-workup.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.oxidant.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.oxidant.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.reductant.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.reductant.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.concerted.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.concerted.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.stepwise.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.stepwise.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.transition-state.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.transition-state.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.chain-reaction.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.chain-reaction.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.initiation.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.initiation.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.propagation.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.propagation.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.termination.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.termination.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.regioisomer.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.regioisomer.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.major-product.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.major-product.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.minor-product.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.minor-product.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.equilibrium.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.equilibrium.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.regioselectivity.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.regioselectivity.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.stereochemistry.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.stereochemistry.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.stereoselectivity.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.stereoselectivity.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.stereospecificity.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.stereospecificity.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.nonstereospecific.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.nonstereospecific.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.cis.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.cis.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.trans.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.trans.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.e-geometry.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.e-geometry.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.z-geometry.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.z-geometry.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.cip-priority.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.cip-priority.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.stereoisomer.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.stereoisomer.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.constitutional-isomer.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.constitutional-isomer.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.enantiomer.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.enantiomer.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.diastereomer.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.diastereomer.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.racemic.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.racemic.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.chiral.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.chiral.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.achiral.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.achiral.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.stereocenter.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.stereocenter.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.wedge.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.wedge.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.dash.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.dash.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.skeletal.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.skeletal.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.substituent.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.substituent.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.more-substituted.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.more-substituted.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.primary-carbon.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.primary-carbon.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.secondary-carbon.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.secondary-carbon.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.tertiary-carbon.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.tertiary-carbon.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.steric-hindrance.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.steric-hindrance.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.sigma-bond.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.sigma-bond.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.pi-bond.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.pi-bond.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.sp.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.sp.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.sp2.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.sp2.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.sp3.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.sp3.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.saturated.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.saturated.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.unsaturated.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.unsaturated.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.alkane.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.alkane.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.enol.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.enol.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.acetylide.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.acetylide.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.vinyl-halide.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.vinyl-halide.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.allylic.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.allylic.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.halohydrin.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.halohydrin.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.diol.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.diol.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.geminal-dihalide.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.geminal-dihalide.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.vicinal-dihalide.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.vicinal-dihalide.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.r-symbol.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.r-symbol.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.x-symbol.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.x-symbol.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.x2-symbol.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.x2-symbol.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.hx-symbol.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.hx-symbol.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.equivalent.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.equivalent.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.excess.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.excess.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.steps.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.steps.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.aqueous.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.aqueous.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.liquid-ammonia.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.liquid-ammonia.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.roor.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.roor.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.hbr.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.hbr.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.br2.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.br2.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.h3o.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.h3o.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.naoh.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.naoh.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.koh.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.koh.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.nanh2.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.nanh2.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.nabh4.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.nabh4.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.bh3.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.bh3.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.thf.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.thf.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.borane-complex.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.borane-complex.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.bulky-borane.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.bulky-borane.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.h2o2.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.h2o2.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.hgoac.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.hgoac.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.oac.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.oac.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.hgso4.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.hgso4.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.h2so4.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.h2so4.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.h2.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.h2.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.pt.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.pt.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.lindlar.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.lindlar.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.sodium-metal.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.sodium-metal.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.peroxyacid.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.peroxyacid.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.mcpba.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.mcpba.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.oso4.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.oso4.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.nahso3.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.nahso3.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.kmno4.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.kmno4.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.o3.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.o3.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.dms.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.dms.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.dmso.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.dmso.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.zn.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.zn.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.nbs.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.nbs.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.chcl3.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.chcl3.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.carbene.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.carbene.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.ch2i2.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.ch2i2.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.zncu.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.zncu.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.ccl4.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.ccl4.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.rx.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.rx.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.chi3.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.chi3.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.co2.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.co2.definition-to-term",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.formaldehyde.term-to-definition",
+      "stage": 6,
+      "type": "concept"
+    },
+    {
+      "id": "oc.term.formaldehyde.definition-to-term",
+      "stage": 6,
+      "type": "concept"
     }
   ]
 }

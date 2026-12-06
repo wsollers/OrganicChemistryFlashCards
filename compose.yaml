@@ -1,0 +1,18 @@
+services:
+  cards:
+    build: .
+    image: organic-chemistry-tools:latest
+    network_mode: none
+    volumes:
+      - ./flashcards:/work/flashcards:ro
+      - ./knowledge:/work/knowledge:ro
+      - ./database:/work/database
+    entrypoint: [python, /opt/flashcard-tools/catalog.py]
+    command: [stats]
+  pdf:
+    build: .
+    image: organic-chemistry-tools:latest
+    network_mode: none
+    volumes:
+      - ./database:/work/database
+    entrypoint: [python, /opt/flashcard-tools/export-pdf.py]

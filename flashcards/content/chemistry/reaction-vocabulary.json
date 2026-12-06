@@ -1,0 +1,4148 @@
+[
+  {
+    "type": "concept",
+    "stage": 4,
+    "topic": "Reaction vocabulary",
+    "difficulty": "basic",
+    "source": {
+      "note": "Original study wording and schematics. Reference: IUPAC Gold Book, Markownikoff rule (also defines anti-Markovnikov addition).",
+      "url": "https://goldbook.iupac.org/terms/view/M03707"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Reaction vocabulary",
+      "illustrated"
+    ],
+    "pairId": "oc.vocab.markovnikov",
+    "id": "oc.vocab.markovnikov.term-to-picture",
+    "direction": "term-to-picture",
+    "front": "Markovnikov addition: define this term and sketch an example.",
+    "back": "A regioselectivity pattern for addition of HX (or H and OH) to an unsymmetrical alkene: H goes to the carbon with more H atoms, and X or OH to the more substituted carbon in the usual simple cases. It describes orientation, not a single named mechanism.",
+    "backIllustration": {
+      "description": "CH₃–CH=CH₂ plus HBr gives CH₃–CH(Br)–CH₃ as the major product; no peroxides.",
+      "panels": [
+        {
+          "atoms": [
+            {
+              "label": "CH₃",
+              "x": 50,
+              "y": 110
+            },
+            {
+              "label": "CH",
+              "x": 220,
+              "y": 110
+            },
+            {
+              "label": "CH₂",
+              "x": 390,
+              "y": 110
+            }
+          ],
+          "bonds": [
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              2,
+              2
+            ]
+          ],
+          "label": ""
+        },
+        {
+          "atoms": [
+            {
+              "label": "CH",
+              "x": 220,
+              "y": 110
+            },
+            {
+              "label": "CH₃",
+              "x": 105,
+              "y": 150
+            },
+            {
+              "label": "CH₃",
+              "x": 335,
+              "y": 150
+            },
+            {
+              "label": "Br",
+              "x": 220,
+              "y": 35
+            }
+          ],
+          "bonds": [
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              0,
+              2,
+              1
+            ],
+            [
+              0,
+              3,
+              1
+            ]
+          ],
+          "label": ""
+        }
+      ],
+      "caption": "Major product shown. Compare the carbon bearing Br with the original C=C.",
+      "steps": [
+        "HBr"
+      ]
+    },
+    "frontReview": {
+      "task": "define-or-draw",
+      "reason": "The name is the cue; the requested definition or drawing is on the back."
+    }
+  },
+  {
+    "type": "concept",
+    "stage": 4,
+    "topic": "Reaction vocabulary",
+    "difficulty": "basic",
+    "source": {
+      "note": "Original study wording and schematics. Reference: IUPAC Gold Book, Markownikoff rule (also defines anti-Markovnikov addition).",
+      "url": "https://goldbook.iupac.org/terms/view/M03707"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Reaction vocabulary",
+      "illustrated"
+    ],
+    "pairId": "oc.vocab.markovnikov",
+    "id": "oc.vocab.markovnikov.picture-to-term",
+    "direction": "picture-to-term",
+    "front": "Name the regiochemical orientation (which carbon receives H versus Br). Do not just name the reagent addition.",
+    "frontIllustration": {
+      "description": "CH₃–CH=CH₂ plus HBr gives CH₃–CH(Br)–CH₃ as the major product; no peroxides.",
+      "panels": [
+        {
+          "atoms": [
+            {
+              "label": "CH₃",
+              "x": 50,
+              "y": 110
+            },
+            {
+              "label": "CH",
+              "x": 220,
+              "y": 110
+            },
+            {
+              "label": "CH₂",
+              "x": 390,
+              "y": 110
+            }
+          ],
+          "bonds": [
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              2,
+              2
+            ]
+          ],
+          "label": ""
+        },
+        {
+          "atoms": [
+            {
+              "label": "CH",
+              "x": 220,
+              "y": 110
+            },
+            {
+              "label": "CH₃",
+              "x": 105,
+              "y": 150
+            },
+            {
+              "label": "CH₃",
+              "x": 335,
+              "y": 150
+            },
+            {
+              "label": "Br",
+              "x": 220,
+              "y": 35
+            }
+          ],
+          "bonds": [
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              0,
+              2,
+              1
+            ],
+            [
+              0,
+              3,
+              1
+            ]
+          ],
+          "label": ""
+        }
+      ],
+      "caption": "Read the atoms, bonds, and any reagent labels shown. Name the requested feature.",
+      "steps": [
+        "HBr"
+      ]
+    },
+    "back": "Markovnikov addition — A regioselectivity pattern for addition of HX (or H and OH) to an unsymmetrical alkene: H goes to the carbon with more H atoms, and X or OH to the more substituted carbon in the usual simple cases. It describes orientation, not a single named mechanism.",
+    "frontReview": {
+      "task": "identify",
+      "reason": "The structure or scheme is given for identification; its requested label is not printed on the front."
+    }
+  },
+  {
+    "type": "concept",
+    "stage": 4,
+    "topic": "Reaction vocabulary",
+    "difficulty": "basic",
+    "source": {
+      "note": "Original study wording and schematics. Reference: IUPAC Gold Book, Markownikoff rule (also defines anti-Markovnikov addition).",
+      "url": "https://goldbook.iupac.org/terms/view/M03707"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Reaction vocabulary",
+      "illustrated"
+    ],
+    "pairId": "oc.vocab.anti-markovnikov",
+    "id": "oc.vocab.anti-markovnikov.term-to-picture",
+    "direction": "term-to-picture",
+    "front": "Anti-Markovnikov addition: define this term and sketch an example.",
+    "back": "The opposite regiochemical orientation: the non-H group ends up at the less substituted alkene carbon. Radical addition of HBr with peroxides is one example; the peroxide effect does not generally work with HCl or HI.",
+    "backIllustration": {
+      "description": "CH₃–CH=CH₂ plus HBr under radical peroxide conditions gives CH₃–CH₂–CH₂Br.",
+      "panels": [
+        {
+          "atoms": [
+            {
+              "label": "CH₃",
+              "x": 50,
+              "y": 110
+            },
+            {
+              "label": "CH",
+              "x": 220,
+              "y": 110
+            },
+            {
+              "label": "CH₂",
+              "x": 390,
+              "y": 110
+            }
+          ],
+          "bonds": [
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              2,
+              2
+            ]
+          ],
+          "label": ""
+        },
+        {
+          "atoms": [
+            {
+              "label": "CH₃",
+              "x": 50,
+              "y": 110
+            },
+            {
+              "label": "CH₂",
+              "x": 220,
+              "y": 110
+            },
+            {
+              "label": "CH₂Br",
+              "x": 390,
+              "y": 110
+            }
+          ],
+          "bonds": [
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              2,
+              1
+            ]
+          ],
+          "label": ""
+        }
+      ],
+      "caption": "Major product shown; ROOR denotes a peroxide radical initiator.",
+      "steps": [
+        "HBr, ROOR"
+      ]
+    },
+    "frontReview": {
+      "task": "define-or-draw",
+      "reason": "The name is the cue; the requested definition or drawing is on the back."
+    }
+  },
+  {
+    "type": "concept",
+    "stage": 4,
+    "topic": "Reaction vocabulary",
+    "difficulty": "basic",
+    "source": {
+      "note": "Original study wording and schematics. Reference: IUPAC Gold Book, Markownikoff rule (also defines anti-Markovnikov addition).",
+      "url": "https://goldbook.iupac.org/terms/view/M03707"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Reaction vocabulary",
+      "illustrated"
+    ],
+    "pairId": "oc.vocab.anti-markovnikov",
+    "id": "oc.vocab.anti-markovnikov.picture-to-term",
+    "direction": "picture-to-term",
+    "front": "Name the regiochemical orientation (which carbon receives H versus Br). Do not just name the reagent addition.",
+    "frontIllustration": {
+      "description": "CH₃–CH=CH₂ plus HBr under radical peroxide conditions gives CH₃–CH₂–CH₂Br.",
+      "panels": [
+        {
+          "atoms": [
+            {
+              "label": "CH₃",
+              "x": 50,
+              "y": 110
+            },
+            {
+              "label": "CH",
+              "x": 220,
+              "y": 110
+            },
+            {
+              "label": "CH₂",
+              "x": 390,
+              "y": 110
+            }
+          ],
+          "bonds": [
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              2,
+              2
+            ]
+          ],
+          "label": ""
+        },
+        {
+          "atoms": [
+            {
+              "label": "CH₃",
+              "x": 50,
+              "y": 110
+            },
+            {
+              "label": "CH₂",
+              "x": 220,
+              "y": 110
+            },
+            {
+              "label": "CH₂Br",
+              "x": 390,
+              "y": 110
+            }
+          ],
+          "bonds": [
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              2,
+              1
+            ]
+          ],
+          "label": ""
+        }
+      ],
+      "caption": "Read the atoms, bonds, and any reagent labels shown. Name the requested feature.",
+      "steps": [
+        "HBr, ROOR"
+      ]
+    },
+    "back": "Anti-Markovnikov addition — The opposite regiochemical orientation: the non-H group ends up at the less substituted alkene carbon. Radical addition of HBr with peroxides is one example; the peroxide effect does not generally work with HCl or HI.",
+    "frontReview": {
+      "task": "identify",
+      "reason": "The structure or scheme is given for identification; its requested label is not printed on the front."
+    }
+  },
+  {
+    "type": "concept",
+    "stage": 4,
+    "topic": "Reaction vocabulary",
+    "difficulty": "basic",
+    "source": {
+      "note": "Original study wording and schematics. Reference: OpenStax Organic Chemistry, c-glossary.",
+      "url": "https://openstax.org/books/organic-chemistry/pages/c-glossary"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Reaction vocabulary",
+      "illustrated"
+    ],
+    "pairId": "oc.vocab.hydrohalogenation",
+    "id": "oc.vocab.hydrohalogenation.term-to-picture",
+    "direction": "term-to-picture",
+    "front": "Hydrohalogenation: define this term and sketch an example.",
+    "back": "Addition of H and a halogen across a multiple bond. The example adds HBr across an alkene to give an alkyl bromide.",
+    "backIllustration": {
+      "description": "CH₂=CH₂ + HBr becomes CH₃–CH₂Br.",
+      "panels": [
+        {
+          "atoms": [
+            {
+              "label": "CH₂",
+              "x": 50,
+              "y": 110
+            },
+            {
+              "label": "CH₂",
+              "x": 390,
+              "y": 110
+            }
+          ],
+          "bonds": [
+            [
+              0,
+              1,
+              2
+            ]
+          ],
+          "label": ""
+        },
+        {
+          "atoms": [
+            {
+              "label": "CH₃",
+              "x": 50,
+              "y": 110
+            },
+            {
+              "label": "CH₂Br",
+              "x": 390,
+              "y": 110
+            }
+          ],
+          "bonds": [
+            [
+              0,
+              1,
+              1
+            ]
+          ],
+          "label": ""
+        }
+      ],
+      "caption": "Schematic example; the definition describes the general pattern. Reagents and products are shown where needed.",
+      "steps": [
+        "HBr"
+      ]
+    },
+    "frontReview": {
+      "task": "define-or-draw",
+      "reason": "The name is the cue; the requested definition or drawing is on the back."
+    }
+  },
+  {
+    "type": "concept",
+    "stage": 4,
+    "topic": "Reaction vocabulary",
+    "difficulty": "basic",
+    "source": {
+      "note": "Original study wording and schematics. Reference: OpenStax Organic Chemistry, c-glossary.",
+      "url": "https://openstax.org/books/organic-chemistry/pages/c-glossary"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Reaction vocabulary",
+      "illustrated"
+    ],
+    "pairId": "oc.vocab.hydrohalogenation",
+    "id": "oc.vocab.hydrohalogenation.picture-to-term",
+    "direction": "picture-to-term",
+    "front": "What term describes the illustrated reaction or addition pattern? Name it and explain the key feature.",
+    "frontIllustration": {
+      "description": "CH₂=CH₂ + HBr becomes CH₃–CH₂Br.",
+      "panels": [
+        {
+          "atoms": [
+            {
+              "label": "CH₂",
+              "x": 50,
+              "y": 110
+            },
+            {
+              "label": "CH₂",
+              "x": 390,
+              "y": 110
+            }
+          ],
+          "bonds": [
+            [
+              0,
+              1,
+              2
+            ]
+          ],
+          "label": ""
+        },
+        {
+          "atoms": [
+            {
+              "label": "CH₃",
+              "x": 50,
+              "y": 110
+            },
+            {
+              "label": "CH₂Br",
+              "x": 390,
+              "y": 110
+            }
+          ],
+          "bonds": [
+            [
+              0,
+              1,
+              1
+            ]
+          ],
+          "label": ""
+        }
+      ],
+      "caption": "Read the atoms, bonds, and any reagent labels shown. Name the requested feature.",
+      "steps": [
+        "HBr"
+      ]
+    },
+    "back": "Hydrohalogenation — Addition of H and a halogen across a multiple bond. The example adds HBr across an alkene to give an alkyl bromide.",
+    "frontReview": {
+      "task": "identify",
+      "reason": "The structure or scheme is given for identification; its requested label is not printed on the front."
+    }
+  },
+  {
+    "type": "concept",
+    "stage": 4,
+    "topic": "Reaction vocabulary",
+    "difficulty": "basic",
+    "source": {
+      "note": "Original study wording and schematics. Reference: OpenStax Organic Chemistry, c-glossary.",
+      "url": "https://openstax.org/books/organic-chemistry/pages/c-glossary"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Reaction vocabulary",
+      "illustrated"
+    ],
+    "pairId": "oc.vocab.hydration",
+    "id": "oc.vocab.hydration.term-to-picture",
+    "direction": "term-to-picture",
+    "front": "Hydration: define this term and sketch an example.",
+    "back": "Net addition of H and OH across a multiple bond. Alkene hydration gives an alcohol; orientation depends on the method.",
+    "backIllustration": {
+      "description": "CH₂=CH₂ plus water gives CH₃–CH₂–OH under acid catalysis.",
+      "panels": [
+        {
+          "atoms": [
+            {
+              "label": "CH₂",
+              "x": 50,
+              "y": 110
+            },
+            {
+              "label": "CH₂",
+              "x": 390,
+              "y": 110
+            }
+          ],
+          "bonds": [
+            [
+              0,
+              1,
+              2
+            ]
+          ],
+          "label": ""
+        },
+        {
+          "atoms": [
+            {
+              "label": "CH₃",
+              "x": 50,
+              "y": 110
+            },
+            {
+              "label": "CH₂",
+              "x": 220,
+              "y": 110
+            },
+            {
+              "label": "OH",
+              "x": 390,
+              "y": 110
+            }
+          ],
+          "bonds": [
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              2,
+              1
+            ]
+          ],
+          "label": ""
+        }
+      ],
+      "caption": "Schematic example; the definition describes the general pattern. Reagents and products are shown where needed.",
+      "steps": [
+        "H₂O, H⁺"
+      ]
+    },
+    "frontReview": {
+      "task": "define-or-draw",
+      "reason": "The name is the cue; the requested definition or drawing is on the back."
+    }
+  },
+  {
+    "type": "concept",
+    "stage": 4,
+    "topic": "Reaction vocabulary",
+    "difficulty": "basic",
+    "source": {
+      "note": "Original study wording and schematics. Reference: OpenStax Organic Chemistry, c-glossary.",
+      "url": "https://openstax.org/books/organic-chemistry/pages/c-glossary"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Reaction vocabulary",
+      "illustrated"
+    ],
+    "pairId": "oc.vocab.hydration",
+    "id": "oc.vocab.hydration.picture-to-term",
+    "direction": "picture-to-term",
+    "front": "Name the net addition type based on which atoms of water are added.",
+    "frontIllustration": {
+      "description": "CH₂=CH₂ plus water gives CH₃–CH₂–OH under acid catalysis.",
+      "panels": [
+        {
+          "atoms": [
+            {
+              "label": "CH₂",
+              "x": 50,
+              "y": 110
+            },
+            {
+              "label": "CH₂",
+              "x": 390,
+              "y": 110
+            }
+          ],
+          "bonds": [
+            [
+              0,
+              1,
+              2
+            ]
+          ],
+          "label": ""
+        },
+        {
+          "atoms": [
+            {
+              "label": "CH₃",
+              "x": 50,
+              "y": 110
+            },
+            {
+              "label": "CH₂",
+              "x": 220,
+              "y": 110
+            },
+            {
+              "label": "OH",
+              "x": 390,
+              "y": 110
+            }
+          ],
+          "bonds": [
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              2,
+              1
+            ]
+          ],
+          "label": ""
+        }
+      ],
+      "caption": "Read the atoms, bonds, and any reagent labels shown. Name the requested feature.",
+      "steps": [
+        "H₂O, H⁺"
+      ]
+    },
+    "back": "Hydration — Net addition of H and OH across a multiple bond. Alkene hydration gives an alcohol; orientation depends on the method.",
+    "frontReview": {
+      "task": "identify",
+      "reason": "The structure or scheme is given for identification; its requested label is not printed on the front."
+    }
+  },
+  {
+    "type": "concept",
+    "stage": 4,
+    "topic": "Reaction vocabulary",
+    "difficulty": "basic",
+    "source": {
+      "note": "Original study wording and schematics. Reference: OpenStax Organic Chemistry, c-glossary.",
+      "url": "https://openstax.org/books/organic-chemistry/pages/c-glossary"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Reaction vocabulary",
+      "illustrated"
+    ],
+    "pairId": "oc.vocab.hydrogenation",
+    "id": "oc.vocab.hydrogenation.term-to-picture",
+    "direction": "term-to-picture",
+    "front": "Catalytic hydrogenation: define this term and sketch an example.",
+    "back": "Addition of H₂ across a multiple bond using a metal catalyst, reducing its bond order. Addition to an alkene is syn at the catalyst surface.",
+    "backIllustration": {
+      "description": "CH₂=CH₂ + H₂ becomes CH₃–CH₃ using Pd catalyst.",
+      "panels": [
+        {
+          "atoms": [
+            {
+              "label": "CH₂",
+              "x": 50,
+              "y": 110
+            },
+            {
+              "label": "CH₂",
+              "x": 390,
+              "y": 110
+            }
+          ],
+          "bonds": [
+            [
+              0,
+              1,
+              2
+            ]
+          ],
+          "label": ""
+        },
+        {
+          "atoms": [
+            {
+              "label": "CH₃",
+              "x": 50,
+              "y": 110
+            },
+            {
+              "label": "CH₃",
+              "x": 390,
+              "y": 110
+            }
+          ],
+          "bonds": [
+            [
+              0,
+              1,
+              1
+            ]
+          ],
+          "label": ""
+        }
+      ],
+      "caption": "Schematic example; the definition describes the general pattern. Reagents and products are shown where needed.",
+      "steps": [
+        "H₂, Pd"
+      ]
+    },
+    "frontReview": {
+      "task": "define-or-draw",
+      "reason": "The name is the cue; the requested definition or drawing is on the back."
+    }
+  },
+  {
+    "type": "concept",
+    "stage": 4,
+    "topic": "Reaction vocabulary",
+    "difficulty": "basic",
+    "source": {
+      "note": "Original study wording and schematics. Reference: OpenStax Organic Chemistry, c-glossary.",
+      "url": "https://openstax.org/books/organic-chemistry/pages/c-glossary"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Reaction vocabulary",
+      "illustrated"
+    ],
+    "pairId": "oc.vocab.hydrogenation",
+    "id": "oc.vocab.hydrogenation.picture-to-term",
+    "direction": "picture-to-term",
+    "front": "What term describes the illustrated reaction or addition pattern? Name it and explain the key feature.",
+    "frontIllustration": {
+      "description": "CH₂=CH₂ + H₂ becomes CH₃–CH₃ using Pd catalyst.",
+      "panels": [
+        {
+          "atoms": [
+            {
+              "label": "CH₂",
+              "x": 50,
+              "y": 110
+            },
+            {
+              "label": "CH₂",
+              "x": 390,
+              "y": 110
+            }
+          ],
+          "bonds": [
+            [
+              0,
+              1,
+              2
+            ]
+          ],
+          "label": ""
+        },
+        {
+          "atoms": [
+            {
+              "label": "CH₃",
+              "x": 50,
+              "y": 110
+            },
+            {
+              "label": "CH₃",
+              "x": 390,
+              "y": 110
+            }
+          ],
+          "bonds": [
+            [
+              0,
+              1,
+              1
+            ]
+          ],
+          "label": ""
+        }
+      ],
+      "caption": "Read the atoms, bonds, and any reagent labels shown. Name the requested feature.",
+      "steps": [
+        "H₂, Pd"
+      ]
+    },
+    "back": "Catalytic hydrogenation — Addition of H₂ across a multiple bond using a metal catalyst, reducing its bond order. Addition to an alkene is syn at the catalyst surface.",
+    "frontReview": {
+      "task": "identify",
+      "reason": "The structure or scheme is given for identification; its requested label is not printed on the front."
+    }
+  },
+  {
+    "type": "concept",
+    "stage": 4,
+    "topic": "Reaction vocabulary",
+    "difficulty": "basic",
+    "source": {
+      "note": "Original study wording and schematics. Reference: OpenStax Organic Chemistry, c-glossary.",
+      "url": "https://openstax.org/books/organic-chemistry/pages/c-glossary"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Reaction vocabulary",
+      "illustrated"
+    ],
+    "pairId": "oc.vocab.halogenation",
+    "id": "oc.vocab.halogenation.term-to-picture",
+    "direction": "term-to-picture",
+    "front": "Alkene halogenation: define this term and sketch an example.",
+    "back": "Addition of X₂, usually Br₂ or Cl₂, across C=C to form a vicinal dihalide. The usual halonium-ion pathway gives anti addition.",
+    "backIllustration": {
+      "description": "CH₂=CH₂ + Br₂ becomes BrCH₂–CH₂Br.",
+      "panels": [
+        {
+          "atoms": [
+            {
+              "label": "CH₂",
+              "x": 50,
+              "y": 110
+            },
+            {
+              "label": "CH₂",
+              "x": 390,
+              "y": 110
+            }
+          ],
+          "bonds": [
+            [
+              0,
+              1,
+              2
+            ]
+          ],
+          "label": ""
+        },
+        {
+          "atoms": [
+            {
+              "label": "BrCH₂",
+              "x": 50,
+              "y": 110
+            },
+            {
+              "label": "CH₂Br",
+              "x": 390,
+              "y": 110
+            }
+          ],
+          "bonds": [
+            [
+              0,
+              1,
+              1
+            ]
+          ],
+          "label": ""
+        }
+      ],
+      "caption": "Schematic example; the definition describes the general pattern. Reagents and products are shown where needed.",
+      "steps": [
+        "Br₂"
+      ]
+    },
+    "frontReview": {
+      "task": "define-or-draw",
+      "reason": "The name is the cue; the requested definition or drawing is on the back."
+    }
+  },
+  {
+    "type": "concept",
+    "stage": 4,
+    "topic": "Reaction vocabulary",
+    "difficulty": "basic",
+    "source": {
+      "note": "Original study wording and schematics. Reference: OpenStax Organic Chemistry, c-glossary.",
+      "url": "https://openstax.org/books/organic-chemistry/pages/c-glossary"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Reaction vocabulary",
+      "illustrated"
+    ],
+    "pairId": "oc.vocab.halogenation",
+    "id": "oc.vocab.halogenation.picture-to-term",
+    "direction": "picture-to-term",
+    "front": "What term describes the illustrated reaction or addition pattern? Name it and explain the key feature.",
+    "frontIllustration": {
+      "description": "CH₂=CH₂ + Br₂ becomes BrCH₂–CH₂Br.",
+      "panels": [
+        {
+          "atoms": [
+            {
+              "label": "CH₂",
+              "x": 50,
+              "y": 110
+            },
+            {
+              "label": "CH₂",
+              "x": 390,
+              "y": 110
+            }
+          ],
+          "bonds": [
+            [
+              0,
+              1,
+              2
+            ]
+          ],
+          "label": ""
+        },
+        {
+          "atoms": [
+            {
+              "label": "BrCH₂",
+              "x": 50,
+              "y": 110
+            },
+            {
+              "label": "CH₂Br",
+              "x": 390,
+              "y": 110
+            }
+          ],
+          "bonds": [
+            [
+              0,
+              1,
+              1
+            ]
+          ],
+          "label": ""
+        }
+      ],
+      "caption": "Read the atoms, bonds, and any reagent labels shown. Name the requested feature.",
+      "steps": [
+        "Br₂"
+      ]
+    },
+    "back": "Alkene halogenation — Addition of X₂, usually Br₂ or Cl₂, across C=C to form a vicinal dihalide. The usual halonium-ion pathway gives anti addition.",
+    "frontReview": {
+      "task": "identify",
+      "reason": "The structure or scheme is given for identification; its requested label is not printed on the front."
+    }
+  },
+  {
+    "type": "concept",
+    "stage": 4,
+    "topic": "Reaction vocabulary",
+    "difficulty": "basic",
+    "source": {
+      "note": "Original study wording and schematics. Reference: OpenStax Organic Chemistry, 8-5-hydration-of-alkenes-addition-of-h2o-by-hydroboration.",
+      "url": "https://openstax.org/books/organic-chemistry/pages/8-5-hydration-of-alkenes-addition-of-h2o-by-hydroboration"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Reaction vocabulary",
+      "illustrated"
+    ],
+    "pairId": "oc.vocab.hydroboration-oxidation",
+    "id": "oc.vocab.hydroboration-oxidation.term-to-picture",
+    "direction": "term-to-picture",
+    "front": "Hydroboration–oxidation: define this term and sketch an example.",
+    "back": "A two-step alkene-to-alcohol method: borane addition, then peroxide/base oxidation. Overall H and OH add syn, with OH at the less substituted carbon; carbocation rearrangement is avoided.",
+    "backIllustration": {
+      "description": "CH₃–CH=CH₂ becomes CH₃–CH₂–CH₂OH after BH₃ then H₂O₂/OH⁻.",
+      "panels": [
+        {
+          "atoms": [
+            {
+              "label": "CH₃",
+              "x": 50,
+              "y": 110
+            },
+            {
+              "label": "CH",
+              "x": 220,
+              "y": 110
+            },
+            {
+              "label": "CH₂",
+              "x": 390,
+              "y": 110
+            }
+          ],
+          "bonds": [
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              2,
+              2
+            ]
+          ],
+          "label": ""
+        },
+        {
+          "atoms": [
+            {
+              "label": "CH₃",
+              "x": 50,
+              "y": 110
+            },
+            {
+              "label": "CH₂",
+              "x": 220,
+              "y": 110
+            },
+            {
+              "label": "CH₂OH",
+              "x": 390,
+              "y": 110
+            }
+          ],
+          "bonds": [
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              2,
+              1
+            ]
+          ],
+          "label": ""
+        }
+      ],
+      "caption": "Net reaction shown; the borane intermediate is omitted.",
+      "steps": [
+        "1) BH₃; 2) H₂O₂/OH⁻"
+      ]
+    },
+    "frontReview": {
+      "task": "define-or-draw",
+      "reason": "The name is the cue; the requested definition or drawing is on the back."
+    }
+  },
+  {
+    "type": "concept",
+    "stage": 4,
+    "topic": "Reaction vocabulary",
+    "difficulty": "basic",
+    "source": {
+      "note": "Original study wording and schematics. Reference: OpenStax Organic Chemistry, 8-5-hydration-of-alkenes-addition-of-h2o-by-hydroboration.",
+      "url": "https://openstax.org/books/organic-chemistry/pages/8-5-hydration-of-alkenes-addition-of-h2o-by-hydroboration"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Reaction vocabulary",
+      "illustrated"
+    ],
+    "pairId": "oc.vocab.hydroboration-oxidation",
+    "id": "oc.vocab.hydroboration-oxidation.picture-to-term",
+    "direction": "picture-to-term",
+    "front": "What term describes the illustrated reaction or addition pattern? Name it and explain the key feature.",
+    "frontIllustration": {
+      "description": "CH₃–CH=CH₂ becomes CH₃–CH₂–CH₂OH after BH₃ then H₂O₂/OH⁻.",
+      "panels": [
+        {
+          "atoms": [
+            {
+              "label": "CH₃",
+              "x": 50,
+              "y": 110
+            },
+            {
+              "label": "CH",
+              "x": 220,
+              "y": 110
+            },
+            {
+              "label": "CH₂",
+              "x": 390,
+              "y": 110
+            }
+          ],
+          "bonds": [
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              2,
+              2
+            ]
+          ],
+          "label": ""
+        },
+        {
+          "atoms": [
+            {
+              "label": "CH₃",
+              "x": 50,
+              "y": 110
+            },
+            {
+              "label": "CH₂",
+              "x": 220,
+              "y": 110
+            },
+            {
+              "label": "CH₂OH",
+              "x": 390,
+              "y": 110
+            }
+          ],
+          "bonds": [
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              2,
+              1
+            ]
+          ],
+          "label": ""
+        }
+      ],
+      "caption": "Read the atoms, bonds, and any reagent labels shown. Name the requested feature.",
+      "steps": [
+        "1) BH₃; 2) H₂O₂/OH⁻"
+      ]
+    },
+    "back": "Hydroboration–oxidation — A two-step alkene-to-alcohol method: borane addition, then peroxide/base oxidation. Overall H and OH add syn, with OH at the less substituted carbon; carbocation rearrangement is avoided.",
+    "frontReview": {
+      "task": "identify",
+      "reason": "The structure or scheme is given for identification; its requested label is not printed on the front."
+    }
+  },
+  {
+    "type": "concept",
+    "stage": 4,
+    "topic": "Reaction vocabulary",
+    "difficulty": "basic",
+    "source": {
+      "note": "Original study wording and schematics. Reference: OpenStax Organic Chemistry, c-glossary.",
+      "url": "https://openstax.org/books/organic-chemistry/pages/c-glossary"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Reaction vocabulary",
+      "illustrated"
+    ],
+    "pairId": "oc.vocab.acid-hydration",
+    "id": "oc.vocab.acid-hydration.term-to-picture",
+    "direction": "term-to-picture",
+    "front": "Acid-catalyzed alkene hydration: define this term and sketch an example.",
+    "back": "Water adds across C=C under acid catalysis, usually giving the Markovnikov alcohol. A carbocation intermediate allows possible rearrangements.",
+    "backIllustration": {
+      "description": "CH₃–CH=CH₂ becomes CH₃–CH(OH)–CH₃ with H₂O/H⁺.",
+      "panels": [
+        {
+          "atoms": [
+            {
+              "label": "CH₃",
+              "x": 50,
+              "y": 110
+            },
+            {
+              "label": "CH",
+              "x": 220,
+              "y": 110
+            },
+            {
+              "label": "CH₂",
+              "x": 390,
+              "y": 110
+            }
+          ],
+          "bonds": [
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              2,
+              2
+            ]
+          ],
+          "label": ""
+        },
+        {
+          "atoms": [
+            {
+              "label": "CH",
+              "x": 220,
+              "y": 110
+            },
+            {
+              "label": "CH₃",
+              "x": 105,
+              "y": 150
+            },
+            {
+              "label": "CH₃",
+              "x": 335,
+              "y": 150
+            },
+            {
+              "label": "OH",
+              "x": 220,
+              "y": 35
+            }
+          ],
+          "bonds": [
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              0,
+              2,
+              1
+            ],
+            [
+              0,
+              3,
+              1
+            ]
+          ],
+          "label": ""
+        }
+      ],
+      "caption": "Schematic example; the definition describes the general pattern. Reagents and products are shown where needed.",
+      "steps": [
+        "H₂O, H⁺"
+      ]
+    },
+    "frontReview": {
+      "task": "define-or-draw",
+      "reason": "The name is the cue; the requested definition or drawing is on the back."
+    }
+  },
+  {
+    "type": "concept",
+    "stage": 4,
+    "topic": "Reaction vocabulary",
+    "difficulty": "basic",
+    "source": {
+      "note": "Original study wording and schematics. Reference: OpenStax Organic Chemistry, c-glossary.",
+      "url": "https://openstax.org/books/organic-chemistry/pages/c-glossary"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Reaction vocabulary",
+      "illustrated"
+    ],
+    "pairId": "oc.vocab.acid-hydration",
+    "id": "oc.vocab.acid-hydration.picture-to-term",
+    "direction": "picture-to-term",
+    "front": "Name the hydration method indicated by the reagents.",
+    "frontIllustration": {
+      "description": "CH₃–CH=CH₂ becomes CH₃–CH(OH)–CH₃ with H₂O/H⁺.",
+      "panels": [
+        {
+          "atoms": [
+            {
+              "label": "CH₃",
+              "x": 50,
+              "y": 110
+            },
+            {
+              "label": "CH",
+              "x": 220,
+              "y": 110
+            },
+            {
+              "label": "CH₂",
+              "x": 390,
+              "y": 110
+            }
+          ],
+          "bonds": [
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              2,
+              2
+            ]
+          ],
+          "label": ""
+        },
+        {
+          "atoms": [
+            {
+              "label": "CH",
+              "x": 220,
+              "y": 110
+            },
+            {
+              "label": "CH₃",
+              "x": 105,
+              "y": 150
+            },
+            {
+              "label": "CH₃",
+              "x": 335,
+              "y": 150
+            },
+            {
+              "label": "OH",
+              "x": 220,
+              "y": 35
+            }
+          ],
+          "bonds": [
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              0,
+              2,
+              1
+            ],
+            [
+              0,
+              3,
+              1
+            ]
+          ],
+          "label": ""
+        }
+      ],
+      "caption": "Read the atoms, bonds, and any reagent labels shown. Name the requested feature.",
+      "steps": [
+        "H₂O, H⁺"
+      ]
+    },
+    "back": "Acid-catalyzed alkene hydration — Water adds across C=C under acid catalysis, usually giving the Markovnikov alcohol. A carbocation intermediate allows possible rearrangements.",
+    "frontReview": {
+      "task": "identify",
+      "reason": "The structure or scheme is given for identification; its requested label is not printed on the front."
+    }
+  },
+  {
+    "type": "concept",
+    "stage": 4,
+    "topic": "Reaction vocabulary",
+    "difficulty": "basic",
+    "source": {
+      "note": "Original study wording and schematics. Reference: OpenStax Organic Chemistry, c-glossary.",
+      "url": "https://openstax.org/books/organic-chemistry/pages/c-glossary"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Reaction vocabulary",
+      "illustrated"
+    ],
+    "pairId": "oc.vocab.syn-addition",
+    "id": "oc.vocab.syn-addition.term-to-picture",
+    "direction": "term-to-picture",
+    "front": "Syn addition: define this term and sketch an example.",
+    "back": "Two groups add to the same face of a π bond. Syn/anti describes relative addition geometry, not which carbon receives which group.",
+    "backIllustration": {
+      "description": "An alkene gives a vicinal diol with both new C–OH bonds drawn as solid wedges on the same face.",
+      "panels": [
+        {
+          "atoms": [
+            {
+              "label": "CH₃",
+              "x": 50,
+              "y": 110
+            },
+            {
+              "label": "CH",
+              "x": 163.33333333333331,
+              "y": 110
+            },
+            {
+              "label": "CH",
+              "x": 276.66666666666663,
+              "y": 110
+            },
+            {
+              "label": "CH₃",
+              "x": 390,
+              "y": 110
+            }
+          ],
+          "bonds": [
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              2,
+              2
+            ],
+            [
+              2,
+              3,
+              1
+            ]
+          ],
+          "label": ""
+        },
+        {
+          "atoms": [
+            {
+              "label": "CH₃",
+              "x": 45,
+              "y": 165
+            },
+            {
+              "label": "CH",
+              "x": 155,
+              "y": 110
+            },
+            {
+              "label": "CH",
+              "x": 285,
+              "y": 110
+            },
+            {
+              "label": "CH₃",
+              "x": 395,
+              "y": 165
+            },
+            {
+              "label": "OH",
+              "x": 155,
+              "y": 35
+            },
+            {
+              "label": "OH",
+              "x": 285,
+              "y": 35
+            }
+          ],
+          "bonds": [
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              2,
+              1
+            ],
+            [
+              2,
+              3,
+              1
+            ],
+            [
+              1,
+              4,
+              "wedge"
+            ],
+            [
+              2,
+              5,
+              "wedge"
+            ]
+          ],
+          "label": ""
+        }
+      ],
+      "caption": "Solid wedges point toward you; hashed wedges point away. Only the newly added groups are emphasized.",
+      "steps": [
+        "two OH groups"
+      ]
+    },
+    "frontReview": {
+      "task": "define-or-draw",
+      "reason": "The name is the cue; the requested definition or drawing is on the back."
+    }
+  },
+  {
+    "type": "concept",
+    "stage": 4,
+    "topic": "Reaction vocabulary",
+    "difficulty": "basic",
+    "source": {
+      "note": "Original study wording and schematics. Reference: OpenStax Organic Chemistry, c-glossary.",
+      "url": "https://openstax.org/books/organic-chemistry/pages/c-glossary"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Reaction vocabulary",
+      "illustrated"
+    ],
+    "pairId": "oc.vocab.syn-addition",
+    "id": "oc.vocab.syn-addition.picture-to-term",
+    "direction": "picture-to-term",
+    "front": "Name the relative face relationship of the two newly added groups, not the reaction method.",
+    "frontIllustration": {
+      "description": "An alkene gives a vicinal diol with both new C–OH bonds drawn as solid wedges on the same face.",
+      "panels": [
+        {
+          "atoms": [
+            {
+              "label": "CH₃",
+              "x": 50,
+              "y": 110
+            },
+            {
+              "label": "CH",
+              "x": 163.33333333333331,
+              "y": 110
+            },
+            {
+              "label": "CH",
+              "x": 276.66666666666663,
+              "y": 110
+            },
+            {
+              "label": "CH₃",
+              "x": 390,
+              "y": 110
+            }
+          ],
+          "bonds": [
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              2,
+              2
+            ],
+            [
+              2,
+              3,
+              1
+            ]
+          ],
+          "label": ""
+        },
+        {
+          "atoms": [
+            {
+              "label": "CH₃",
+              "x": 45,
+              "y": 165
+            },
+            {
+              "label": "CH",
+              "x": 155,
+              "y": 110
+            },
+            {
+              "label": "CH",
+              "x": 285,
+              "y": 110
+            },
+            {
+              "label": "CH₃",
+              "x": 395,
+              "y": 165
+            },
+            {
+              "label": "OH",
+              "x": 155,
+              "y": 35
+            },
+            {
+              "label": "OH",
+              "x": 285,
+              "y": 35
+            }
+          ],
+          "bonds": [
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              2,
+              1
+            ],
+            [
+              2,
+              3,
+              1
+            ],
+            [
+              1,
+              4,
+              "wedge"
+            ],
+            [
+              2,
+              5,
+              "wedge"
+            ]
+          ],
+          "label": ""
+        }
+      ],
+      "caption": "Read the atoms, bonds, and any reagent labels shown. Name the requested feature.",
+      "steps": [
+        "two OH groups"
+      ]
+    },
+    "back": "Syn addition — Two groups add to the same face of a π bond. Syn/anti describes relative addition geometry, not which carbon receives which group.",
+    "frontReview": {
+      "task": "identify",
+      "reason": "The structure or scheme is given for identification; its requested label is not printed on the front."
+    }
+  },
+  {
+    "type": "concept",
+    "stage": 4,
+    "topic": "Reaction vocabulary",
+    "difficulty": "basic",
+    "source": {
+      "note": "Original study wording and schematics. Reference: OpenStax Organic Chemistry, c-glossary.",
+      "url": "https://openstax.org/books/organic-chemistry/pages/c-glossary"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Reaction vocabulary",
+      "illustrated"
+    ],
+    "pairId": "oc.vocab.anti-addition",
+    "id": "oc.vocab.anti-addition.term-to-picture",
+    "direction": "term-to-picture",
+    "front": "Anti addition: define this term and sketch an example.",
+    "back": "Two groups add to opposite faces of a π bond. This is independent of Markovnikov versus anti-Markovnikov orientation.",
+    "backIllustration": {
+      "description": "An alkene gives a vicinal diol with one new OH bond a solid wedge and the other a hashed wedge: opposite faces.",
+      "panels": [
+        {
+          "atoms": [
+            {
+              "label": "CH₃",
+              "x": 50,
+              "y": 110
+            },
+            {
+              "label": "CH",
+              "x": 163.33333333333331,
+              "y": 110
+            },
+            {
+              "label": "CH",
+              "x": 276.66666666666663,
+              "y": 110
+            },
+            {
+              "label": "CH₃",
+              "x": 390,
+              "y": 110
+            }
+          ],
+          "bonds": [
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              2,
+              2
+            ],
+            [
+              2,
+              3,
+              1
+            ]
+          ],
+          "label": ""
+        },
+        {
+          "atoms": [
+            {
+              "label": "CH₃",
+              "x": 45,
+              "y": 165
+            },
+            {
+              "label": "CH",
+              "x": 155,
+              "y": 110
+            },
+            {
+              "label": "CH",
+              "x": 285,
+              "y": 110
+            },
+            {
+              "label": "CH₃",
+              "x": 395,
+              "y": 165
+            },
+            {
+              "label": "OH",
+              "x": 155,
+              "y": 35
+            },
+            {
+              "label": "OH",
+              "x": 285,
+              "y": 35
+            }
+          ],
+          "bonds": [
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              2,
+              1
+            ],
+            [
+              2,
+              3,
+              1
+            ],
+            [
+              1,
+              4,
+              "wedge"
+            ],
+            [
+              2,
+              5,
+              "dash"
+            ]
+          ],
+          "label": ""
+        }
+      ],
+      "caption": "Solid wedges point toward you; hashed wedges point away. Only the newly added groups are emphasized.",
+      "steps": [
+        "two OH groups"
+      ]
+    },
+    "frontReview": {
+      "task": "define-or-draw",
+      "reason": "The name is the cue; the requested definition or drawing is on the back."
+    }
+  },
+  {
+    "type": "concept",
+    "stage": 4,
+    "topic": "Reaction vocabulary",
+    "difficulty": "basic",
+    "source": {
+      "note": "Original study wording and schematics. Reference: OpenStax Organic Chemistry, c-glossary.",
+      "url": "https://openstax.org/books/organic-chemistry/pages/c-glossary"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Reaction vocabulary",
+      "illustrated"
+    ],
+    "pairId": "oc.vocab.anti-addition",
+    "id": "oc.vocab.anti-addition.picture-to-term",
+    "direction": "picture-to-term",
+    "front": "Name the relative face relationship of the two newly added groups, not the reaction method.",
+    "frontIllustration": {
+      "description": "An alkene gives a vicinal diol with one new OH bond a solid wedge and the other a hashed wedge: opposite faces.",
+      "panels": [
+        {
+          "atoms": [
+            {
+              "label": "CH₃",
+              "x": 50,
+              "y": 110
+            },
+            {
+              "label": "CH",
+              "x": 163.33333333333331,
+              "y": 110
+            },
+            {
+              "label": "CH",
+              "x": 276.66666666666663,
+              "y": 110
+            },
+            {
+              "label": "CH₃",
+              "x": 390,
+              "y": 110
+            }
+          ],
+          "bonds": [
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              2,
+              2
+            ],
+            [
+              2,
+              3,
+              1
+            ]
+          ],
+          "label": ""
+        },
+        {
+          "atoms": [
+            {
+              "label": "CH₃",
+              "x": 45,
+              "y": 165
+            },
+            {
+              "label": "CH",
+              "x": 155,
+              "y": 110
+            },
+            {
+              "label": "CH",
+              "x": 285,
+              "y": 110
+            },
+            {
+              "label": "CH₃",
+              "x": 395,
+              "y": 165
+            },
+            {
+              "label": "OH",
+              "x": 155,
+              "y": 35
+            },
+            {
+              "label": "OH",
+              "x": 285,
+              "y": 35
+            }
+          ],
+          "bonds": [
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              2,
+              1
+            ],
+            [
+              2,
+              3,
+              1
+            ],
+            [
+              1,
+              4,
+              "wedge"
+            ],
+            [
+              2,
+              5,
+              "dash"
+            ]
+          ],
+          "label": ""
+        }
+      ],
+      "caption": "Read the atoms, bonds, and any reagent labels shown. Name the requested feature.",
+      "steps": [
+        "two OH groups"
+      ]
+    },
+    "back": "Anti addition — Two groups add to opposite faces of a π bond. This is independent of Markovnikov versus anti-Markovnikov orientation.",
+    "frontReview": {
+      "task": "identify",
+      "reason": "The structure or scheme is given for identification; its requested label is not printed on the front."
+    }
+  },
+  {
+    "type": "concept",
+    "stage": 4,
+    "topic": "Reaction vocabulary",
+    "difficulty": "basic",
+    "source": {
+      "note": "Original study wording and schematics. Reference: OpenStax Organic Chemistry, c-glossary.",
+      "url": "https://openstax.org/books/organic-chemistry/pages/c-glossary"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Reaction vocabulary",
+      "illustrated"
+    ],
+    "pairId": "oc.vocab.addition",
+    "id": "oc.vocab.addition.term-to-picture",
+    "direction": "term-to-picture",
+    "front": "Addition reaction: define this term and sketch an example.",
+    "back": "Groups join atoms of a multiple bond, reducing its bond order without removing atoms from the combined reactants.",
+    "backIllustration": {
+      "description": "CH₂=CH₂ and H–Br combine into CH₃–CH₂Br.",
+      "panels": [
+        {
+          "atoms": [
+            {
+              "label": "CH₂",
+              "x": 50,
+              "y": 110
+            },
+            {
+              "label": "CH₂",
+              "x": 390,
+              "y": 110
+            }
+          ],
+          "bonds": [
+            [
+              0,
+              1,
+              2
+            ]
+          ],
+          "label": ""
+        },
+        {
+          "atoms": [
+            {
+              "label": "CH₃",
+              "x": 50,
+              "y": 110
+            },
+            {
+              "label": "CH₂Br",
+              "x": 390,
+              "y": 110
+            }
+          ],
+          "bonds": [
+            [
+              0,
+              1,
+              1
+            ]
+          ],
+          "label": ""
+        }
+      ],
+      "caption": "Schematic example; the definition describes the general pattern. Reagents and products are shown where needed.",
+      "steps": [
+        "+ HBr"
+      ]
+    },
+    "frontReview": {
+      "task": "define-or-draw",
+      "reason": "The name is the cue; the requested definition or drawing is on the back."
+    }
+  },
+  {
+    "type": "concept",
+    "stage": 4,
+    "topic": "Reaction vocabulary",
+    "difficulty": "basic",
+    "source": {
+      "note": "Original study wording and schematics. Reference: OpenStax Organic Chemistry, c-glossary.",
+      "url": "https://openstax.org/books/organic-chemistry/pages/c-glossary"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Reaction vocabulary",
+      "illustrated"
+    ],
+    "pairId": "oc.vocab.addition",
+    "id": "oc.vocab.addition.picture-to-term",
+    "direction": "picture-to-term",
+    "front": "Name the broad reaction class: addition, elimination, or substitution.",
+    "frontIllustration": {
+      "description": "CH₂=CH₂ and H–Br combine into CH₃–CH₂Br.",
+      "panels": [
+        {
+          "atoms": [
+            {
+              "label": "CH₂",
+              "x": 50,
+              "y": 110
+            },
+            {
+              "label": "CH₂",
+              "x": 390,
+              "y": 110
+            }
+          ],
+          "bonds": [
+            [
+              0,
+              1,
+              2
+            ]
+          ],
+          "label": ""
+        },
+        {
+          "atoms": [
+            {
+              "label": "CH₃",
+              "x": 50,
+              "y": 110
+            },
+            {
+              "label": "CH₂Br",
+              "x": 390,
+              "y": 110
+            }
+          ],
+          "bonds": [
+            [
+              0,
+              1,
+              1
+            ]
+          ],
+          "label": ""
+        }
+      ],
+      "caption": "Read the atoms, bonds, and any reagent labels shown. Name the requested feature.",
+      "steps": [
+        "+ HBr"
+      ]
+    },
+    "back": "Addition reaction — Groups join atoms of a multiple bond, reducing its bond order without removing atoms from the combined reactants.",
+    "frontReview": {
+      "task": "identify",
+      "reason": "The structure or scheme is given for identification; its requested label is not printed on the front."
+    }
+  },
+  {
+    "type": "concept",
+    "stage": 4,
+    "topic": "Reaction vocabulary",
+    "difficulty": "basic",
+    "source": {
+      "note": "Original study wording and schematics. Reference: OpenStax Organic Chemistry, c-glossary.",
+      "url": "https://openstax.org/books/organic-chemistry/pages/c-glossary"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Reaction vocabulary",
+      "illustrated"
+    ],
+    "pairId": "oc.vocab.elimination",
+    "id": "oc.vocab.elimination.term-to-picture",
+    "direction": "term-to-picture",
+    "front": "Elimination reaction: define this term and sketch an example.",
+    "back": "Atoms or groups are removed from adjacent positions as a multiple bond forms. This example removes H and Br to make an alkene.",
+    "backIllustration": {
+      "description": "CH₃–CH₂Br loses HBr with base to form CH₂=CH₂.",
+      "panels": [
+        {
+          "atoms": [
+            {
+              "label": "CH₃",
+              "x": 50,
+              "y": 110
+            },
+            {
+              "label": "CH₂Br",
+              "x": 390,
+              "y": 110
+            }
+          ],
+          "bonds": [
+            [
+              0,
+              1,
+              1
+            ]
+          ],
+          "label": ""
+        },
+        {
+          "atoms": [
+            {
+              "label": "CH₂",
+              "x": 50,
+              "y": 110
+            },
+            {
+              "label": "CH₂",
+              "x": 390,
+              "y": 110
+            }
+          ],
+          "bonds": [
+            [
+              0,
+              1,
+              2
+            ]
+          ],
+          "label": ""
+        }
+      ],
+      "caption": "Schematic example; the definition describes the general pattern. Reagents and products are shown where needed.",
+      "steps": [
+        "base, −HBr"
+      ]
+    },
+    "frontReview": {
+      "task": "define-or-draw",
+      "reason": "The name is the cue; the requested definition or drawing is on the back."
+    }
+  },
+  {
+    "type": "concept",
+    "stage": 4,
+    "topic": "Reaction vocabulary",
+    "difficulty": "basic",
+    "source": {
+      "note": "Original study wording and schematics. Reference: OpenStax Organic Chemistry, c-glossary.",
+      "url": "https://openstax.org/books/organic-chemistry/pages/c-glossary"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Reaction vocabulary",
+      "illustrated"
+    ],
+    "pairId": "oc.vocab.elimination",
+    "id": "oc.vocab.elimination.picture-to-term",
+    "direction": "picture-to-term",
+    "front": "Name the broad reaction class: addition, elimination, or substitution.",
+    "frontIllustration": {
+      "description": "CH₃–CH₂Br loses HBr with base to form CH₂=CH₂.",
+      "panels": [
+        {
+          "atoms": [
+            {
+              "label": "CH₃",
+              "x": 50,
+              "y": 110
+            },
+            {
+              "label": "CH₂Br",
+              "x": 390,
+              "y": 110
+            }
+          ],
+          "bonds": [
+            [
+              0,
+              1,
+              1
+            ]
+          ],
+          "label": ""
+        },
+        {
+          "atoms": [
+            {
+              "label": "CH₂",
+              "x": 50,
+              "y": 110
+            },
+            {
+              "label": "CH₂",
+              "x": 390,
+              "y": 110
+            }
+          ],
+          "bonds": [
+            [
+              0,
+              1,
+              2
+            ]
+          ],
+          "label": ""
+        }
+      ],
+      "caption": "Read the atoms, bonds, and any reagent labels shown. Name the requested feature.",
+      "steps": [
+        "base, −HBr"
+      ]
+    },
+    "back": "Elimination reaction — Atoms or groups are removed from adjacent positions as a multiple bond forms. This example removes H and Br to make an alkene.",
+    "frontReview": {
+      "task": "identify",
+      "reason": "The structure or scheme is given for identification; its requested label is not printed on the front."
+    }
+  },
+  {
+    "type": "concept",
+    "stage": 4,
+    "topic": "Reaction vocabulary",
+    "difficulty": "basic",
+    "source": {
+      "note": "Original study wording and schematics. Reference: OpenStax Organic Chemistry, c-glossary.",
+      "url": "https://openstax.org/books/organic-chemistry/pages/c-glossary"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Reaction vocabulary",
+      "illustrated"
+    ],
+    "pairId": "oc.vocab.substitution",
+    "id": "oc.vocab.substitution.term-to-picture",
+    "direction": "term-to-picture",
+    "front": "Substitution reaction: define this term and sketch an example.",
+    "back": "One group is replaced by another at a reaction center. This example replaces Br with OH.",
+    "backIllustration": {
+      "description": "CH₃–Br reacts with OH⁻ to give CH₃–OH and Br⁻.",
+      "panels": [
+        {
+          "atoms": [
+            {
+              "label": "CH₃",
+              "x": 50,
+              "y": 110
+            },
+            {
+              "label": "Br",
+              "x": 390,
+              "y": 110
+            }
+          ],
+          "bonds": [
+            [
+              0,
+              1,
+              1
+            ]
+          ],
+          "label": ""
+        },
+        {
+          "atoms": [
+            {
+              "label": "CH₃",
+              "x": 50,
+              "y": 110
+            },
+            {
+              "label": "OH",
+              "x": 390,
+              "y": 110
+            }
+          ],
+          "bonds": [
+            [
+              0,
+              1,
+              1
+            ]
+          ],
+          "label": ""
+        }
+      ],
+      "caption": "Schematic example; the definition describes the general pattern. Reagents and products are shown where needed.",
+      "steps": [
+        "OH⁻; Br⁻ leaves"
+      ]
+    },
+    "frontReview": {
+      "task": "define-or-draw",
+      "reason": "The name is the cue; the requested definition or drawing is on the back."
+    }
+  },
+  {
+    "type": "concept",
+    "stage": 4,
+    "topic": "Reaction vocabulary",
+    "difficulty": "basic",
+    "source": {
+      "note": "Original study wording and schematics. Reference: OpenStax Organic Chemistry, c-glossary.",
+      "url": "https://openstax.org/books/organic-chemistry/pages/c-glossary"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Reaction vocabulary",
+      "illustrated"
+    ],
+    "pairId": "oc.vocab.substitution",
+    "id": "oc.vocab.substitution.picture-to-term",
+    "direction": "picture-to-term",
+    "front": "Name the broad reaction class: addition, elimination, or substitution.",
+    "frontIllustration": {
+      "description": "CH₃–Br reacts with OH⁻ to give CH₃–OH and Br⁻.",
+      "panels": [
+        {
+          "atoms": [
+            {
+              "label": "CH₃",
+              "x": 50,
+              "y": 110
+            },
+            {
+              "label": "Br",
+              "x": 390,
+              "y": 110
+            }
+          ],
+          "bonds": [
+            [
+              0,
+              1,
+              1
+            ]
+          ],
+          "label": ""
+        },
+        {
+          "atoms": [
+            {
+              "label": "CH₃",
+              "x": 50,
+              "y": 110
+            },
+            {
+              "label": "OH",
+              "x": 390,
+              "y": 110
+            }
+          ],
+          "bonds": [
+            [
+              0,
+              1,
+              1
+            ]
+          ],
+          "label": ""
+        }
+      ],
+      "caption": "Read the atoms, bonds, and any reagent labels shown. Name the requested feature.",
+      "steps": [
+        "OH⁻; Br⁻ leaves"
+      ]
+    },
+    "back": "Substitution reaction — One group is replaced by another at a reaction center. This example replaces Br with OH.",
+    "frontReview": {
+      "task": "identify",
+      "reason": "The structure or scheme is given for identification; its requested label is not printed on the front."
+    }
+  },
+  {
+    "type": "concept",
+    "stage": 4,
+    "topic": "Reaction vocabulary",
+    "difficulty": "basic",
+    "source": {
+      "note": "Original study wording and schematics. Reference: OpenStax Organic Chemistry, c-glossary.",
+      "url": "https://openstax.org/books/organic-chemistry/pages/c-glossary"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Reaction vocabulary",
+      "illustrated"
+    ],
+    "pairId": "oc.vocab.oxidation",
+    "id": "oc.vocab.oxidation.term-to-picture",
+    "direction": "term-to-picture",
+    "front": "Oxidation of organic carbon: define this term and sketch an example.",
+    "back": "An increase in carbon oxidation state, commonly by gaining bonds to O or losing bonds to H. A primary alcohol becoming an aldehyde is an example.",
+    "backIllustration": {
+      "description": "CH₃–CH₂OH becomes CH₃–C(=O)–H.",
+      "panels": [
+        {
+          "atoms": [
+            {
+              "label": "CH₃",
+              "x": 50,
+              "y": 110
+            },
+            {
+              "label": "CH₂OH",
+              "x": 390,
+              "y": 110
+            }
+          ],
+          "bonds": [
+            [
+              0,
+              1,
+              1
+            ]
+          ],
+          "label": ""
+        },
+        {
+          "atoms": [
+            {
+              "label": "C",
+              "x": 220,
+              "y": 110
+            },
+            {
+              "label": "CH₃",
+              "x": 105,
+              "y": 150
+            },
+            {
+              "label": "H",
+              "x": 335,
+              "y": 150
+            },
+            {
+              "label": "O",
+              "x": 220,
+              "y": 35
+            }
+          ],
+          "bonds": [
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              0,
+              2,
+              1
+            ],
+            [
+              0,
+              3,
+              2
+            ]
+          ],
+          "label": ""
+        }
+      ],
+      "caption": "[O] denotes a suitable oxidant; it is not a specific reagent.",
+      "steps": [
+        "[O]"
+      ]
+    },
+    "frontReview": {
+      "task": "define-or-draw",
+      "reason": "The name is the cue; the requested definition or drawing is on the back."
+    }
+  },
+  {
+    "type": "concept",
+    "stage": 4,
+    "topic": "Reaction vocabulary",
+    "difficulty": "basic",
+    "source": {
+      "note": "Original study wording and schematics. Reference: OpenStax Organic Chemistry, c-glossary.",
+      "url": "https://openstax.org/books/organic-chemistry/pages/c-glossary"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Reaction vocabulary",
+      "illustrated"
+    ],
+    "pairId": "oc.vocab.oxidation",
+    "id": "oc.vocab.oxidation.picture-to-term",
+    "direction": "picture-to-term",
+    "front": "Compare the starting structure and product. Is the carbon undergoing oxidation or reduction? Explain using the bond changes.",
+    "frontIllustration": {
+      "description": "CH₃–CH₂OH becomes CH₃–C(=O)–H.",
+      "panels": [
+        {
+          "atoms": [
+            {
+              "label": "CH₃",
+              "x": 50,
+              "y": 110
+            },
+            {
+              "label": "CH₂OH",
+              "x": 390,
+              "y": 110
+            }
+          ],
+          "bonds": [
+            [
+              0,
+              1,
+              1
+            ]
+          ],
+          "label": ""
+        },
+        {
+          "atoms": [
+            {
+              "label": "C",
+              "x": 220,
+              "y": 110
+            },
+            {
+              "label": "CH₃",
+              "x": 105,
+              "y": 150
+            },
+            {
+              "label": "H",
+              "x": 335,
+              "y": 150
+            },
+            {
+              "label": "O",
+              "x": 220,
+              "y": 35
+            }
+          ],
+          "bonds": [
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              0,
+              2,
+              1
+            ],
+            [
+              0,
+              3,
+              2
+            ]
+          ],
+          "label": ""
+        }
+      ],
+      "caption": "Read the atoms, bonds, and any reagent labels shown. Name the requested feature.",
+      "steps": [
+        "?"
+      ]
+    },
+    "back": "Oxidation of organic carbon — An increase in carbon oxidation state, commonly by gaining bonds to O or losing bonds to H. A primary alcohol becoming an aldehyde is an example.",
+    "frontReview": {
+      "task": "identify",
+      "reason": "The structure or scheme is given for identification; its requested label is not printed on the front."
+    }
+  },
+  {
+    "type": "concept",
+    "stage": 4,
+    "topic": "Reaction vocabulary",
+    "difficulty": "basic",
+    "source": {
+      "note": "Original study wording and schematics. Reference: OpenStax Organic Chemistry, c-glossary.",
+      "url": "https://openstax.org/books/organic-chemistry/pages/c-glossary"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Reaction vocabulary",
+      "illustrated"
+    ],
+    "pairId": "oc.vocab.reduction",
+    "id": "oc.vocab.reduction.term-to-picture",
+    "direction": "term-to-picture",
+    "front": "Reduction of organic carbon: define this term and sketch an example.",
+    "back": "A decrease in carbon oxidation state, commonly by gaining C–H bonds or losing bonds to O. Reducing a ketone to an alcohol is an example.",
+    "backIllustration": {
+      "description": "CH₃–C(=O)–CH₃ becomes CH₃–CH(OH)–CH₃.",
+      "panels": [
+        {
+          "atoms": [
+            {
+              "label": "C",
+              "x": 220,
+              "y": 110
+            },
+            {
+              "label": "CH₃",
+              "x": 105,
+              "y": 150
+            },
+            {
+              "label": "CH₃",
+              "x": 335,
+              "y": 150
+            },
+            {
+              "label": "O",
+              "x": 220,
+              "y": 35
+            }
+          ],
+          "bonds": [
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              0,
+              2,
+              1
+            ],
+            [
+              0,
+              3,
+              2
+            ]
+          ],
+          "label": ""
+        },
+        {
+          "atoms": [
+            {
+              "label": "CH",
+              "x": 220,
+              "y": 110
+            },
+            {
+              "label": "CH₃",
+              "x": 105,
+              "y": 150
+            },
+            {
+              "label": "CH₃",
+              "x": 335,
+              "y": 150
+            },
+            {
+              "label": "OH",
+              "x": 220,
+              "y": 35
+            }
+          ],
+          "bonds": [
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              0,
+              2,
+              1
+            ],
+            [
+              0,
+              3,
+              1
+            ]
+          ],
+          "label": ""
+        }
+      ],
+      "caption": "Schematic example; the definition describes the general pattern. Reagents and products are shown where needed.",
+      "steps": [
+        "NaBH₄; workup"
+      ]
+    },
+    "frontReview": {
+      "task": "define-or-draw",
+      "reason": "The name is the cue; the requested definition or drawing is on the back."
+    }
+  },
+  {
+    "type": "concept",
+    "stage": 4,
+    "topic": "Reaction vocabulary",
+    "difficulty": "basic",
+    "source": {
+      "note": "Original study wording and schematics. Reference: OpenStax Organic Chemistry, c-glossary.",
+      "url": "https://openstax.org/books/organic-chemistry/pages/c-glossary"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Reaction vocabulary",
+      "illustrated"
+    ],
+    "pairId": "oc.vocab.reduction",
+    "id": "oc.vocab.reduction.picture-to-term",
+    "direction": "picture-to-term",
+    "front": "Compare the starting structure and product. Is the carbon undergoing oxidation or reduction? Explain using the bond changes.",
+    "frontIllustration": {
+      "description": "CH₃–C(=O)–CH₃ becomes CH₃–CH(OH)–CH₃.",
+      "panels": [
+        {
+          "atoms": [
+            {
+              "label": "C",
+              "x": 220,
+              "y": 110
+            },
+            {
+              "label": "CH₃",
+              "x": 105,
+              "y": 150
+            },
+            {
+              "label": "CH₃",
+              "x": 335,
+              "y": 150
+            },
+            {
+              "label": "O",
+              "x": 220,
+              "y": 35
+            }
+          ],
+          "bonds": [
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              0,
+              2,
+              1
+            ],
+            [
+              0,
+              3,
+              2
+            ]
+          ],
+          "label": ""
+        },
+        {
+          "atoms": [
+            {
+              "label": "CH",
+              "x": 220,
+              "y": 110
+            },
+            {
+              "label": "CH₃",
+              "x": 105,
+              "y": 150
+            },
+            {
+              "label": "CH₃",
+              "x": 335,
+              "y": 150
+            },
+            {
+              "label": "OH",
+              "x": 220,
+              "y": 35
+            }
+          ],
+          "bonds": [
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              0,
+              2,
+              1
+            ],
+            [
+              0,
+              3,
+              1
+            ]
+          ],
+          "label": ""
+        }
+      ],
+      "caption": "Read the atoms, bonds, and any reagent labels shown. Name the requested feature.",
+      "steps": [
+        "?"
+      ]
+    },
+    "back": "Reduction of organic carbon — A decrease in carbon oxidation state, commonly by gaining C–H bonds or losing bonds to O. Reducing a ketone to an alcohol is an example.",
+    "frontReview": {
+      "task": "identify",
+      "reason": "The structure or scheme is given for identification; its requested label is not printed on the front."
+    }
+  },
+  {
+    "type": "concept",
+    "stage": 4,
+    "topic": "Reaction vocabulary",
+    "difficulty": "basic",
+    "source": {
+      "note": "Original study wording and schematics. Reference: OpenStax Organic Chemistry, c-glossary.",
+      "url": "https://openstax.org/books/organic-chemistry/pages/c-glossary"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Reaction vocabulary",
+      "illustrated"
+    ],
+    "pairId": "oc.vocab.geminal",
+    "id": "oc.vocab.geminal.term-to-picture",
+    "direction": "term-to-picture",
+    "front": "Geminal substituents: define this term and sketch an example.",
+    "back": "Two specified substituents attached to the same atom, often two halogens on one carbon.",
+    "backIllustration": {
+      "description": "CH₃–CHBr₂ has both Br atoms on the same carbon.",
+      "panels": [
+        {
+          "atoms": [
+            {
+              "label": "CH",
+              "x": 220,
+              "y": 110
+            },
+            {
+              "label": "CH₃",
+              "x": 105,
+              "y": 150
+            },
+            {
+              "label": "Br",
+              "x": 335,
+              "y": 150
+            },
+            {
+              "label": "Br",
+              "x": 220,
+              "y": 35
+            }
+          ],
+          "bonds": [
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              0,
+              2,
+              1
+            ],
+            [
+              0,
+              3,
+              1
+            ]
+          ],
+          "label": ""
+        }
+      ],
+      "caption": "Identify the relationship between the two Br substituents.",
+      "steps": []
+    },
+    "frontReview": {
+      "task": "define-or-draw",
+      "reason": "The name is the cue; the requested definition or drawing is on the back."
+    }
+  },
+  {
+    "type": "concept",
+    "stage": 4,
+    "topic": "Reaction vocabulary",
+    "difficulty": "basic",
+    "source": {
+      "note": "Original study wording and schematics. Reference: OpenStax Organic Chemistry, c-glossary.",
+      "url": "https://openstax.org/books/organic-chemistry/pages/c-glossary"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Reaction vocabulary",
+      "illustrated"
+    ],
+    "pairId": "oc.vocab.geminal",
+    "id": "oc.vocab.geminal.picture-to-term",
+    "direction": "picture-to-term",
+    "front": "What term describes the illustrated substituent relationship? Name it and explain the key feature.",
+    "frontIllustration": {
+      "description": "CH₃–CHBr₂ has both Br atoms on the same carbon.",
+      "panels": [
+        {
+          "atoms": [
+            {
+              "label": "CH",
+              "x": 220,
+              "y": 110
+            },
+            {
+              "label": "CH₃",
+              "x": 105,
+              "y": 150
+            },
+            {
+              "label": "Br",
+              "x": 335,
+              "y": 150
+            },
+            {
+              "label": "Br",
+              "x": 220,
+              "y": 35
+            }
+          ],
+          "bonds": [
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              0,
+              2,
+              1
+            ],
+            [
+              0,
+              3,
+              1
+            ]
+          ],
+          "label": ""
+        }
+      ],
+      "caption": "Read the atoms, bonds, and any reagent labels shown. Name the requested feature.",
+      "steps": []
+    },
+    "back": "Geminal substituents — Two specified substituents attached to the same atom, often two halogens on one carbon.",
+    "frontReview": {
+      "task": "identify",
+      "reason": "The structure or scheme is given for identification; its requested label is not printed on the front."
+    }
+  },
+  {
+    "type": "concept",
+    "stage": 4,
+    "topic": "Reaction vocabulary",
+    "difficulty": "basic",
+    "source": {
+      "note": "Original study wording and schematics. Reference: OpenStax Organic Chemistry, c-glossary.",
+      "url": "https://openstax.org/books/organic-chemistry/pages/c-glossary"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Reaction vocabulary",
+      "illustrated"
+    ],
+    "pairId": "oc.vocab.vicinal",
+    "id": "oc.vocab.vicinal.term-to-picture",
+    "direction": "term-to-picture",
+    "front": "Vicinal substituents: define this term and sketch an example.",
+    "back": "Two specified substituents attached to adjacent atoms, often neighboring carbons.",
+    "backIllustration": {
+      "description": "BrCH₂–CH₂Br has one Br on each of two adjacent carbons.",
+      "panels": [
+        {
+          "atoms": [
+            {
+              "label": "Br",
+              "x": 50,
+              "y": 110
+            },
+            {
+              "label": "CH₂",
+              "x": 163.33333333333331,
+              "y": 110
+            },
+            {
+              "label": "CH₂",
+              "x": 276.66666666666663,
+              "y": 110
+            },
+            {
+              "label": "Br",
+              "x": 390,
+              "y": 110
+            }
+          ],
+          "bonds": [
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              2,
+              1
+            ],
+            [
+              2,
+              3,
+              1
+            ]
+          ],
+          "label": ""
+        }
+      ],
+      "caption": "Identify the relationship between the two Br substituents.",
+      "steps": []
+    },
+    "frontReview": {
+      "task": "define-or-draw",
+      "reason": "The name is the cue; the requested definition or drawing is on the back."
+    }
+  },
+  {
+    "type": "concept",
+    "stage": 4,
+    "topic": "Reaction vocabulary",
+    "difficulty": "basic",
+    "source": {
+      "note": "Original study wording and schematics. Reference: OpenStax Organic Chemistry, c-glossary.",
+      "url": "https://openstax.org/books/organic-chemistry/pages/c-glossary"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Reaction vocabulary",
+      "illustrated"
+    ],
+    "pairId": "oc.vocab.vicinal",
+    "id": "oc.vocab.vicinal.picture-to-term",
+    "direction": "picture-to-term",
+    "front": "What term describes the illustrated substituent relationship? Name it and explain the key feature.",
+    "frontIllustration": {
+      "description": "BrCH₂–CH₂Br has one Br on each of two adjacent carbons.",
+      "panels": [
+        {
+          "atoms": [
+            {
+              "label": "Br",
+              "x": 50,
+              "y": 110
+            },
+            {
+              "label": "CH₂",
+              "x": 163.33333333333331,
+              "y": 110
+            },
+            {
+              "label": "CH₂",
+              "x": 276.66666666666663,
+              "y": 110
+            },
+            {
+              "label": "Br",
+              "x": 390,
+              "y": 110
+            }
+          ],
+          "bonds": [
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              2,
+              1
+            ],
+            [
+              2,
+              3,
+              1
+            ]
+          ],
+          "label": ""
+        }
+      ],
+      "caption": "Read the atoms, bonds, and any reagent labels shown. Name the requested feature.",
+      "steps": []
+    },
+    "back": "Vicinal substituents — Two specified substituents attached to adjacent atoms, often neighboring carbons.",
+    "frontReview": {
+      "task": "identify",
+      "reason": "The structure or scheme is given for identification; its requested label is not printed on the front."
+    }
+  },
+  {
+    "type": "concept",
+    "stage": 4,
+    "topic": "Reaction vocabulary",
+    "difficulty": "basic",
+    "source": {
+      "note": "Original study wording and schematics. Reference: OpenStax Organic Chemistry, c-glossary.",
+      "url": "https://openstax.org/books/organic-chemistry/pages/c-glossary"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Reaction vocabulary",
+      "illustrated"
+    ],
+    "pairId": "oc.vocab.terminal-alkyne",
+    "id": "oc.vocab.terminal-alkyne.term-to-picture",
+    "direction": "term-to-picture",
+    "front": "Terminal alkyne: define this term and sketch an example.",
+    "back": "An alkyne with a hydrogen bonded directly to one triple-bond carbon, R–C≡C–H.",
+    "backIllustration": {
+      "description": "R–C≡C–H: one end of the triple bond bears H.",
+      "panels": [
+        {
+          "atoms": [
+            {
+              "label": "R",
+              "x": 50,
+              "y": 110
+            },
+            {
+              "label": "C",
+              "x": 163.33333333333331,
+              "y": 110
+            },
+            {
+              "label": "C",
+              "x": 276.66666666666663,
+              "y": 110
+            },
+            {
+              "label": "H",
+              "x": 390,
+              "y": 110
+            }
+          ],
+          "bonds": [
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              2,
+              3
+            ],
+            [
+              2,
+              3,
+              1
+            ]
+          ],
+          "label": ""
+        }
+      ],
+      "caption": "Schematic example; the definition describes the general pattern. Reagents and products are shown where needed.",
+      "steps": []
+    },
+    "frontReview": {
+      "task": "define-or-draw",
+      "reason": "The name is the cue; the requested definition or drawing is on the back."
+    }
+  },
+  {
+    "type": "concept",
+    "stage": 4,
+    "topic": "Reaction vocabulary",
+    "difficulty": "basic",
+    "source": {
+      "note": "Original study wording and schematics. Reference: OpenStax Organic Chemistry, c-glossary.",
+      "url": "https://openstax.org/books/organic-chemistry/pages/c-glossary"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Reaction vocabulary",
+      "illustrated"
+    ],
+    "pairId": "oc.vocab.terminal-alkyne",
+    "id": "oc.vocab.terminal-alkyne.picture-to-term",
+    "direction": "picture-to-term",
+    "front": "What term describes the illustrated type of alkyne? Name it and explain the key feature.",
+    "frontIllustration": {
+      "description": "R–C≡C–H: one end of the triple bond bears H.",
+      "panels": [
+        {
+          "atoms": [
+            {
+              "label": "R",
+              "x": 50,
+              "y": 110
+            },
+            {
+              "label": "C",
+              "x": 163.33333333333331,
+              "y": 110
+            },
+            {
+              "label": "C",
+              "x": 276.66666666666663,
+              "y": 110
+            },
+            {
+              "label": "H",
+              "x": 390,
+              "y": 110
+            }
+          ],
+          "bonds": [
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              2,
+              3
+            ],
+            [
+              2,
+              3,
+              1
+            ]
+          ],
+          "label": ""
+        }
+      ],
+      "caption": "Read the atoms, bonds, and any reagent labels shown. Name the requested feature.",
+      "steps": []
+    },
+    "back": "Terminal alkyne — An alkyne with a hydrogen bonded directly to one triple-bond carbon, R–C≡C–H.",
+    "frontReview": {
+      "task": "identify",
+      "reason": "The structure or scheme is given for identification; its requested label is not printed on the front."
+    }
+  },
+  {
+    "type": "concept",
+    "stage": 4,
+    "topic": "Reaction vocabulary",
+    "difficulty": "basic",
+    "source": {
+      "note": "Original study wording and schematics. Reference: OpenStax Organic Chemistry, c-glossary.",
+      "url": "https://openstax.org/books/organic-chemistry/pages/c-glossary"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Reaction vocabulary",
+      "illustrated"
+    ],
+    "pairId": "oc.vocab.internal-alkyne",
+    "id": "oc.vocab.internal-alkyne.term-to-picture",
+    "direction": "term-to-picture",
+    "front": "Internal alkyne: define this term and sketch an example.",
+    "back": "An alkyne with carbon groups on both ends of the triple bond, R–C≡C–R′.",
+    "backIllustration": {
+      "description": "R–C≡C–R′: both triple-bond carbons have carbon substituents.",
+      "panels": [
+        {
+          "atoms": [
+            {
+              "label": "R",
+              "x": 50,
+              "y": 110
+            },
+            {
+              "label": "C",
+              "x": 163.33333333333331,
+              "y": 110
+            },
+            {
+              "label": "C",
+              "x": 276.66666666666663,
+              "y": 110
+            },
+            {
+              "label": "R′",
+              "x": 390,
+              "y": 110
+            }
+          ],
+          "bonds": [
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              2,
+              3
+            ],
+            [
+              2,
+              3,
+              1
+            ]
+          ],
+          "label": ""
+        }
+      ],
+      "caption": "Schematic example; the definition describes the general pattern. Reagents and products are shown where needed.",
+      "steps": []
+    },
+    "frontReview": {
+      "task": "define-or-draw",
+      "reason": "The name is the cue; the requested definition or drawing is on the back."
+    }
+  },
+  {
+    "type": "concept",
+    "stage": 4,
+    "topic": "Reaction vocabulary",
+    "difficulty": "basic",
+    "source": {
+      "note": "Original study wording and schematics. Reference: OpenStax Organic Chemistry, c-glossary.",
+      "url": "https://openstax.org/books/organic-chemistry/pages/c-glossary"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Reaction vocabulary",
+      "illustrated"
+    ],
+    "pairId": "oc.vocab.internal-alkyne",
+    "id": "oc.vocab.internal-alkyne.picture-to-term",
+    "direction": "picture-to-term",
+    "front": "What term describes the illustrated type of alkyne? Name it and explain the key feature.",
+    "frontIllustration": {
+      "description": "R–C≡C–R′: both triple-bond carbons have carbon substituents.",
+      "panels": [
+        {
+          "atoms": [
+            {
+              "label": "R",
+              "x": 50,
+              "y": 110
+            },
+            {
+              "label": "C",
+              "x": 163.33333333333331,
+              "y": 110
+            },
+            {
+              "label": "C",
+              "x": 276.66666666666663,
+              "y": 110
+            },
+            {
+              "label": "R′",
+              "x": 390,
+              "y": 110
+            }
+          ],
+          "bonds": [
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              2,
+              3
+            ],
+            [
+              2,
+              3,
+              1
+            ]
+          ],
+          "label": ""
+        }
+      ],
+      "caption": "Read the atoms, bonds, and any reagent labels shown. Name the requested feature.",
+      "steps": []
+    },
+    "back": "Internal alkyne — An alkyne with carbon groups on both ends of the triple bond, R–C≡C–R′.",
+    "frontReview": {
+      "task": "identify",
+      "reason": "The structure or scheme is given for identification; its requested label is not printed on the front."
+    }
+  },
+  {
+    "type": "concept",
+    "stage": 4,
+    "topic": "Reaction vocabulary",
+    "difficulty": "basic",
+    "source": {
+      "note": "Original study wording and schematics. Reference: OpenStax Organic Chemistry, c-glossary.",
+      "url": "https://openstax.org/books/organic-chemistry/pages/c-glossary"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Reaction vocabulary",
+      "illustrated"
+    ],
+    "pairId": "oc.vocab.tautomerization",
+    "id": "oc.vocab.tautomerization.term-to-picture",
+    "direction": "term-to-picture",
+    "front": "Keto–enol tautomerization: define this term and sketch an example.",
+    "back": "Interconversion of an enol and a carbonyl compound by proton transfer and relocation of a π bond. Tautomers are different constitutional isomers, not resonance forms.",
+    "backIllustration": {
+      "description": "CH₂=CH–OH interconverts with CH₃–C(=O)–H by movement of H and the double bond.",
+      "panels": [
+        {
+          "atoms": [
+            {
+              "label": "CH₂",
+              "x": 50,
+              "y": 110
+            },
+            {
+              "label": "CH",
+              "x": 220,
+              "y": 110
+            },
+            {
+              "label": "OH",
+              "x": 390,
+              "y": 110
+            }
+          ],
+          "bonds": [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              1,
+              2,
+              1
+            ]
+          ],
+          "label": ""
+        },
+        {
+          "atoms": [
+            {
+              "label": "C",
+              "x": 220,
+              "y": 110
+            },
+            {
+              "label": "CH₃",
+              "x": 105,
+              "y": 150
+            },
+            {
+              "label": "H",
+              "x": 335,
+              "y": 150
+            },
+            {
+              "label": "O",
+              "x": 220,
+              "y": 35
+            }
+          ],
+          "bonds": [
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              0,
+              2,
+              1
+            ],
+            [
+              0,
+              3,
+              2
+            ]
+          ],
+          "label": ""
+        }
+      ],
+      "caption": "One direction of the reversible enol/carbonyl interconversion is shown.",
+      "steps": [
+        "H⁺ or base"
+      ]
+    },
+    "frontReview": {
+      "task": "define-or-draw",
+      "reason": "The name is the cue; the requested definition or drawing is on the back."
+    }
+  },
+  {
+    "type": "concept",
+    "stage": 4,
+    "topic": "Reaction vocabulary",
+    "difficulty": "basic",
+    "source": {
+      "note": "Original study wording and schematics. Reference: OpenStax Organic Chemistry, c-glossary.",
+      "url": "https://openstax.org/books/organic-chemistry/pages/c-glossary"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Reaction vocabulary",
+      "illustrated"
+    ],
+    "pairId": "oc.vocab.tautomerization",
+    "id": "oc.vocab.tautomerization.picture-to-term",
+    "direction": "picture-to-term",
+    "front": "What term describes the illustrated reaction or addition pattern? Name it and explain the key feature.",
+    "frontIllustration": {
+      "description": "CH₂=CH–OH interconverts with CH₃–C(=O)–H by movement of H and the double bond.",
+      "panels": [
+        {
+          "atoms": [
+            {
+              "label": "CH₂",
+              "x": 50,
+              "y": 110
+            },
+            {
+              "label": "CH",
+              "x": 220,
+              "y": 110
+            },
+            {
+              "label": "OH",
+              "x": 390,
+              "y": 110
+            }
+          ],
+          "bonds": [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              1,
+              2,
+              1
+            ]
+          ],
+          "label": ""
+        },
+        {
+          "atoms": [
+            {
+              "label": "C",
+              "x": 220,
+              "y": 110
+            },
+            {
+              "label": "CH₃",
+              "x": 105,
+              "y": 150
+            },
+            {
+              "label": "H",
+              "x": 335,
+              "y": 150
+            },
+            {
+              "label": "O",
+              "x": 220,
+              "y": 35
+            }
+          ],
+          "bonds": [
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              0,
+              2,
+              1
+            ],
+            [
+              0,
+              3,
+              2
+            ]
+          ],
+          "label": ""
+        }
+      ],
+      "caption": "Read the atoms, bonds, and any reagent labels shown. Name the requested feature.",
+      "steps": [
+        "H⁺ or base"
+      ]
+    },
+    "back": "Keto–enol tautomerization — Interconversion of an enol and a carbonyl compound by proton transfer and relocation of a π bond. Tautomers are different constitutional isomers, not resonance forms.",
+    "frontReview": {
+      "task": "identify",
+      "reason": "The structure or scheme is given for identification; its requested label is not printed on the front."
+    }
+  },
+  {
+    "type": "concept",
+    "stage": 4,
+    "topic": "Reaction vocabulary",
+    "difficulty": "basic",
+    "source": {
+      "note": "Original study wording and schematics. Reference: OpenStax Organic Chemistry, c-glossary.",
+      "url": "https://openstax.org/books/organic-chemistry/pages/c-glossary"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Reaction vocabulary",
+      "illustrated"
+    ],
+    "pairId": "oc.vocab.epoxidation",
+    "id": "oc.vocab.epoxidation.term-to-picture",
+    "direction": "term-to-picture",
+    "front": "Epoxidation: define this term and sketch an example.",
+    "back": "Conversion of an alkene C=C into a three-membered cyclic ether, commonly with a peroxyacid such as mCPBA.",
+    "backIllustration": {
+      "description": "CH₂=CH₂ becomes a triangular O–CH₂–CH₂ ring using a peroxyacid.",
+      "panels": [
+        {
+          "atoms": [
+            {
+              "label": "CH₂",
+              "x": 50,
+              "y": 110
+            },
+            {
+              "label": "CH₂",
+              "x": 390,
+              "y": 110
+            }
+          ],
+          "bonds": [
+            [
+              0,
+              1,
+              2
+            ]
+          ],
+          "label": ""
+        },
+        {
+          "atoms": [
+            {
+              "label": "O",
+              "x": 220,
+              "y": 40
+            },
+            {
+              "label": "CH₂",
+              "x": 145,
+              "y": 160
+            },
+            {
+              "label": "CH₂",
+              "x": 295,
+              "y": 160
+            }
+          ],
+          "bonds": [
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              2,
+              1
+            ],
+            [
+              2,
+              0,
+              1
+            ]
+          ],
+          "label": ""
+        }
+      ],
+      "caption": "Schematic example; the definition describes the general pattern. Reagents and products are shown where needed.",
+      "steps": [
+        "peroxyacid"
+      ]
+    },
+    "frontReview": {
+      "task": "define-or-draw",
+      "reason": "The name is the cue; the requested definition or drawing is on the back."
+    }
+  },
+  {
+    "type": "concept",
+    "stage": 4,
+    "topic": "Reaction vocabulary",
+    "difficulty": "basic",
+    "source": {
+      "note": "Original study wording and schematics. Reference: OpenStax Organic Chemistry, c-glossary.",
+      "url": "https://openstax.org/books/organic-chemistry/pages/c-glossary"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Reaction vocabulary",
+      "illustrated"
+    ],
+    "pairId": "oc.vocab.epoxidation",
+    "id": "oc.vocab.epoxidation.picture-to-term",
+    "direction": "picture-to-term",
+    "front": "What term describes the illustrated reaction or addition pattern? Name it and explain the key feature.",
+    "frontIllustration": {
+      "description": "CH₂=CH₂ becomes a triangular O–CH₂–CH₂ ring using a peroxyacid.",
+      "panels": [
+        {
+          "atoms": [
+            {
+              "label": "CH₂",
+              "x": 50,
+              "y": 110
+            },
+            {
+              "label": "CH₂",
+              "x": 390,
+              "y": 110
+            }
+          ],
+          "bonds": [
+            [
+              0,
+              1,
+              2
+            ]
+          ],
+          "label": ""
+        },
+        {
+          "atoms": [
+            {
+              "label": "O",
+              "x": 220,
+              "y": 40
+            },
+            {
+              "label": "CH₂",
+              "x": 145,
+              "y": 160
+            },
+            {
+              "label": "CH₂",
+              "x": 295,
+              "y": 160
+            }
+          ],
+          "bonds": [
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              2,
+              1
+            ],
+            [
+              2,
+              0,
+              1
+            ]
+          ],
+          "label": ""
+        }
+      ],
+      "caption": "Read the atoms, bonds, and any reagent labels shown. Name the requested feature.",
+      "steps": [
+        "peroxyacid"
+      ]
+    },
+    "back": "Epoxidation — Conversion of an alkene C=C into a three-membered cyclic ether, commonly with a peroxyacid such as mCPBA.",
+    "frontReview": {
+      "task": "identify",
+      "reason": "The structure or scheme is given for identification; its requested label is not printed on the front."
+    }
+  },
+  {
+    "type": "concept",
+    "stage": 4,
+    "topic": "Reaction vocabulary",
+    "difficulty": "basic",
+    "source": {
+      "note": "Original study wording and schematics. Reference: OpenStax Organic Chemistry, c-glossary.",
+      "url": "https://openstax.org/books/organic-chemistry/pages/c-glossary"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Reaction vocabulary",
+      "illustrated"
+    ],
+    "pairId": "oc.vocab.dihydroxylation",
+    "id": "oc.vocab.dihydroxylation.term-to-picture",
+    "direction": "term-to-picture",
+    "front": "Syn dihydroxylation: define this term and sketch an example.",
+    "back": "Addition of two OH groups across an alkene to form a vicinal diol with syn stereochemistry; OsO₄ followed by reductive workup is one method.",
+    "backIllustration": {
+      "description": "CH₃–CH=CH–CH₃ becomes a vicinal diol with two OH bonds drawn as solid wedges after OsO₄ and workup.",
+      "panels": [
+        {
+          "atoms": [
+            {
+              "label": "CH₃",
+              "x": 50,
+              "y": 110
+            },
+            {
+              "label": "CH",
+              "x": 163.33333333333331,
+              "y": 110
+            },
+            {
+              "label": "CH",
+              "x": 276.66666666666663,
+              "y": 110
+            },
+            {
+              "label": "CH₃",
+              "x": 390,
+              "y": 110
+            }
+          ],
+          "bonds": [
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              2,
+              2
+            ],
+            [
+              2,
+              3,
+              1
+            ]
+          ],
+          "label": ""
+        },
+        {
+          "atoms": [
+            {
+              "label": "CH₃",
+              "x": 45,
+              "y": 165
+            },
+            {
+              "label": "CH",
+              "x": 155,
+              "y": 110
+            },
+            {
+              "label": "CH",
+              "x": 285,
+              "y": 110
+            },
+            {
+              "label": "CH₃",
+              "x": 395,
+              "y": 165
+            },
+            {
+              "label": "OH",
+              "x": 155,
+              "y": 35
+            },
+            {
+              "label": "OH",
+              "x": 285,
+              "y": 35
+            }
+          ],
+          "bonds": [
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              2,
+              1
+            ],
+            [
+              2,
+              3,
+              1
+            ],
+            [
+              1,
+              4,
+              "wedge"
+            ],
+            [
+              2,
+              5,
+              "wedge"
+            ]
+          ],
+          "label": ""
+        }
+      ],
+      "caption": "Solid wedges show the same-face relationship of the newly added OH groups.",
+      "steps": [
+        "OsO₄; workup"
+      ]
+    },
+    "frontReview": {
+      "task": "define-or-draw",
+      "reason": "The name is the cue; the requested definition or drawing is on the back."
+    }
+  },
+  {
+    "type": "concept",
+    "stage": 4,
+    "topic": "Reaction vocabulary",
+    "difficulty": "basic",
+    "source": {
+      "note": "Original study wording and schematics. Reference: OpenStax Organic Chemistry, c-glossary.",
+      "url": "https://openstax.org/books/organic-chemistry/pages/c-glossary"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Reaction vocabulary",
+      "illustrated"
+    ],
+    "pairId": "oc.vocab.dihydroxylation",
+    "id": "oc.vocab.dihydroxylation.picture-to-term",
+    "direction": "picture-to-term",
+    "front": "What term describes the illustrated reaction or addition pattern? Name it and explain the key feature.",
+    "frontIllustration": {
+      "description": "CH₃–CH=CH–CH₃ becomes a vicinal diol with two OH bonds drawn as solid wedges after OsO₄ and workup.",
+      "panels": [
+        {
+          "atoms": [
+            {
+              "label": "CH₃",
+              "x": 50,
+              "y": 110
+            },
+            {
+              "label": "CH",
+              "x": 163.33333333333331,
+              "y": 110
+            },
+            {
+              "label": "CH",
+              "x": 276.66666666666663,
+              "y": 110
+            },
+            {
+              "label": "CH₃",
+              "x": 390,
+              "y": 110
+            }
+          ],
+          "bonds": [
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              2,
+              2
+            ],
+            [
+              2,
+              3,
+              1
+            ]
+          ],
+          "label": ""
+        },
+        {
+          "atoms": [
+            {
+              "label": "CH₃",
+              "x": 45,
+              "y": 165
+            },
+            {
+              "label": "CH",
+              "x": 155,
+              "y": 110
+            },
+            {
+              "label": "CH",
+              "x": 285,
+              "y": 110
+            },
+            {
+              "label": "CH₃",
+              "x": 395,
+              "y": 165
+            },
+            {
+              "label": "OH",
+              "x": 155,
+              "y": 35
+            },
+            {
+              "label": "OH",
+              "x": 285,
+              "y": 35
+            }
+          ],
+          "bonds": [
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              2,
+              1
+            ],
+            [
+              2,
+              3,
+              1
+            ],
+            [
+              1,
+              4,
+              "wedge"
+            ],
+            [
+              2,
+              5,
+              "wedge"
+            ]
+          ],
+          "label": ""
+        }
+      ],
+      "caption": "Read the atoms, bonds, and any reagent labels shown. Name the requested feature.",
+      "steps": [
+        "OsO₄; workup"
+      ]
+    },
+    "back": "Syn dihydroxylation — Addition of two OH groups across an alkene to form a vicinal diol with syn stereochemistry; OsO₄ followed by reductive workup is one method.",
+    "frontReview": {
+      "task": "identify",
+      "reason": "The structure or scheme is given for identification; its requested label is not printed on the front."
+    }
+  }
+]

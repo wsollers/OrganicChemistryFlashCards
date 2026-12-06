@@ -5,7 +5,7 @@
     "stage": 2,
     "topic": "Alkynes",
     "difficulty": "basic",
-    "front": "Which reagents give the product shown? List steps in order if needed. Worked example: R attached to a two-carbon chain with both X labels on the same carbon → Terminal alkyne, R–C≡C–H..",
+    "front": "Choose reagents and conditions that convert the starting structure into the target shown. Give the steps in order and relevant equivalents.",
     "back": "1) excess NaNH₂\n2) H₂O",
     "source": {
       "note": "Chapter 9 #1"
@@ -27,9 +27,13 @@
     "reaction": {
       "reagents": "1) excess NaNH₂\n2) H₂O",
       "hide": "reagents",
-      "prompt": "Which reagents give the product shown? List steps in order if needed."
+      "prompt": "Choose reagents and conditions that convert the starting structure into the target shown. Give the steps in order and relevant equivalents."
     },
-    "explanation": "Double elimination of geminal dihalide."
+    "explanation": "Double elimination of geminal dihalide.",
+    "frontReview": {
+      "task": "choose-reagents",
+      "reason": "Starting structure and target product are intentional givens; reagent labels are withheld."
+    }
   },
   {
     "id": "oc.b01a.product",
@@ -37,7 +41,7 @@
     "stage": 2,
     "topic": "Alkynes",
     "difficulty": "basic",
-    "front": "What functional class or classes do the products shown belong to? Worked example: R attached to a two-carbon chain with both X labels on the same carbon → Terminal alkyne, R–C≡C–H..",
+    "front": "Predict the functional group or compound class of the organic product(s) under these conditions.",
     "back": "Alkyne.\nShown: Terminal alkyne, R–C≡C–H.",
     "source": {
       "note": "Chapter 9 #1"
@@ -58,10 +62,14 @@
     },
     "reaction": {
       "reagents": "1) excess NaNH₂\n2) H₂O",
-      "hide": "none",
-      "prompt": "What functional class or classes do the products shown belong to?"
+      "hide": "product",
+      "prompt": "Predict the functional group or compound class of the organic product(s) under these conditions."
     },
-    "explanation": "Double elimination of geminal dihalide."
+    "explanation": "Double elimination of geminal dihalide.",
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
+    }
   },
   {
     "id": "oc.b01a.master",
@@ -69,7 +77,7 @@
     "stage": 2,
     "topic": "Alkynes",
     "difficulty": "basic",
-    "front": "Describe the bond and functional group changes in the reaction shown. Worked example: R attached to a two-carbon chain with both X labels on the same carbon → Terminal alkyne, R–C≡C–H..",
+    "front": "Predict the product(s) of the reaction shown. Describe the bond and functional-group changes and any relevant regioselectivity or stereochemistry.",
     "back": "Double elimination of geminal dihalide. Product: Terminal alkyne, R–C≡C–H.",
     "source": {
       "note": "Chapter 9 #1"
@@ -90,8 +98,12 @@
     },
     "reaction": {
       "reagents": "1) excess NaNH₂\n2) H₂O",
-      "hide": "none",
-      "prompt": "Describe the bond and functional group changes in the reaction shown."
+      "hide": "product",
+      "prompt": "Predict the product(s) of the reaction shown. Describe the bond and functional-group changes and any relevant regioselectivity or stereochemistry."
+    },
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
     }
   },
   {
@@ -100,7 +112,7 @@
     "stage": 2,
     "topic": "Alkynes",
     "difficulty": "basic",
-    "front": "Which reagents give the product shown? List steps in order if needed. Worked example: R attached to a two-carbon chain with one X on each of the two neighboring carbons → Terminal alkyne, R–C≡C–H..",
+    "front": "Choose reagents and conditions that convert the starting structure into the target shown. Give the steps in order and relevant equivalents.",
     "back": "1) excess NaNH₂\n2) H₂O",
     "source": {
       "note": "Chapter 9 #1"
@@ -122,9 +134,13 @@
     "reaction": {
       "reagents": "1) excess NaNH₂\n2) H₂O",
       "hide": "reagents",
-      "prompt": "Which reagents give the product shown? List steps in order if needed."
+      "prompt": "Choose reagents and conditions that convert the starting structure into the target shown. Give the steps in order and relevant equivalents."
     },
-    "explanation": "Double elimination of vicinal dihalide."
+    "explanation": "Double elimination of vicinal dihalide.",
+    "frontReview": {
+      "task": "choose-reagents",
+      "reason": "Starting structure and target product are intentional givens; reagent labels are withheld."
+    }
   },
   {
     "id": "oc.b01b.product",
@@ -132,7 +148,7 @@
     "stage": 2,
     "topic": "Alkynes",
     "difficulty": "basic",
-    "front": "What functional class or classes do the products shown belong to? Worked example: R attached to a two-carbon chain with one X on each of the two neighboring carbons → Terminal alkyne, R–C≡C–H..",
+    "front": "Predict the functional group or compound class of the organic product(s) under these conditions.",
     "back": "Alkyne.\nShown: Terminal alkyne, R–C≡C–H.",
     "source": {
       "note": "Chapter 9 #1"
@@ -153,10 +169,14 @@
     },
     "reaction": {
       "reagents": "1) excess NaNH₂\n2) H₂O",
-      "hide": "none",
-      "prompt": "What functional class or classes do the products shown belong to?"
+      "hide": "product",
+      "prompt": "Predict the functional group or compound class of the organic product(s) under these conditions."
     },
-    "explanation": "Double elimination of vicinal dihalide."
+    "explanation": "Double elimination of vicinal dihalide.",
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
+    }
   },
   {
     "id": "oc.b01b.master",
@@ -164,7 +184,7 @@
     "stage": 2,
     "topic": "Alkynes",
     "difficulty": "basic",
-    "front": "Describe the bond and functional group changes in the reaction shown. Worked example: R attached to a two-carbon chain with one X on each of the two neighboring carbons → Terminal alkyne, R–C≡C–H..",
+    "front": "Predict the product(s) of the reaction shown. Describe the bond and functional-group changes and any relevant regioselectivity or stereochemistry.",
     "back": "Double elimination of vicinal dihalide. Product: Terminal alkyne, R–C≡C–H.",
     "source": {
       "note": "Chapter 9 #1"
@@ -185,8 +205,12 @@
     },
     "reaction": {
       "reagents": "1) excess NaNH₂\n2) H₂O",
-      "hide": "none",
-      "prompt": "Describe the bond and functional group changes in the reaction shown."
+      "hide": "product",
+      "prompt": "Predict the product(s) of the reaction shown. Describe the bond and functional-group changes and any relevant regioselectivity or stereochemistry."
+    },
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
     }
   },
   {
@@ -195,7 +219,7 @@
     "stage": 2,
     "topic": "Alkynes",
     "difficulty": "basic",
-    "front": "Which reagents give the product shown? List steps in order if needed. Worked example: 1-Butyne → 2,2-Dibromobutane.",
+    "front": "Choose reagents and conditions that convert the starting structure into the target shown. Give the steps in order and relevant equivalents.",
     "back": "Excess HBr",
     "source": {
       "note": "Chapter 9 #2"
@@ -217,9 +241,13 @@
     "reaction": {
       "reagents": "Excess HBr",
       "hide": "reagents",
-      "prompt": "Which reagents give the product shown? List steps in order if needed."
+      "prompt": "Choose reagents and conditions that convert the starting structure into the target shown. Give the steps in order and relevant equivalents."
     },
-    "explanation": "Hydrohalogenation (double addition)."
+    "explanation": "Hydrohalogenation (double addition).",
+    "frontReview": {
+      "task": "choose-reagents",
+      "reason": "Starting structure and target product are intentional givens; reagent labels are withheld."
+    }
   },
   {
     "id": "oc.b02.regio",
@@ -227,7 +255,7 @@
     "stage": 2,
     "topic": "Alkynes",
     "difficulty": "basic",
-    "front": "Which original alkyne carbon bears the added halogen? Describe the regioselectivity. Worked example: 1-Butyne → 2,2-Dibromobutane.",
+    "front": "Predict which original multiple-bond carbon receives the new halogen or OH group. State the regiochemical orientation.",
     "back": "Markovnikov — addition places the new group on the more substituted carbon.",
     "source": {
       "note": "Chapter 9 #2"
@@ -248,10 +276,14 @@
     },
     "reaction": {
       "reagents": "Excess HBr",
-      "hide": "none",
-      "prompt": "Which original alkyne carbon bears the added halogen? Describe the regioselectivity."
+      "hide": "product",
+      "prompt": "Predict which original multiple-bond carbon receives the new halogen or OH group. State the regiochemical orientation."
     },
-    "explanation": "Worked example: 1-Butyne → 2,2-Dibromobutane"
+    "explanation": "Worked example: 1-Butyne → 2,2-Dibromobutane",
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
+    }
   },
   {
     "id": "oc.b02.product",
@@ -259,7 +291,7 @@
     "stage": 2,
     "topic": "Alkynes",
     "difficulty": "basic",
-    "front": "What functional class or classes do the products shown belong to? Worked example: 1-Butyne → 2,2-Dibromobutane.",
+    "front": "Predict the functional group or compound class of the organic product(s) under these conditions.",
     "back": "Geminal dihalide.\nShown: 2,2-Dibromobutane.",
     "source": {
       "note": "Chapter 9 #2"
@@ -280,10 +312,14 @@
     },
     "reaction": {
       "reagents": "Excess HBr",
-      "hide": "none",
-      "prompt": "What functional class or classes do the products shown belong to?"
+      "hide": "product",
+      "prompt": "Predict the functional group or compound class of the organic product(s) under these conditions."
     },
-    "explanation": "Hydrohalogenation (double addition)."
+    "explanation": "Hydrohalogenation (double addition).",
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
+    }
   },
   {
     "id": "oc.b02.master",
@@ -291,7 +327,7 @@
     "stage": 2,
     "topic": "Alkynes",
     "difficulty": "basic",
-    "front": "Describe the bond and functional group changes in the reaction shown. Include the relevant selectivity. Worked example: 1-Butyne → 2,2-Dibromobutane.",
+    "front": "Predict the product(s) of the reaction shown. Describe the bond and functional-group changes and any relevant regioselectivity or stereochemistry.",
     "back": "Hydrohalogenation (double addition). Product: 2,2-Dibromobutane.\nSelectivity: Markovnikov.",
     "source": {
       "note": "Chapter 9 #2"
@@ -312,8 +348,12 @@
     },
     "reaction": {
       "reagents": "Excess HBr",
-      "hide": "none",
-      "prompt": "Describe the bond and functional group changes in the reaction shown. Include the relevant selectivity."
+      "hide": "product",
+      "prompt": "Predict the product(s) of the reaction shown. Describe the bond and functional-group changes and any relevant regioselectivity or stereochemistry."
+    },
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
     }
   },
   {
@@ -322,7 +362,7 @@
     "stage": 2,
     "topic": "Alkynes",
     "difficulty": "basic",
-    "front": "Which reagents give the product shown? List steps in order if needed. Worked example: 1-Butyne → 2-Bromobut-1-ene.",
+    "front": "Choose reagents and conditions that convert the starting structure into the target shown. Give the steps in order and relevant equivalents.",
     "back": "1 equiv HBr",
     "source": {
       "note": "Chapter 9 #3"
@@ -344,9 +384,13 @@
     "reaction": {
       "reagents": "1 equiv HBr",
       "hide": "reagents",
-      "prompt": "Which reagents give the product shown? List steps in order if needed."
+      "prompt": "Choose reagents and conditions that convert the starting structure into the target shown. Give the steps in order and relevant equivalents."
     },
-    "explanation": "Hydrohalogenation (single addition)."
+    "explanation": "Hydrohalogenation (single addition).",
+    "frontReview": {
+      "task": "choose-reagents",
+      "reason": "Starting structure and target product are intentional givens; reagent labels are withheld."
+    }
   },
   {
     "id": "oc.b03.regio",
@@ -354,7 +398,7 @@
     "stage": 2,
     "topic": "Alkynes",
     "difficulty": "basic",
-    "front": "Which original alkyne carbon bears the added halogen? Describe the regioselectivity. Worked example: 1-Butyne → 2-Bromobut-1-ene.",
+    "front": "Predict which original multiple-bond carbon receives the new halogen or OH group. State the regiochemical orientation.",
     "back": "Markovnikov — addition places the new group on the more substituted carbon.",
     "source": {
       "note": "Chapter 9 #3"
@@ -375,10 +419,14 @@
     },
     "reaction": {
       "reagents": "1 equiv HBr",
-      "hide": "none",
-      "prompt": "Which original alkyne carbon bears the added halogen? Describe the regioselectivity."
+      "hide": "product",
+      "prompt": "Predict which original multiple-bond carbon receives the new halogen or OH group. State the regiochemical orientation."
     },
-    "explanation": "Worked example: 1-Butyne → 2-Bromobut-1-ene"
+    "explanation": "Worked example: 1-Butyne → 2-Bromobut-1-ene",
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
+    }
   },
   {
     "id": "oc.b03.product",
@@ -386,7 +434,7 @@
     "stage": 2,
     "topic": "Alkynes",
     "difficulty": "basic",
-    "front": "What functional class or classes do the products shown belong to? Worked example: 1-Butyne → 2-Bromobut-1-ene.",
+    "front": "Predict the functional group or compound class of the organic product(s) under these conditions.",
     "back": "Vinyl halide.\nShown: 2-Bromobut-1-ene.",
     "source": {
       "note": "Chapter 9 #3"
@@ -407,10 +455,14 @@
     },
     "reaction": {
       "reagents": "1 equiv HBr",
-      "hide": "none",
-      "prompt": "What functional class or classes do the products shown belong to?"
+      "hide": "product",
+      "prompt": "Predict the functional group or compound class of the organic product(s) under these conditions."
     },
-    "explanation": "Hydrohalogenation (single addition)."
+    "explanation": "Hydrohalogenation (single addition).",
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
+    }
   },
   {
     "id": "oc.b03.master",
@@ -418,7 +470,7 @@
     "stage": 2,
     "topic": "Alkynes",
     "difficulty": "basic",
-    "front": "Describe the bond and functional group changes in the reaction shown. Include the relevant selectivity. Worked example: 1-Butyne → 2-Bromobut-1-ene.",
+    "front": "Predict the product(s) of the reaction shown. Describe the bond and functional-group changes and any relevant regioselectivity or stereochemistry.",
     "back": "Hydrohalogenation (single addition). Product: 2-Bromobut-1-ene.\nSelectivity: Markovnikov.",
     "source": {
       "note": "Chapter 9 #3"
@@ -439,8 +491,12 @@
     },
     "reaction": {
       "reagents": "1 equiv HBr",
-      "hide": "none",
-      "prompt": "Describe the bond and functional group changes in the reaction shown. Include the relevant selectivity."
+      "hide": "product",
+      "prompt": "Predict the product(s) of the reaction shown. Describe the bond and functional-group changes and any relevant regioselectivity or stereochemistry."
+    },
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
     }
   },
   {
@@ -449,7 +505,7 @@
     "stage": 2,
     "topic": "Alkynes",
     "difficulty": "basic",
-    "front": "Which reagents give the product shown? List steps in order if needed. Worked example: 1-Butyne → Butan-2-one.",
+    "front": "Choose reagents and conditions that convert the starting structure into the target shown. Give the steps in order and relevant equivalents.",
     "back": "HgSO₄, H₂SO₄, H₂O",
     "source": {
       "note": "Chapter 9 #4"
@@ -471,9 +527,13 @@
     "reaction": {
       "reagents": "HgSO₄, H₂SO₄, H₂O",
       "hide": "reagents",
-      "prompt": "Which reagents give the product shown? List steps in order if needed."
+      "prompt": "Choose reagents and conditions that convert the starting structure into the target shown. Give the steps in order and relevant equivalents."
     },
-    "explanation": "Mercury-catalyzed hydration."
+    "explanation": "Mercury-catalyzed hydration.",
+    "frontReview": {
+      "task": "choose-reagents",
+      "reason": "Starting structure and target product are intentional givens; reagent labels are withheld."
+    }
   },
   {
     "id": "oc.b04.regio",
@@ -481,7 +541,7 @@
     "stage": 2,
     "topic": "Alkynes",
     "difficulty": "basic",
-    "front": "Which original alkyne carbon becomes the carbonyl carbon? Describe the hydration regioselectivity. Worked example: 1-Butyne → Butan-2-one.",
+    "front": "Predict which original multiple-bond carbon receives the new halogen or OH group. State the regiochemical orientation.",
     "back": "Markovnikov. The more substituted original alkyne carbon bears OH in the enol and becomes the carbonyl carbon.",
     "source": {
       "note": "Chapter 9 #4"
@@ -502,10 +562,14 @@
     },
     "reaction": {
       "reagents": "HgSO₄, H₂SO₄, H₂O",
-      "hide": "none",
-      "prompt": "Which original alkyne carbon becomes the carbonyl carbon? Describe the hydration regioselectivity."
+      "hide": "product",
+      "prompt": "Predict which original multiple-bond carbon receives the new halogen or OH group. State the regiochemical orientation."
     },
-    "explanation": "Worked example: 1-Butyne → Butan-2-one"
+    "explanation": "Worked example: 1-Butyne → Butan-2-one",
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
+    }
   },
   {
     "id": "oc.b04.product",
@@ -513,7 +577,7 @@
     "stage": 2,
     "topic": "Alkynes",
     "difficulty": "basic",
-    "front": "What functional class or classes do the products shown belong to? Worked example: 1-Butyne → Butan-2-one.",
+    "front": "Predict the functional group or compound class of the organic product(s) under these conditions.",
     "back": "Ketone (terminal alkyne shown).\nShown: Butan-2-one.",
     "source": {
       "note": "Chapter 9 #4"
@@ -534,10 +598,14 @@
     },
     "reaction": {
       "reagents": "HgSO₄, H₂SO₄, H₂O",
-      "hide": "none",
-      "prompt": "What functional class or classes do the products shown belong to?"
+      "hide": "product",
+      "prompt": "Predict the functional group or compound class of the organic product(s) under these conditions."
     },
-    "explanation": "Mercury-catalyzed hydration."
+    "explanation": "Mercury-catalyzed hydration.",
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
+    }
   },
   {
     "id": "oc.b04.master",
@@ -545,7 +613,7 @@
     "stage": 2,
     "topic": "Alkynes",
     "difficulty": "basic",
-    "front": "Describe the bond and functional group changes in the reaction shown. Include the relevant selectivity. Worked example: 1-Butyne → Butan-2-one.",
+    "front": "Predict the product(s) of the reaction shown. Describe the bond and functional-group changes and any relevant regioselectivity or stereochemistry.",
     "back": "Mercury-catalyzed hydration. Product: Butan-2-one.\nSelectivity: Markovnikov.",
     "source": {
       "note": "Chapter 9 #4"
@@ -566,8 +634,12 @@
     },
     "reaction": {
       "reagents": "HgSO₄, H₂SO₄, H₂O",
-      "hide": "none",
-      "prompt": "Describe the bond and functional group changes in the reaction shown. Include the relevant selectivity."
+      "hide": "product",
+      "prompt": "Predict the product(s) of the reaction shown. Describe the bond and functional-group changes and any relevant regioselectivity or stereochemistry."
+    },
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
     }
   },
   {
@@ -576,7 +648,7 @@
     "stage": 2,
     "topic": "Alkynes",
     "difficulty": "basic",
-    "front": "Which reagents give the product shown? List steps in order if needed. Worked example: 1-Butyne → Butanal.",
+    "front": "Choose reagents and conditions that convert the starting structure into the target shown. Give the steps in order and relevant equivalents.",
     "back": "1) R₂BH\n2) H₂O₂, NaOH",
     "source": {
       "note": "Chapter 9 #5"
@@ -598,9 +670,13 @@
     "reaction": {
       "reagents": "1) R₂BH\n2) H₂O₂, NaOH",
       "hide": "reagents",
-      "prompt": "Which reagents give the product shown? List steps in order if needed."
+      "prompt": "Choose reagents and conditions that convert the starting structure into the target shown. Give the steps in order and relevant equivalents."
     },
-    "explanation": "Hydroboration–oxidation."
+    "explanation": "Hydroboration–oxidation.",
+    "frontReview": {
+      "task": "choose-reagents",
+      "reason": "Starting structure and target product are intentional givens; reagent labels are withheld."
+    }
   },
   {
     "id": "oc.b05.regio",
@@ -608,7 +684,7 @@
     "stage": 2,
     "topic": "Alkynes",
     "difficulty": "basic",
-    "front": "Which original alkyne carbon becomes the carbonyl carbon? Describe the hydration regioselectivity. Worked example: 1-Butyne → Butanal.",
+    "front": "Predict which original multiple-bond carbon receives the new halogen or OH group. State the regiochemical orientation.",
     "back": "Anti-Markovnikov. The terminal original alkyne carbon bears OH in the enol and becomes the aldehyde carbonyl carbon.",
     "source": {
       "note": "Chapter 9 #5"
@@ -629,10 +705,14 @@
     },
     "reaction": {
       "reagents": "1) R₂BH\n2) H₂O₂, NaOH",
-      "hide": "none",
-      "prompt": "Which original alkyne carbon becomes the carbonyl carbon? Describe the hydration regioselectivity."
+      "hide": "product",
+      "prompt": "Predict which original multiple-bond carbon receives the new halogen or OH group. State the regiochemical orientation."
     },
-    "explanation": "Worked example: 1-Butyne → Butanal"
+    "explanation": "Worked example: 1-Butyne → Butanal",
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
+    }
   },
   {
     "id": "oc.b05.product",
@@ -640,7 +720,7 @@
     "stage": 2,
     "topic": "Alkynes",
     "difficulty": "basic",
-    "front": "What functional class or classes do the products shown belong to? Worked example: 1-Butyne → Butanal.",
+    "front": "Predict the functional group or compound class of the organic product(s) under these conditions.",
     "back": "Aldehyde (terminal alkyne shown).\nShown: Butanal.",
     "source": {
       "note": "Chapter 9 #5"
@@ -661,10 +741,14 @@
     },
     "reaction": {
       "reagents": "1) R₂BH\n2) H₂O₂, NaOH",
-      "hide": "none",
-      "prompt": "What functional class or classes do the products shown belong to?"
+      "hide": "product",
+      "prompt": "Predict the functional group or compound class of the organic product(s) under these conditions."
     },
-    "explanation": "Hydroboration–oxidation."
+    "explanation": "Hydroboration–oxidation.",
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
+    }
   },
   {
     "id": "oc.b05.master",
@@ -672,7 +756,7 @@
     "stage": 2,
     "topic": "Alkynes",
     "difficulty": "basic",
-    "front": "Describe the bond and functional group changes in the reaction shown. Include the relevant selectivity. Worked example: 1-Butyne → Butanal.",
+    "front": "Predict the product(s) of the reaction shown. Describe the bond and functional-group changes and any relevant regioselectivity or stereochemistry.",
     "back": "Hydroboration–oxidation. Product: Butanal.\nSelectivity: Anti-Markovnikov.",
     "source": {
       "note": "Chapter 9 #5"
@@ -693,8 +777,12 @@
     },
     "reaction": {
       "reagents": "1) R₂BH\n2) H₂O₂, NaOH",
-      "hide": "none",
-      "prompt": "Describe the bond and functional group changes in the reaction shown. Include the relevant selectivity."
+      "hide": "product",
+      "prompt": "Predict the product(s) of the reaction shown. Describe the bond and functional-group changes and any relevant regioselectivity or stereochemistry."
+    },
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
     }
   },
   {
@@ -703,7 +791,7 @@
     "stage": 2,
     "topic": "Alkynes",
     "difficulty": "basic",
-    "front": "Which reagents give the product shown? List steps in order if needed. Worked example: 1-Butyne → (E)-1,2-Dibromobut-1-ene as the typical anti-addition product.",
+    "front": "Choose reagents and conditions that convert the starting structure into the target shown. Give the steps in order and relevant equivalents.",
     "back": "1 equiv Br₂, CCl₄",
     "source": {
       "note": "Chapter 9 #6"
@@ -725,9 +813,13 @@
     "reaction": {
       "reagents": "1 equiv Br₂, CCl₄",
       "hide": "reagents",
-      "prompt": "Which reagents give the product shown? List steps in order if needed."
+      "prompt": "Choose reagents and conditions that convert the starting structure into the target shown. Give the steps in order and relevant equivalents."
     },
-    "explanation": "Halogenation (single addition)."
+    "explanation": "Halogenation (single addition).",
+    "frontReview": {
+      "task": "choose-reagents",
+      "reason": "Starting structure and target product are intentional givens; reagent labels are withheld."
+    }
   },
   {
     "id": "oc.b06.stereo",
@@ -735,7 +827,7 @@
     "stage": 2,
     "topic": "Alkynes",
     "difficulty": "basic",
-    "front": "What is the stereochemical outcome of this reaction? Worked example: 1-Butyne → (E)-1,2-Dibromobut-1-ene as the typical anti-addition product.",
+    "front": "Predict whether the two added Br groups are cis or trans across the remaining double bond. Is the usual addition syn or anti?",
     "back": "Anti (typically) — the atoms added across the multiple bond add to opposite faces.",
     "source": {
       "note": "Chapter 9 #6"
@@ -756,10 +848,14 @@
     },
     "reaction": {
       "reagents": "1 equiv Br₂, CCl₄",
-      "hide": "none",
-      "prompt": "What is the stereochemical outcome of this reaction?"
+      "hide": "product",
+      "prompt": "Predict whether the two added Br groups are cis or trans across the remaining double bond. Is the usual addition syn or anti?"
     },
-    "explanation": "Worked example: 1-Butyne → (E)-1,2-Dibromobut-1-ene as the typical anti-addition product"
+    "explanation": "Worked example: 1-Butyne → (E)-1,2-Dibromobut-1-ene as the typical anti-addition product",
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
+    }
   },
   {
     "id": "oc.b06.product",
@@ -767,7 +863,7 @@
     "stage": 2,
     "topic": "Alkynes",
     "difficulty": "basic",
-    "front": "What functional class or classes do the products shown belong to? Worked example: 1-Butyne → (E)-1,2-Dibromobut-1-ene as the typical anti-addition product.",
+    "front": "Predict the functional group or compound class of the organic product(s) under these conditions.",
     "back": "Vicinal dihaloalkene.\nShown: (E)-1,2-Dibromobut-1-ene as the typical anti-addition product.",
     "source": {
       "note": "Chapter 9 #6"
@@ -788,10 +884,14 @@
     },
     "reaction": {
       "reagents": "1 equiv Br₂, CCl₄",
-      "hide": "none",
-      "prompt": "What functional class or classes do the products shown belong to?"
+      "hide": "product",
+      "prompt": "Predict the functional group or compound class of the organic product(s) under these conditions."
     },
-    "explanation": "Halogenation (single addition)."
+    "explanation": "Halogenation (single addition).",
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
+    }
   },
   {
     "id": "oc.b06.master",
@@ -799,7 +899,7 @@
     "stage": 2,
     "topic": "Alkynes",
     "difficulty": "basic",
-    "front": "Describe the bond and functional group changes in the reaction shown. Include the relevant selectivity. Worked example: 1-Butyne → (E)-1,2-Dibromobut-1-ene as the typical anti-addition product.",
+    "front": "Predict the product(s) of the reaction shown. Describe the bond and functional-group changes and any relevant regioselectivity or stereochemistry.",
     "back": "Halogenation (single addition). Product: (E)-1,2-Dibromobut-1-ene as the typical anti-addition product.\nSelectivity: Anti (typically).",
     "source": {
       "note": "Chapter 9 #6"
@@ -820,8 +920,12 @@
     },
     "reaction": {
       "reagents": "1 equiv Br₂, CCl₄",
-      "hide": "none",
-      "prompt": "Describe the bond and functional group changes in the reaction shown. Include the relevant selectivity."
+      "hide": "product",
+      "prompt": "Predict the product(s) of the reaction shown. Describe the bond and functional-group changes and any relevant regioselectivity or stereochemistry."
+    },
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
     }
   },
   {
@@ -830,7 +934,7 @@
     "stage": 2,
     "topic": "Alkynes",
     "difficulty": "basic",
-    "front": "Which reagents give the product shown? List steps in order if needed. Worked example: 1-Butyne → 1,1,2,2-Tetrabromobutane.",
+    "front": "Choose reagents and conditions that convert the starting structure into the target shown. Give the steps in order and relevant equivalents.",
     "back": "Excess Br₂, CCl₄",
     "source": {
       "note": "Chapter 9 #7"
@@ -852,9 +956,13 @@
     "reaction": {
       "reagents": "Excess Br₂, CCl₄",
       "hide": "reagents",
-      "prompt": "Which reagents give the product shown? List steps in order if needed."
+      "prompt": "Choose reagents and conditions that convert the starting structure into the target shown. Give the steps in order and relevant equivalents."
     },
-    "explanation": "Halogenation (double addition)."
+    "explanation": "Halogenation (double addition).",
+    "frontReview": {
+      "task": "choose-reagents",
+      "reason": "Starting structure and target product are intentional givens; reagent labels are withheld."
+    }
   },
   {
     "id": "oc.b07.product",
@@ -862,7 +970,7 @@
     "stage": 2,
     "topic": "Alkynes",
     "difficulty": "basic",
-    "front": "What functional class or classes do the products shown belong to? Worked example: 1-Butyne → 1,1,2,2-Tetrabromobutane.",
+    "front": "Predict the functional group or compound class of the organic product(s) under these conditions.",
     "back": "Tetrahaloalkane.\nShown: 1,1,2,2-Tetrabromobutane.",
     "source": {
       "note": "Chapter 9 #7"
@@ -883,10 +991,14 @@
     },
     "reaction": {
       "reagents": "Excess Br₂, CCl₄",
-      "hide": "none",
-      "prompt": "What functional class or classes do the products shown belong to?"
+      "hide": "product",
+      "prompt": "Predict the functional group or compound class of the organic product(s) under these conditions."
     },
-    "explanation": "Halogenation (double addition)."
+    "explanation": "Halogenation (double addition).",
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
+    }
   },
   {
     "id": "oc.b07.master",
@@ -894,7 +1006,7 @@
     "stage": 2,
     "topic": "Alkynes",
     "difficulty": "basic",
-    "front": "Describe the bond and functional group changes in the reaction shown. Worked example: 1-Butyne → 1,1,2,2-Tetrabromobutane.",
+    "front": "Predict the product(s) of the reaction shown. Describe the bond and functional-group changes and any relevant regioselectivity or stereochemistry.",
     "back": "Halogenation (double addition). Product: 1,1,2,2-Tetrabromobutane.",
     "source": {
       "note": "Chapter 9 #7"
@@ -915,8 +1027,12 @@
     },
     "reaction": {
       "reagents": "Excess Br₂, CCl₄",
-      "hide": "none",
-      "prompt": "Describe the bond and functional group changes in the reaction shown."
+      "hide": "product",
+      "prompt": "Predict the product(s) of the reaction shown. Describe the bond and functional-group changes and any relevant regioselectivity or stereochemistry."
+    },
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
     }
   },
   {
@@ -925,7 +1041,7 @@
     "stage": 2,
     "topic": "Alkynes",
     "difficulty": "basic",
-    "front": "Which reagents give the product shown? List steps in order if needed. Worked example: 1-Butyne → Propanoic acid and carbon dioxide.",
+    "front": "Choose reagents and conditions that convert the starting structure into the target shown. Give the steps in order and relevant equivalents.",
     "back": "1) O₃\n2) H₂O",
     "source": {
       "note": "Chapter 9 #8"
@@ -947,9 +1063,13 @@
     "reaction": {
       "reagents": "1) O₃\n2) H₂O",
       "hide": "reagents",
-      "prompt": "Which reagents give the product shown? List steps in order if needed."
+      "prompt": "Choose reagents and conditions that convert the starting structure into the target shown. Give the steps in order and relevant equivalents."
     },
-    "explanation": "Ozonolysis."
+    "explanation": "Ozonolysis.",
+    "frontReview": {
+      "task": "choose-reagents",
+      "reason": "Starting structure and target product are intentional givens; reagent labels are withheld."
+    }
   },
   {
     "id": "oc.b08.product",
@@ -957,7 +1077,7 @@
     "stage": 2,
     "topic": "Alkynes",
     "difficulty": "basic",
-    "front": "What functional class or classes do the products shown belong to? Worked example: 1-Butyne → Propanoic acid and carbon dioxide.",
+    "front": "Predict the functional group or compound class of the organic product(s) under these conditions.",
     "back": "Carboxylic acid + CO₂ for terminal alkyne.\nShown: Propanoic acid and carbon dioxide.",
     "source": {
       "note": "Chapter 9 #8"
@@ -978,10 +1098,14 @@
     },
     "reaction": {
       "reagents": "1) O₃\n2) H₂O",
-      "hide": "none",
-      "prompt": "What functional class or classes do the products shown belong to?"
+      "hide": "product",
+      "prompt": "Predict the functional group or compound class of the organic product(s) under these conditions."
     },
-    "explanation": "Ozonolysis."
+    "explanation": "Ozonolysis.",
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
+    }
   },
   {
     "id": "oc.b08.master",
@@ -989,7 +1113,7 @@
     "stage": 2,
     "topic": "Alkynes",
     "difficulty": "basic",
-    "front": "Describe the bond and functional group changes in the reaction shown. Worked example: 1-Butyne → Propanoic acid and carbon dioxide.",
+    "front": "Predict the product(s) of the reaction shown. Describe the bond and functional-group changes and any relevant regioselectivity or stereochemistry.",
     "back": "Ozonolysis. Product: Propanoic acid and carbon dioxide.",
     "source": {
       "note": "Chapter 9 #8"
@@ -1010,8 +1134,12 @@
     },
     "reaction": {
       "reagents": "1) O₃\n2) H₂O",
-      "hide": "none",
-      "prompt": "Describe the bond and functional group changes in the reaction shown."
+      "hide": "product",
+      "prompt": "Predict the product(s) of the reaction shown. Describe the bond and functional-group changes and any relevant regioselectivity or stereochemistry."
+    },
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
     }
   },
   {
@@ -1020,7 +1148,7 @@
     "stage": 2,
     "topic": "Alkynes",
     "difficulty": "basic",
-    "front": "Which reagents give the product shown? List steps in order if needed. Worked example: 1-Butyne → 2-Pentyne.",
+    "front": "Choose reagents and conditions that convert the starting structure into the target shown. Give the steps in order and relevant equivalents.",
     "back": "1) NaNH₂\n2) CH₃I",
     "source": {
       "note": "Chapter 9 #9"
@@ -1042,9 +1170,13 @@
     "reaction": {
       "reagents": "1) NaNH₂\n2) CH₃I",
       "hide": "reagents",
-      "prompt": "Which reagents give the product shown? List steps in order if needed."
+      "prompt": "Choose reagents and conditions that convert the starting structure into the target shown. Give the steps in order and relevant equivalents."
     },
-    "explanation": "Terminal alkyne alkylation."
+    "explanation": "Terminal alkyne alkylation.",
+    "frontReview": {
+      "task": "choose-reagents",
+      "reason": "Starting structure and target product are intentional givens; reagent labels are withheld."
+    }
   },
   {
     "id": "oc.b09.product",
@@ -1052,7 +1184,7 @@
     "stage": 2,
     "topic": "Alkynes",
     "difficulty": "basic",
-    "front": "What functional class or classes do the products shown belong to? Worked example: 1-Butyne → 2-Pentyne.",
+    "front": "Predict the functional group or compound class of the organic product(s) under these conditions.",
     "back": "Carbon-chain-extended alkyne.\nShown: 2-Pentyne.",
     "source": {
       "note": "Chapter 9 #9"
@@ -1073,10 +1205,14 @@
     },
     "reaction": {
       "reagents": "1) NaNH₂\n2) CH₃I",
-      "hide": "none",
-      "prompt": "What functional class or classes do the products shown belong to?"
+      "hide": "product",
+      "prompt": "Predict the functional group or compound class of the organic product(s) under these conditions."
     },
-    "explanation": "Terminal alkyne alkylation."
+    "explanation": "Terminal alkyne alkylation.",
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
+    }
   },
   {
     "id": "oc.b09.master",
@@ -1084,7 +1220,7 @@
     "stage": 2,
     "topic": "Alkynes",
     "difficulty": "basic",
-    "front": "Describe the bond and functional group changes in the reaction shown. Worked example: 1-Butyne → 2-Pentyne.",
+    "front": "Predict the product(s) of the reaction shown. Describe the bond and functional-group changes and any relevant regioselectivity or stereochemistry.",
     "back": "Terminal alkyne alkylation. Product: 2-Pentyne.",
     "source": {
       "note": "Chapter 9 #9"
@@ -1105,8 +1241,12 @@
     },
     "reaction": {
       "reagents": "1) NaNH₂\n2) CH₃I",
-      "hide": "none",
-      "prompt": "Describe the bond and functional group changes in the reaction shown."
+      "hide": "product",
+      "prompt": "Predict the product(s) of the reaction shown. Describe the bond and functional-group changes and any relevant regioselectivity or stereochemistry."
+    },
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
     }
   },
   {
@@ -1115,7 +1255,7 @@
     "stage": 2,
     "topic": "Alkynes",
     "difficulty": "basic",
-    "front": "Which reagents give the product shown? List steps in order if needed. Worked example: 2-Pentyne → (E)-2-Pentene.",
+    "front": "Choose reagents and conditions that convert the starting structure into the target shown. Give the steps in order and relevant equivalents.",
     "back": "Na, NH₃(l)",
     "source": {
       "note": "Chapter 9 #10"
@@ -1137,9 +1277,13 @@
     "reaction": {
       "reagents": "Na, NH₃(l)",
       "hide": "reagents",
-      "prompt": "Which reagents give the product shown? List steps in order if needed."
+      "prompt": "Choose reagents and conditions that convert the starting structure into the target shown. Give the steps in order and relevant equivalents."
     },
-    "explanation": "Dissolving-metal reduction."
+    "explanation": "Dissolving-metal reduction.",
+    "frontReview": {
+      "task": "choose-reagents",
+      "reason": "Starting structure and target product are intentional givens; reagent labels are withheld."
+    }
   },
   {
     "id": "oc.b10.stereo",
@@ -1147,7 +1291,7 @@
     "stage": 2,
     "topic": "Alkynes",
     "difficulty": "basic",
-    "front": "What is the stereochemical outcome of this reaction? Worked example: 2-Pentyne → (E)-2-Pentene.",
+    "front": "Predict the product alkene geometry (E or Z) and whether the net H addition is syn or anti.",
     "back": "Anti — the atoms added across the multiple bond add to opposite faces.",
     "source": {
       "note": "Chapter 9 #10"
@@ -1168,10 +1312,14 @@
     },
     "reaction": {
       "reagents": "Na, NH₃(l)",
-      "hide": "none",
-      "prompt": "What is the stereochemical outcome of this reaction?"
+      "hide": "product",
+      "prompt": "Predict the product alkene geometry (E or Z) and whether the net H addition is syn or anti."
     },
-    "explanation": "Worked example: 2-Pentyne → (E)-2-Pentene"
+    "explanation": "Worked example: 2-Pentyne → (E)-2-Pentene",
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
+    }
   },
   {
     "id": "oc.b10.product",
@@ -1179,7 +1327,7 @@
     "stage": 2,
     "topic": "Alkynes",
     "difficulty": "basic",
-    "front": "What functional class or classes do the products shown belong to? Worked example: 2-Pentyne → (E)-2-Pentene.",
+    "front": "Predict the functional group or compound class of the organic product(s) under these conditions.",
     "back": "Trans alkene (internal alkyne).\nShown: (E)-2-Pentene.",
     "source": {
       "note": "Chapter 9 #10"
@@ -1200,10 +1348,14 @@
     },
     "reaction": {
       "reagents": "Na, NH₃(l)",
-      "hide": "none",
-      "prompt": "What functional class or classes do the products shown belong to?"
+      "hide": "product",
+      "prompt": "Predict the functional group or compound class of the organic product(s) under these conditions."
     },
-    "explanation": "Dissolving-metal reduction."
+    "explanation": "Dissolving-metal reduction.",
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
+    }
   },
   {
     "id": "oc.b10.master",
@@ -1211,7 +1363,7 @@
     "stage": 2,
     "topic": "Alkynes",
     "difficulty": "basic",
-    "front": "Describe the bond and functional group changes in the reaction shown. Include the relevant selectivity. Worked example: 2-Pentyne → (E)-2-Pentene.",
+    "front": "Predict the product(s) of the reaction shown. Describe the bond and functional-group changes and any relevant regioselectivity or stereochemistry.",
     "back": "Dissolving-metal reduction. Product: (E)-2-Pentene.\nSelectivity: Anti.",
     "source": {
       "note": "Chapter 9 #10"
@@ -1232,8 +1384,12 @@
     },
     "reaction": {
       "reagents": "Na, NH₃(l)",
-      "hide": "none",
-      "prompt": "Describe the bond and functional group changes in the reaction shown. Include the relevant selectivity."
+      "hide": "product",
+      "prompt": "Predict the product(s) of the reaction shown. Describe the bond and functional-group changes and any relevant regioselectivity or stereochemistry."
+    },
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
     }
   },
   {
@@ -1242,7 +1398,7 @@
     "stage": 2,
     "topic": "Alkynes",
     "difficulty": "basic",
-    "front": "Which reagents give the product shown? List steps in order if needed. Worked example: 2-Pentyne → Pentane.",
+    "front": "Choose reagents and conditions that convert the starting structure into the target shown. Give the steps in order and relevant equivalents.",
     "back": "H₂, Pt",
     "source": {
       "note": "Chapter 9 #11"
@@ -1264,9 +1420,13 @@
     "reaction": {
       "reagents": "H₂, Pt",
       "hide": "reagents",
-      "prompt": "Which reagents give the product shown? List steps in order if needed."
+      "prompt": "Choose reagents and conditions that convert the starting structure into the target shown. Give the steps in order and relevant equivalents."
     },
-    "explanation": "Complete hydrogenation."
+    "explanation": "Complete hydrogenation.",
+    "frontReview": {
+      "task": "choose-reagents",
+      "reason": "Starting structure and target product are intentional givens; reagent labels are withheld."
+    }
   },
   {
     "id": "oc.b11.product",
@@ -1274,7 +1434,7 @@
     "stage": 2,
     "topic": "Alkynes",
     "difficulty": "basic",
-    "front": "What functional class or classes do the products shown belong to? Worked example: 2-Pentyne → Pentane.",
+    "front": "Predict the functional group or compound class of the organic product(s) under these conditions.",
     "back": "Alkane.\nShown: Pentane.",
     "source": {
       "note": "Chapter 9 #11"
@@ -1295,10 +1455,14 @@
     },
     "reaction": {
       "reagents": "H₂, Pt",
-      "hide": "none",
-      "prompt": "What functional class or classes do the products shown belong to?"
+      "hide": "product",
+      "prompt": "Predict the functional group or compound class of the organic product(s) under these conditions."
     },
-    "explanation": "Complete hydrogenation."
+    "explanation": "Complete hydrogenation.",
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
+    }
   },
   {
     "id": "oc.b11.master",
@@ -1306,7 +1470,7 @@
     "stage": 2,
     "topic": "Alkynes",
     "difficulty": "basic",
-    "front": "Describe the bond and functional group changes in the reaction shown. Worked example: 2-Pentyne → Pentane.",
+    "front": "Predict the product(s) of the reaction shown. Describe the bond and functional-group changes and any relevant regioselectivity or stereochemistry.",
     "back": "Complete hydrogenation. Product: Pentane.",
     "source": {
       "note": "Chapter 9 #11"
@@ -1327,8 +1491,12 @@
     },
     "reaction": {
       "reagents": "H₂, Pt",
-      "hide": "none",
-      "prompt": "Describe the bond and functional group changes in the reaction shown."
+      "hide": "product",
+      "prompt": "Predict the product(s) of the reaction shown. Describe the bond and functional-group changes and any relevant regioselectivity or stereochemistry."
+    },
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
     }
   },
   {
@@ -1337,7 +1505,7 @@
     "stage": 2,
     "topic": "Alkynes",
     "difficulty": "basic",
-    "front": "Which reagents give the product shown? List steps in order if needed. Worked example: 2-Pentyne → (Z)-2-Pentene.",
+    "front": "Choose reagents and conditions that convert the starting structure into the target shown. Give the steps in order and relevant equivalents.",
     "back": "H₂, Lindlar catalyst",
     "source": {
       "note": "Chapter 9 #12"
@@ -1359,9 +1527,13 @@
     "reaction": {
       "reagents": "H₂, Lindlar catalyst",
       "hide": "reagents",
-      "prompt": "Which reagents give the product shown? List steps in order if needed."
+      "prompt": "Choose reagents and conditions that convert the starting structure into the target shown. Give the steps in order and relevant equivalents."
     },
-    "explanation": "Partial hydrogenation."
+    "explanation": "Partial hydrogenation.",
+    "frontReview": {
+      "task": "choose-reagents",
+      "reason": "Starting structure and target product are intentional givens; reagent labels are withheld."
+    }
   },
   {
     "id": "oc.b12.stereo",
@@ -1369,7 +1541,7 @@
     "stage": 2,
     "topic": "Alkynes",
     "difficulty": "basic",
-    "front": "What is the stereochemical outcome of this reaction? Worked example: 2-Pentyne → (Z)-2-Pentene.",
+    "front": "Predict the product alkene geometry (E or Z) and whether H adds syn or anti.",
     "back": "Syn — the atoms added across the multiple bond add to the same face.",
     "source": {
       "note": "Chapter 9 #12"
@@ -1390,10 +1562,14 @@
     },
     "reaction": {
       "reagents": "H₂, Lindlar catalyst",
-      "hide": "none",
-      "prompt": "What is the stereochemical outcome of this reaction?"
+      "hide": "product",
+      "prompt": "Predict the product alkene geometry (E or Z) and whether H adds syn or anti."
     },
-    "explanation": "Worked example: 2-Pentyne → (Z)-2-Pentene"
+    "explanation": "Worked example: 2-Pentyne → (Z)-2-Pentene",
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
+    }
   },
   {
     "id": "oc.b12.product",
@@ -1401,7 +1577,7 @@
     "stage": 2,
     "topic": "Alkynes",
     "difficulty": "basic",
-    "front": "What functional class or classes do the products shown belong to? Worked example: 2-Pentyne → (Z)-2-Pentene.",
+    "front": "Predict the functional group or compound class of the organic product(s) under these conditions.",
     "back": "Cis alkene (internal alkyne).\nShown: (Z)-2-Pentene.",
     "source": {
       "note": "Chapter 9 #12"
@@ -1422,10 +1598,14 @@
     },
     "reaction": {
       "reagents": "H₂, Lindlar catalyst",
-      "hide": "none",
-      "prompt": "What functional class or classes do the products shown belong to?"
+      "hide": "product",
+      "prompt": "Predict the functional group or compound class of the organic product(s) under these conditions."
     },
-    "explanation": "Partial hydrogenation."
+    "explanation": "Partial hydrogenation.",
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
+    }
   },
   {
     "id": "oc.b12.master",
@@ -1433,7 +1613,7 @@
     "stage": 2,
     "topic": "Alkynes",
     "difficulty": "basic",
-    "front": "Describe the bond and functional group changes in the reaction shown. Include the relevant selectivity. Worked example: 2-Pentyne → (Z)-2-Pentene.",
+    "front": "Predict the product(s) of the reaction shown. Describe the bond and functional-group changes and any relevant regioselectivity or stereochemistry.",
     "back": "Partial hydrogenation. Product: (Z)-2-Pentene.\nSelectivity: Syn.",
     "source": {
       "note": "Chapter 9 #12"
@@ -1454,8 +1634,12 @@
     },
     "reaction": {
       "reagents": "H₂, Lindlar catalyst",
-      "hide": "none",
-      "prompt": "Describe the bond and functional group changes in the reaction shown. Include the relevant selectivity."
+      "hide": "product",
+      "prompt": "Predict the product(s) of the reaction shown. Describe the bond and functional-group changes and any relevant regioselectivity or stereochemistry."
+    },
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
     }
   },
   {
@@ -1464,7 +1648,7 @@
     "stage": 2,
     "topic": "Alkynes",
     "difficulty": "basic",
-    "front": "Which reagents give the product shown? List steps in order if needed. Worked example: 2-Pentyne → Acetic acid and propanoic acid.",
+    "front": "Choose reagents and conditions that convert the starting structure into the target shown. Give the steps in order and relevant equivalents.",
     "back": "KMnO₄, H₃O⁺",
     "source": {
       "note": "General chart p. 2"
@@ -1486,9 +1670,13 @@
     "reaction": {
       "reagents": "KMnO₄, H₃O⁺",
       "hide": "reagents",
-      "prompt": "Which reagents give the product shown? List steps in order if needed."
+      "prompt": "Choose reagents and conditions that convert the starting structure into the target shown. Give the steps in order and relevant equivalents."
     },
-    "explanation": "Oxidative cleavage of internal alkyne."
+    "explanation": "Oxidative cleavage of internal alkyne.",
+    "frontReview": {
+      "task": "choose-reagents",
+      "reason": "Starting structure and target product are intentional givens; reagent labels are withheld."
+    }
   },
   {
     "id": "oc.b13.product",
@@ -1496,7 +1684,7 @@
     "stage": 2,
     "topic": "Alkynes",
     "difficulty": "basic",
-    "front": "What functional class or classes do the products shown belong to? Worked example: 2-Pentyne → Acetic acid and propanoic acid.",
+    "front": "Predict the functional group or compound class of the organic product(s) under these conditions.",
     "back": "Carboxylic acids.\nShown: Acetic acid and propanoic acid.",
     "source": {
       "note": "General chart p. 2"
@@ -1517,10 +1705,14 @@
     },
     "reaction": {
       "reagents": "KMnO₄, H₃O⁺",
-      "hide": "none",
-      "prompt": "What functional class or classes do the products shown belong to?"
+      "hide": "product",
+      "prompt": "Predict the functional group or compound class of the organic product(s) under these conditions."
     },
-    "explanation": "Oxidative cleavage of internal alkyne."
+    "explanation": "Oxidative cleavage of internal alkyne.",
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
+    }
   },
   {
     "id": "oc.b13.master",
@@ -1528,7 +1720,7 @@
     "stage": 2,
     "topic": "Alkynes",
     "difficulty": "basic",
-    "front": "Describe the bond and functional group changes in the reaction shown. Worked example: 2-Pentyne → Acetic acid and propanoic acid.",
+    "front": "Predict the product(s) of the reaction shown. Describe the bond and functional-group changes and any relevant regioselectivity or stereochemistry.",
     "back": "Oxidative cleavage of internal alkyne. Product: Acetic acid and propanoic acid.",
     "source": {
       "note": "General chart p. 2"
@@ -1549,8 +1741,12 @@
     },
     "reaction": {
       "reagents": "KMnO₄, H₃O⁺",
-      "hide": "none",
-      "prompt": "Describe the bond and functional group changes in the reaction shown."
+      "hide": "product",
+      "prompt": "Predict the product(s) of the reaction shown. Describe the bond and functional-group changes and any relevant regioselectivity or stereochemistry."
+    },
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
     }
   },
   {
@@ -1559,7 +1755,7 @@
     "stage": 2,
     "topic": "Alkynes",
     "difficulty": "basic",
-    "front": "Name both reactions shown and classify the two starting materials. R attached to a two-carbon chain with both X labels on the same carbon → R group attached to a carbon–carbon triple bond ending in H | R attached to a two-carbon chain with one X on each of the two neighboring carbons → R group attached to a carbon–carbon triple bond ending in H",
+    "front": "Name both reactions shown and classify the two starting materials.",
     "back": "Double elimination of geminal dihalide\nDouble elimination of vicinal dihalide",
     "source": {
       "note": "Chapter 9 #1; Chapter 9 #1"
@@ -1600,6 +1796,10 @@
           }
         }
       ]
+    },
+    "frontReview": {
+      "task": "identify-process",
+      "reason": "The completed scheme is the evidence; the reaction name is withheld."
     }
   },
   {
@@ -1608,7 +1808,7 @@
     "stage": 2,
     "topic": "Alkynes",
     "difficulty": "basic",
-    "front": "Name the reaction shown. 1-Butyne → 2,2-Dibromobutane",
+    "front": "Name the reaction shown.",
     "back": "Hydrohalogenation (double addition)",
     "source": {
       "note": "Chapter 9 #2"
@@ -1631,6 +1831,10 @@
       "reagents": "Excess HBr",
       "hide": "none",
       "prompt": "Name the reaction shown."
+    },
+    "frontReview": {
+      "task": "identify-process",
+      "reason": "The completed scheme is the evidence; the reaction name is withheld."
     }
   },
   {
@@ -1639,7 +1843,7 @@
     "stage": 2,
     "topic": "Alkynes",
     "difficulty": "basic",
-    "front": "Name the reaction shown. 1-Butyne → 2-Bromobut-1-ene",
+    "front": "Name the reaction shown.",
     "back": "Hydrohalogenation (single addition)",
     "source": {
       "note": "Chapter 9 #3"
@@ -1662,6 +1866,10 @@
       "reagents": "1 equiv HBr",
       "hide": "none",
       "prompt": "Name the reaction shown."
+    },
+    "frontReview": {
+      "task": "identify-process",
+      "reason": "The completed scheme is the evidence; the reaction name is withheld."
     }
   },
   {
@@ -1670,7 +1878,7 @@
     "stage": 2,
     "topic": "Alkynes",
     "difficulty": "basic",
-    "front": "Name the reaction shown. 1-Butyne → Butan-2-one",
+    "front": "Name the reaction shown.",
     "back": "Mercury-catalyzed hydration",
     "source": {
       "note": "Chapter 9 #4"
@@ -1693,6 +1901,10 @@
       "reagents": "HgSO₄, H₂SO₄, H₂O",
       "hide": "none",
       "prompt": "Name the reaction shown."
+    },
+    "frontReview": {
+      "task": "identify-process",
+      "reason": "The completed scheme is the evidence; the reaction name is withheld."
     }
   },
   {
@@ -1701,7 +1913,7 @@
     "stage": 2,
     "topic": "Alkynes",
     "difficulty": "basic",
-    "front": "Name the reaction shown. 1-Butyne → Butanal",
+    "front": "Name the reaction shown.",
     "back": "Hydroboration–oxidation",
     "source": {
       "note": "Chapter 9 #5"
@@ -1724,6 +1936,10 @@
       "reagents": "1) R₂BH\n2) H₂O₂, NaOH",
       "hide": "none",
       "prompt": "Name the reaction shown."
+    },
+    "frontReview": {
+      "task": "identify-process",
+      "reason": "The completed scheme is the evidence; the reaction name is withheld."
     }
   },
   {
@@ -1732,7 +1948,7 @@
     "stage": 2,
     "topic": "Alkynes",
     "difficulty": "basic",
-    "front": "Name the reaction shown. 1-Butyne → (E)-1,2-Dibromobut-1-ene as the typical anti-addition product",
+    "front": "Name the reaction shown.",
     "back": "Halogenation (single addition)",
     "source": {
       "note": "Chapter 9 #6"
@@ -1755,6 +1971,10 @@
       "reagents": "1 equiv Br₂, CCl₄",
       "hide": "none",
       "prompt": "Name the reaction shown."
+    },
+    "frontReview": {
+      "task": "identify-process",
+      "reason": "The completed scheme is the evidence; the reaction name is withheld."
     }
   },
   {
@@ -1763,7 +1983,7 @@
     "stage": 2,
     "topic": "Alkynes",
     "difficulty": "basic",
-    "front": "Name the reaction shown. 1-Butyne → 1,1,2,2-Tetrabromobutane",
+    "front": "Name the reaction shown.",
     "back": "Halogenation (double addition)",
     "source": {
       "note": "Chapter 9 #7"
@@ -1786,6 +2006,10 @@
       "reagents": "Excess Br₂, CCl₄",
       "hide": "none",
       "prompt": "Name the reaction shown."
+    },
+    "frontReview": {
+      "task": "identify-process",
+      "reason": "The completed scheme is the evidence; the reaction name is withheld."
     }
   },
   {
@@ -1794,7 +2018,7 @@
     "stage": 2,
     "topic": "Alkynes",
     "difficulty": "basic",
-    "front": "Name the reaction shown. 1-Butyne → Propanoic acid and carbon dioxide",
+    "front": "Name the reaction shown.",
     "back": "Ozonolysis",
     "source": {
       "note": "Chapter 9 #8"
@@ -1817,6 +2041,10 @@
       "reagents": "1) O₃\n2) H₂O",
       "hide": "none",
       "prompt": "Name the reaction shown."
+    },
+    "frontReview": {
+      "task": "identify-process",
+      "reason": "The completed scheme is the evidence; the reaction name is withheld."
     }
   },
   {
@@ -1825,7 +2053,7 @@
     "stage": 2,
     "topic": "Alkynes",
     "difficulty": "basic",
-    "front": "Name the reaction shown. 1-Butyne → 2-Pentyne",
+    "front": "Name the reaction shown.",
     "back": "Terminal alkyne alkylation",
     "source": {
       "note": "Chapter 9 #9"
@@ -1848,6 +2076,10 @@
       "reagents": "1) NaNH₂\n2) CH₃I",
       "hide": "none",
       "prompt": "Name the reaction shown."
+    },
+    "frontReview": {
+      "task": "identify-process",
+      "reason": "The completed scheme is the evidence; the reaction name is withheld."
     }
   },
   {
@@ -1856,7 +2088,7 @@
     "stage": 2,
     "topic": "Alkynes",
     "difficulty": "basic",
-    "front": "Name the reaction shown. 2-Pentyne → (E)-2-Pentene",
+    "front": "Name the reaction shown.",
     "back": "Dissolving-metal reduction",
     "source": {
       "note": "Chapter 9 #10"
@@ -1879,6 +2111,10 @@
       "reagents": "Na, NH₃(l)",
       "hide": "none",
       "prompt": "Name the reaction shown."
+    },
+    "frontReview": {
+      "task": "identify-process",
+      "reason": "The completed scheme is the evidence; the reaction name is withheld."
     }
   },
   {
@@ -1887,7 +2123,7 @@
     "stage": 2,
     "topic": "Alkynes",
     "difficulty": "basic",
-    "front": "Name the reaction shown. 2-Pentyne → Pentane",
+    "front": "Name the reaction shown.",
     "back": "Complete hydrogenation",
     "source": {
       "note": "Chapter 9 #11"
@@ -1910,6 +2146,10 @@
       "reagents": "H₂, Pt",
       "hide": "none",
       "prompt": "Name the reaction shown."
+    },
+    "frontReview": {
+      "task": "identify-process",
+      "reason": "The completed scheme is the evidence; the reaction name is withheld."
     }
   },
   {
@@ -1918,7 +2158,7 @@
     "stage": 2,
     "topic": "Alkynes",
     "difficulty": "basic",
-    "front": "Name the reaction shown. 2-Pentyne → (Z)-2-Pentene",
+    "front": "Name the reaction shown.",
     "back": "Partial hydrogenation",
     "source": {
       "note": "Chapter 9 #12"
@@ -1941,6 +2181,10 @@
       "reagents": "H₂, Lindlar catalyst",
       "hide": "none",
       "prompt": "Name the reaction shown."
+    },
+    "frontReview": {
+      "task": "identify-process",
+      "reason": "The completed scheme is the evidence; the reaction name is withheld."
     }
   },
   {
@@ -1949,7 +2193,7 @@
     "stage": 2,
     "topic": "Alkynes",
     "difficulty": "basic",
-    "front": "Name the reaction shown. 2-Pentyne → Acetic acid and propanoic acid",
+    "front": "Name the reaction shown.",
     "back": "Oxidative cleavage of internal alkyne",
     "source": {
       "note": "General chart p. 2"
@@ -1972,6 +2216,10 @@
       "reagents": "KMnO₄, H₃O⁺",
       "hide": "none",
       "prompt": "Name the reaction shown."
+    },
+    "frontReview": {
+      "task": "identify-process",
+      "reason": "The completed scheme is the evidence; the reaction name is withheld."
     }
   },
   {
@@ -1980,7 +2228,7 @@
     "stage": 2,
     "topic": "Alkynes",
     "difficulty": "basic",
-    "front": "Target regioselectivity: Markovnikov. What reagents give each transformation shown? 1-Butyne → 2,2-Dibromobutane | 1-Butyne → 2-Bromobut-1-ene | 1-Butyne → Butan-2-one",
+    "front": "For each of the 3 transformations shown, give a suitable reagent sequence and name the method. Include steps and equivalents where needed. Alternative valid routes are acceptable.",
     "back": "Hydrohalogenation (double addition): Excess HBr\nHydrohalogenation (single addition): 1 equiv HBr\nMercury-catalyzed hydration: HgSO₄, H₂SO₄, H₂O",
     "source": {
       "note": "Chapter 9 #2; Chapter 9 #3; Chapter 9 #4"
@@ -2002,7 +2250,7 @@
     "reaction": {
       "reagents": "Excess HBr",
       "hide": "reagents",
-      "prompt": "Target regioselectivity: Markovnikov. What reagents give each transformation shown?",
+      "prompt": "For each of the 3 transformations shown, give a suitable reagent sequence and name the method. Include steps and equivalents where needed. Alternative valid routes are acceptable.",
       "examples": [
         {
           "structures": {
@@ -2037,6 +2285,10 @@
           }
         }
       ]
+    },
+    "frontReview": {
+      "task": "choose-reagents",
+      "reason": "Starting structure and target product are intentional givens; reagent labels are withheld."
     }
   },
   {
@@ -2045,7 +2297,7 @@
     "stage": 2,
     "topic": "Alkynes",
     "difficulty": "basic",
-    "front": "Target regioselectivity: Anti-Markovnikov. What reagents give the transformation shown? 1-Butyne → Butanal",
+    "front": "For the transformation shown, give a suitable reagent sequence and name the method. Include steps and equivalents where needed. Alternative valid routes are acceptable.",
     "back": "Hydroboration–oxidation: 1) R₂BH; 2) H₂O₂, NaOH",
     "source": {
       "note": "Chapter 9 #5"
@@ -2067,7 +2319,11 @@
     "reaction": {
       "reagents": "1) R₂BH\n2) H₂O₂, NaOH",
       "hide": "reagents",
-      "prompt": "Target regioselectivity: Anti-Markovnikov. What reagents give the transformation shown?"
+      "prompt": "For the transformation shown, give a suitable reagent sequence and name the method. Include steps and equivalents where needed. Alternative valid routes are acceptable."
+    },
+    "frontReview": {
+      "task": "choose-reagents",
+      "reason": "Starting structure and target product are intentional givens; reagent labels are withheld."
     }
   },
   {
@@ -2076,7 +2332,7 @@
     "stage": 2,
     "topic": "Alkynes",
     "difficulty": "basic",
-    "front": "Target stereochemistry: Anti (typically). What reagents give the transformation shown? 1-Butyne → (E)-1,2-Dibromobut-1-ene as the typical anti-addition product",
+    "front": "For the transformation shown, give a suitable reagent sequence and name the method. Include steps and equivalents where needed. Alternative valid routes are acceptable.",
     "back": "Halogenation (single addition): 1 equiv Br₂, CCl₄",
     "source": {
       "note": "Chapter 9 #6"
@@ -2098,7 +2354,11 @@
     "reaction": {
       "reagents": "1 equiv Br₂, CCl₄",
       "hide": "reagents",
-      "prompt": "Target stereochemistry: Anti (typically). What reagents give the transformation shown?"
+      "prompt": "For the transformation shown, give a suitable reagent sequence and name the method. Include steps and equivalents where needed. Alternative valid routes are acceptable."
+    },
+    "frontReview": {
+      "task": "choose-reagents",
+      "reason": "Starting structure and target product are intentional givens; reagent labels are withheld."
     }
   },
   {
@@ -2107,7 +2367,7 @@
     "stage": 2,
     "topic": "Alkynes",
     "difficulty": "basic",
-    "front": "Target stereochemistry: Anti. What reagents give the transformation shown? 2-Pentyne → (E)-2-Pentene",
+    "front": "For the transformation shown, give a suitable reagent sequence and name the method. Include steps and equivalents where needed. Alternative valid routes are acceptable.",
     "back": "Dissolving-metal reduction: Na, NH₃(l)",
     "source": {
       "note": "Chapter 9 #10"
@@ -2129,7 +2389,11 @@
     "reaction": {
       "reagents": "Na, NH₃(l)",
       "hide": "reagents",
-      "prompt": "Target stereochemistry: Anti. What reagents give the transformation shown?"
+      "prompt": "For the transformation shown, give a suitable reagent sequence and name the method. Include steps and equivalents where needed. Alternative valid routes are acceptable."
+    },
+    "frontReview": {
+      "task": "choose-reagents",
+      "reason": "Starting structure and target product are intentional givens; reagent labels are withheld."
     }
   },
   {
@@ -2138,7 +2402,7 @@
     "stage": 2,
     "topic": "Alkynes",
     "difficulty": "basic",
-    "front": "Target stereochemistry: Syn. What reagents give the transformation shown? 2-Pentyne → (Z)-2-Pentene",
+    "front": "For the transformation shown, give a suitable reagent sequence and name the method. Include steps and equivalents where needed. Alternative valid routes are acceptable.",
     "back": "Partial hydrogenation: H₂, Lindlar catalyst",
     "source": {
       "note": "Chapter 9 #12"
@@ -2160,7 +2424,11 @@
     "reaction": {
       "reagents": "H₂, Lindlar catalyst",
       "hide": "reagents",
-      "prompt": "Target stereochemistry: Syn. What reagents give the transformation shown?"
+      "prompt": "For the transformation shown, give a suitable reagent sequence and name the method. Include steps and equivalents where needed. Alternative valid routes are acceptable."
+    },
+    "frontReview": {
+      "task": "choose-reagents",
+      "reason": "Starting structure and target product are intentional givens; reagent labels are withheld."
     }
   },
   {
@@ -2169,7 +2437,7 @@
     "stage": 2,
     "topic": "Alkynes",
     "difficulty": "basic",
-    "front": "Target product class: Alkyne. What reagents give each transformation shown? R attached to a two-carbon chain with both X labels on the same carbon → R group attached to a carbon–carbon triple bond ending in H | R attached to a two-carbon chain with one X on each of the two neighboring carbons → R group attached to a carbon–carbon triple bond ending in H",
+    "front": "For each of the 2 transformations shown, give a suitable reagent sequence and name the method. Include steps and equivalents where needed. Alternative valid routes are acceptable.",
     "back": "Double elimination of geminal dihalide: 1) excess NaNH₂; 2) H₂O\nDouble elimination of vicinal dihalide: 1) excess NaNH₂; 2) H₂O",
     "source": {
       "note": "Chapter 9 #1; Chapter 9 #1"
@@ -2191,7 +2459,7 @@
     "reaction": {
       "reagents": "1) excess NaNH₂\n2) H₂O",
       "hide": "reagents",
-      "prompt": "Target product class: Alkyne. What reagents give each transformation shown?",
+      "prompt": "For each of the 2 transformations shown, give a suitable reagent sequence and name the method. Include steps and equivalents where needed. Alternative valid routes are acceptable.",
       "examples": [
         {
           "structures": {
@@ -2210,6 +2478,10 @@
           }
         }
       ]
+    },
+    "frontReview": {
+      "task": "choose-reagents",
+      "reason": "Starting structure and target product are intentional givens; reagent labels are withheld."
     }
   },
   {
@@ -2218,7 +2490,7 @@
     "stage": 2,
     "topic": "Alkynes",
     "difficulty": "basic",
-    "front": "Target product class: Geminal dihalide. What reagents give the transformation shown? 1-Butyne → 2,2-Dibromobutane",
+    "front": "For the transformation shown, give a suitable reagent sequence and name the method. Include steps and equivalents where needed. Alternative valid routes are acceptable.",
     "back": "Hydrohalogenation (double addition): Excess HBr",
     "source": {
       "note": "Chapter 9 #2"
@@ -2240,7 +2512,11 @@
     "reaction": {
       "reagents": "Excess HBr",
       "hide": "reagents",
-      "prompt": "Target product class: Geminal dihalide. What reagents give the transformation shown?"
+      "prompt": "For the transformation shown, give a suitable reagent sequence and name the method. Include steps and equivalents where needed. Alternative valid routes are acceptable."
+    },
+    "frontReview": {
+      "task": "choose-reagents",
+      "reason": "Starting structure and target product are intentional givens; reagent labels are withheld."
     }
   },
   {
@@ -2249,7 +2525,7 @@
     "stage": 2,
     "topic": "Alkynes",
     "difficulty": "basic",
-    "front": "Target product class: Vinyl halide. What reagents give the transformation shown? 1-Butyne → 2-Bromobut-1-ene",
+    "front": "For the transformation shown, give a suitable reagent sequence and name the method. Include steps and equivalents where needed. Alternative valid routes are acceptable.",
     "back": "Hydrohalogenation (single addition): 1 equiv HBr",
     "source": {
       "note": "Chapter 9 #3"
@@ -2271,7 +2547,11 @@
     "reaction": {
       "reagents": "1 equiv HBr",
       "hide": "reagents",
-      "prompt": "Target product class: Vinyl halide. What reagents give the transformation shown?"
+      "prompt": "For the transformation shown, give a suitable reagent sequence and name the method. Include steps and equivalents where needed. Alternative valid routes are acceptable."
+    },
+    "frontReview": {
+      "task": "choose-reagents",
+      "reason": "Starting structure and target product are intentional givens; reagent labels are withheld."
     }
   },
   {
@@ -2280,7 +2560,7 @@
     "stage": 2,
     "topic": "Alkynes",
     "difficulty": "basic",
-    "front": "Target product class: Ketone (terminal alkyne shown). What reagents give the transformation shown? 1-Butyne → Butan-2-one",
+    "front": "For the transformation shown, give a suitable reagent sequence and name the method. Include steps and equivalents where needed. Alternative valid routes are acceptable.",
     "back": "Mercury-catalyzed hydration: HgSO₄, H₂SO₄, H₂O",
     "source": {
       "note": "Chapter 9 #4"
@@ -2302,7 +2582,11 @@
     "reaction": {
       "reagents": "HgSO₄, H₂SO₄, H₂O",
       "hide": "reagents",
-      "prompt": "Target product class: Ketone (terminal alkyne shown). What reagents give the transformation shown?"
+      "prompt": "For the transformation shown, give a suitable reagent sequence and name the method. Include steps and equivalents where needed. Alternative valid routes are acceptable."
+    },
+    "frontReview": {
+      "task": "choose-reagents",
+      "reason": "Starting structure and target product are intentional givens; reagent labels are withheld."
     }
   },
   {
@@ -2311,7 +2595,7 @@
     "stage": 2,
     "topic": "Alkynes",
     "difficulty": "basic",
-    "front": "Target product class: Aldehyde (terminal alkyne shown). What reagents give the transformation shown? 1-Butyne → Butanal",
+    "front": "For the transformation shown, give a suitable reagent sequence and name the method. Include steps and equivalents where needed. Alternative valid routes are acceptable.",
     "back": "Hydroboration–oxidation: 1) R₂BH; 2) H₂O₂, NaOH",
     "source": {
       "note": "Chapter 9 #5"
@@ -2333,7 +2617,11 @@
     "reaction": {
       "reagents": "1) R₂BH\n2) H₂O₂, NaOH",
       "hide": "reagents",
-      "prompt": "Target product class: Aldehyde (terminal alkyne shown). What reagents give the transformation shown?"
+      "prompt": "For the transformation shown, give a suitable reagent sequence and name the method. Include steps and equivalents where needed. Alternative valid routes are acceptable."
+    },
+    "frontReview": {
+      "task": "choose-reagents",
+      "reason": "Starting structure and target product are intentional givens; reagent labels are withheld."
     }
   },
   {
@@ -2342,7 +2630,7 @@
     "stage": 2,
     "topic": "Alkynes",
     "difficulty": "basic",
-    "front": "Target product class: Vicinal dihaloalkene. What reagents give the transformation shown? 1-Butyne → (E)-1,2-Dibromobut-1-ene as the typical anti-addition product",
+    "front": "For the transformation shown, give a suitable reagent sequence and name the method. Include steps and equivalents where needed. Alternative valid routes are acceptable.",
     "back": "Halogenation (single addition): 1 equiv Br₂, CCl₄",
     "source": {
       "note": "Chapter 9 #6"
@@ -2364,7 +2652,11 @@
     "reaction": {
       "reagents": "1 equiv Br₂, CCl₄",
       "hide": "reagents",
-      "prompt": "Target product class: Vicinal dihaloalkene. What reagents give the transformation shown?"
+      "prompt": "For the transformation shown, give a suitable reagent sequence and name the method. Include steps and equivalents where needed. Alternative valid routes are acceptable."
+    },
+    "frontReview": {
+      "task": "choose-reagents",
+      "reason": "Starting structure and target product are intentional givens; reagent labels are withheld."
     }
   },
   {
@@ -2373,7 +2665,7 @@
     "stage": 2,
     "topic": "Alkynes",
     "difficulty": "basic",
-    "front": "Target product class: Tetrahaloalkane. What reagents give the transformation shown? 1-Butyne → 1,1,2,2-Tetrabromobutane",
+    "front": "For the transformation shown, give a suitable reagent sequence and name the method. Include steps and equivalents where needed. Alternative valid routes are acceptable.",
     "back": "Halogenation (double addition): Excess Br₂, CCl₄",
     "source": {
       "note": "Chapter 9 #7"
@@ -2395,7 +2687,11 @@
     "reaction": {
       "reagents": "Excess Br₂, CCl₄",
       "hide": "reagents",
-      "prompt": "Target product class: Tetrahaloalkane. What reagents give the transformation shown?"
+      "prompt": "For the transformation shown, give a suitable reagent sequence and name the method. Include steps and equivalents where needed. Alternative valid routes are acceptable."
+    },
+    "frontReview": {
+      "task": "choose-reagents",
+      "reason": "Starting structure and target product are intentional givens; reagent labels are withheld."
     }
   },
   {
@@ -2404,7 +2700,7 @@
     "stage": 2,
     "topic": "Alkynes",
     "difficulty": "basic",
-    "front": "Target product class: Carboxylic acid + CO₂ for terminal alkyne. What reagents give the transformation shown? 1-Butyne → Propanoic acid and carbon dioxide",
+    "front": "For the transformation shown, give a suitable reagent sequence and name the method. Include steps and equivalents where needed. Alternative valid routes are acceptable.",
     "back": "Ozonolysis: 1) O₃; 2) H₂O",
     "source": {
       "note": "Chapter 9 #8"
@@ -2426,7 +2722,11 @@
     "reaction": {
       "reagents": "1) O₃\n2) H₂O",
       "hide": "reagents",
-      "prompt": "Target product class: Carboxylic acid + CO₂ for terminal alkyne. What reagents give the transformation shown?"
+      "prompt": "For the transformation shown, give a suitable reagent sequence and name the method. Include steps and equivalents where needed. Alternative valid routes are acceptable."
+    },
+    "frontReview": {
+      "task": "choose-reagents",
+      "reason": "Starting structure and target product are intentional givens; reagent labels are withheld."
     }
   },
   {
@@ -2435,7 +2735,7 @@
     "stage": 2,
     "topic": "Alkynes",
     "difficulty": "basic",
-    "front": "Target product class: Carbon-chain-extended alkyne. What reagents give the transformation shown? 1-Butyne → 2-Pentyne",
+    "front": "For the transformation shown, give a suitable reagent sequence and name the method. Include steps and equivalents where needed. Alternative valid routes are acceptable.",
     "back": "Terminal alkyne alkylation: 1) NaNH₂; 2) CH₃I",
     "source": {
       "note": "Chapter 9 #9"
@@ -2457,7 +2757,11 @@
     "reaction": {
       "reagents": "1) NaNH₂\n2) CH₃I",
       "hide": "reagents",
-      "prompt": "Target product class: Carbon-chain-extended alkyne. What reagents give the transformation shown?"
+      "prompt": "For the transformation shown, give a suitable reagent sequence and name the method. Include steps and equivalents where needed. Alternative valid routes are acceptable."
+    },
+    "frontReview": {
+      "task": "choose-reagents",
+      "reason": "Starting structure and target product are intentional givens; reagent labels are withheld."
     }
   },
   {
@@ -2466,7 +2770,7 @@
     "stage": 2,
     "topic": "Alkynes",
     "difficulty": "basic",
-    "front": "Target product class: Trans alkene (internal alkyne). What reagents give the transformation shown? 2-Pentyne → (E)-2-Pentene",
+    "front": "For the transformation shown, give a suitable reagent sequence and name the method. Include steps and equivalents where needed. Alternative valid routes are acceptable.",
     "back": "Dissolving-metal reduction: Na, NH₃(l)",
     "source": {
       "note": "Chapter 9 #10"
@@ -2488,7 +2792,11 @@
     "reaction": {
       "reagents": "Na, NH₃(l)",
       "hide": "reagents",
-      "prompt": "Target product class: Trans alkene (internal alkyne). What reagents give the transformation shown?"
+      "prompt": "For the transformation shown, give a suitable reagent sequence and name the method. Include steps and equivalents where needed. Alternative valid routes are acceptable."
+    },
+    "frontReview": {
+      "task": "choose-reagents",
+      "reason": "Starting structure and target product are intentional givens; reagent labels are withheld."
     }
   },
   {
@@ -2497,7 +2805,7 @@
     "stage": 2,
     "topic": "Alkynes",
     "difficulty": "basic",
-    "front": "Target product class: Alkane. What reagents give the transformation shown? 2-Pentyne → Pentane",
+    "front": "For the transformation shown, give a suitable reagent sequence and name the method. Include steps and equivalents where needed. Alternative valid routes are acceptable.",
     "back": "Complete hydrogenation: H₂, Pt",
     "source": {
       "note": "Chapter 9 #11"
@@ -2519,7 +2827,11 @@
     "reaction": {
       "reagents": "H₂, Pt",
       "hide": "reagents",
-      "prompt": "Target product class: Alkane. What reagents give the transformation shown?"
+      "prompt": "For the transformation shown, give a suitable reagent sequence and name the method. Include steps and equivalents where needed. Alternative valid routes are acceptable."
+    },
+    "frontReview": {
+      "task": "choose-reagents",
+      "reason": "Starting structure and target product are intentional givens; reagent labels are withheld."
     }
   },
   {
@@ -2528,7 +2840,7 @@
     "stage": 2,
     "topic": "Alkynes",
     "difficulty": "basic",
-    "front": "Target product class: Cis alkene (internal alkyne). What reagents give the transformation shown? 2-Pentyne → (Z)-2-Pentene",
+    "front": "For the transformation shown, give a suitable reagent sequence and name the method. Include steps and equivalents where needed. Alternative valid routes are acceptable.",
     "back": "Partial hydrogenation: H₂, Lindlar catalyst",
     "source": {
       "note": "Chapter 9 #12"
@@ -2550,7 +2862,11 @@
     "reaction": {
       "reagents": "H₂, Lindlar catalyst",
       "hide": "reagents",
-      "prompt": "Target product class: Cis alkene (internal alkyne). What reagents give the transformation shown?"
+      "prompt": "For the transformation shown, give a suitable reagent sequence and name the method. Include steps and equivalents where needed. Alternative valid routes are acceptable."
+    },
+    "frontReview": {
+      "task": "choose-reagents",
+      "reason": "Starting structure and target product are intentional givens; reagent labels are withheld."
     }
   },
   {
@@ -2559,7 +2875,7 @@
     "stage": 2,
     "topic": "Alkynes",
     "difficulty": "basic",
-    "front": "Target product class: Carboxylic acids. What reagents give the transformation shown? 2-Pentyne → Acetic acid and propanoic acid",
+    "front": "For the transformation shown, give a suitable reagent sequence and name the method. Include steps and equivalents where needed. Alternative valid routes are acceptable.",
     "back": "Oxidative cleavage of internal alkyne: KMnO₄, H₃O⁺",
     "source": {
       "note": "General chart p. 2"
@@ -2581,7 +2897,11 @@
     "reaction": {
       "reagents": "KMnO₄, H₃O⁺",
       "hide": "reagents",
-      "prompt": "Target product class: Carboxylic acids. What reagents give the transformation shown?"
+      "prompt": "For the transformation shown, give a suitable reagent sequence and name the method. Include steps and equivalents where needed. Alternative valid routes are acceptable."
+    },
+    "frontReview": {
+      "task": "choose-reagents",
+      "reason": "Starting structure and target product are intentional givens; reagent labels are withheld."
     }
   },
   {
@@ -2590,7 +2910,7 @@
     "stage": 2,
     "topic": "Alkynes",
     "difficulty": "applied",
-    "front": "Draw or name the product of the generic geminal dihalide shown with excess NaNH₂ followed by H₂O.",
+    "front": "Draw the organic product(s) for the reagents shown. Include relevant regiochemistry and stereochemistry; show both enantiomers when a pair forms.",
     "back": "Terminal alkyne, R–C≡C–H.",
     "explanation": "Two eliminations form the triple bond. The water workup reprotonates the terminal acetylide.",
     "source": {
@@ -2611,8 +2931,13 @@
       }
     },
     "reaction": {
-      "prompt": "Draw the organic product(s).",
-      "reagents": "1) excess NaNH₂\n2) H₂O"
+      "prompt": "Draw the organic product(s) for the reagents shown. Include relevant regiochemistry and stereochemistry; show both enantiomers when a pair forms.",
+      "reagents": "1) excess NaNH₂\n2) H₂O",
+      "hide": "product"
+    },
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
     }
   },
   {
@@ -2621,7 +2946,7 @@
     "stage": 2,
     "topic": "Alkynes",
     "difficulty": "applied",
-    "front": "Draw or name the product of the generic vicinal dihalide shown with excess NaNH₂ followed by H₂O.",
+    "front": "Draw the organic product(s) for the reagents shown. Include relevant regiochemistry and stereochemistry; show both enantiomers when a pair forms.",
     "back": "Terminal alkyne, R–C≡C–H.",
     "explanation": "Two eliminations form the triple bond. The water workup reprotonates the terminal acetylide.",
     "source": {
@@ -2642,8 +2967,13 @@
       }
     },
     "reaction": {
-      "prompt": "Draw the organic product(s).",
-      "reagents": "1) excess NaNH₂\n2) H₂O"
+      "prompt": "Draw the organic product(s) for the reagents shown. Include relevant regiochemistry and stereochemistry; show both enantiomers when a pair forms.",
+      "reagents": "1) excess NaNH₂\n2) H₂O",
+      "hide": "product"
+    },
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
     }
   },
   {
@@ -2652,7 +2982,7 @@
     "stage": 2,
     "topic": "Alkynes",
     "difficulty": "applied",
-    "front": "Draw or name the organic product(s) from 1-Butyne with excess HBr. Use excess HBr.",
+    "front": "Draw the organic product(s) for the reagents shown. Include relevant regiochemistry and stereochemistry; show both enantiomers when a pair forms.",
     "back": "2,2-Dibromobutane",
     "explanation": "Hydrohalogenation (double addition).",
     "source": {
@@ -2673,8 +3003,13 @@
       }
     },
     "reaction": {
-      "prompt": "Draw the organic product(s).",
-      "reagents": "Excess HBr"
+      "prompt": "Draw the organic product(s) for the reagents shown. Include relevant regiochemistry and stereochemistry; show both enantiomers when a pair forms.",
+      "reagents": "Excess HBr",
+      "hide": "product"
+    },
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
     }
   },
   {
@@ -2683,7 +3018,7 @@
     "stage": 2,
     "topic": "Alkynes",
     "difficulty": "applied",
-    "front": "Draw or name the organic product(s) from 1-Butyne with one equivalent of HBr. Use one equivalent of HBr.",
+    "front": "Draw the organic product(s) for the reagents shown. Include relevant regiochemistry and stereochemistry; show both enantiomers when a pair forms.",
     "back": "2-Bromobut-1-ene",
     "explanation": "Hydrohalogenation (single addition).",
     "source": {
@@ -2704,8 +3039,13 @@
       }
     },
     "reaction": {
-      "prompt": "Draw the organic product(s).",
-      "reagents": "1 equiv HBr"
+      "prompt": "Draw the organic product(s) for the reagents shown. Include relevant regiochemistry and stereochemistry; show both enantiomers when a pair forms.",
+      "reagents": "1 equiv HBr",
+      "hide": "product"
+    },
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
     }
   },
   {
@@ -2714,7 +3054,7 @@
     "stage": 2,
     "topic": "Alkynes",
     "difficulty": "applied",
-    "front": "Draw or name the organic product(s) from 1-Butyne with HgSO₄, H₂SO₄, H₂O. Give the final carbonyl product after tautomerization.",
+    "front": "Draw the organic product(s) for the reagents shown. Include relevant regiochemistry and stereochemistry; show both enantiomers when a pair forms.",
     "back": "Butan-2-one",
     "explanation": "Mercury-catalyzed hydration.",
     "source": {
@@ -2735,8 +3075,13 @@
       }
     },
     "reaction": {
-      "prompt": "Draw the final carbonyl product after tautomerization.",
-      "reagents": "HgSO₄, H₂SO₄, H₂O"
+      "prompt": "Draw the organic product(s) for the reagents shown. Include relevant regiochemistry and stereochemistry; show both enantiomers when a pair forms.",
+      "reagents": "HgSO₄, H₂SO₄, H₂O",
+      "hide": "product"
+    },
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
     }
   },
   {
@@ -2745,7 +3090,7 @@
     "stage": 2,
     "topic": "Alkynes",
     "difficulty": "applied",
-    "front": "Draw or name the organic product(s) from 1-Butyne with 1) R₂BH; 2) H₂O₂, NaOH. Use a bulky dialkylborane and give the final carbonyl product.",
+    "front": "Draw the organic product(s) for the reagents shown. Include relevant regiochemistry and stereochemistry; show both enantiomers when a pair forms.",
     "back": "Butanal",
     "explanation": "Hydroboration–oxidation.",
     "source": {
@@ -2766,8 +3111,13 @@
       }
     },
     "reaction": {
-      "prompt": "Draw the final carbonyl product after tautomerization.",
-      "reagents": "1) R₂BH\n2) H₂O₂, NaOH"
+      "prompt": "Draw the organic product(s) for the reagents shown. Include relevant regiochemistry and stereochemistry; show both enantiomers when a pair forms.",
+      "reagents": "1) R₂BH\n2) H₂O₂, NaOH",
+      "hide": "product"
+    },
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
     }
   },
   {
@@ -2776,7 +3126,7 @@
     "stage": 2,
     "topic": "Alkynes",
     "difficulty": "applied",
-    "front": "Draw or name the organic product(s) from 1-Butyne with one equivalent of Br₂ in CCl₄. Use one equivalent of Br₂.",
+    "front": "Draw the organic product(s) for the reagents shown. Include relevant regiochemistry and stereochemistry; show both enantiomers when a pair forms.",
     "back": "(E)-1,2-Dibromobut-1-ene as the typical anti-addition product",
     "explanation": "Halogenation (single addition).",
     "source": {
@@ -2797,8 +3147,13 @@
       }
     },
     "reaction": {
-      "prompt": "Draw the organic product(s).",
-      "reagents": "1 equiv Br₂, CCl₄"
+      "prompt": "Draw the organic product(s) for the reagents shown. Include relevant regiochemistry and stereochemistry; show both enantiomers when a pair forms.",
+      "reagents": "1 equiv Br₂, CCl₄",
+      "hide": "product"
+    },
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
     }
   },
   {
@@ -2807,7 +3162,7 @@
     "stage": 2,
     "topic": "Alkynes",
     "difficulty": "applied",
-    "front": "Draw or name the organic product(s) from 1-Butyne with excess Br₂ in CCl₄. Use excess Br₂.",
+    "front": "Draw the organic product(s) for the reagents shown. Include relevant regiochemistry and stereochemistry; show both enantiomers when a pair forms.",
     "back": "1,1,2,2-Tetrabromobutane",
     "explanation": "Halogenation (double addition).",
     "source": {
@@ -2828,8 +3183,13 @@
       }
     },
     "reaction": {
-      "prompt": "Draw the organic product(s).",
-      "reagents": "Excess Br₂, CCl₄"
+      "prompt": "Draw the organic product(s) for the reagents shown. Include relevant regiochemistry and stereochemistry; show both enantiomers when a pair forms.",
+      "reagents": "Excess Br₂, CCl₄",
+      "hide": "product"
+    },
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
     }
   },
   {
@@ -2838,7 +3198,7 @@
     "stage": 2,
     "topic": "Alkynes",
     "difficulty": "applied",
-    "front": "Draw or name the organic product(s) from 1-Butyne with 1) O₃; 2) H₂O.",
+    "front": "Draw the organic product(s) for the reagents shown. Include relevant regiochemistry and stereochemistry; show both enantiomers when a pair forms.",
     "back": "Propanoic acid and carbon dioxide",
     "explanation": "Ozonolysis.",
     "source": {
@@ -2859,8 +3219,13 @@
       }
     },
     "reaction": {
-      "prompt": "Draw the organic product(s).",
-      "reagents": "1) O₃\n2) H₂O"
+      "prompt": "Draw the organic product(s) for the reagents shown. Include relevant regiochemistry and stereochemistry; show both enantiomers when a pair forms.",
+      "reagents": "1) O₃\n2) H₂O",
+      "hide": "product"
+    },
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
     }
   },
   {
@@ -2869,7 +3234,7 @@
     "stage": 2,
     "topic": "Alkynes",
     "difficulty": "applied",
-    "front": "Draw or name the organic product(s) from 1-Butyne with 1) NaNH₂; 2) CH₃I. Use methyl iodide as the electrophile.",
+    "front": "Draw the organic product(s) for the reagents shown. Include relevant regiochemistry and stereochemistry; show both enantiomers when a pair forms.",
     "back": "2-Pentyne",
     "explanation": "Terminal alkyne alkylation.",
     "source": {
@@ -2890,8 +3255,13 @@
       }
     },
     "reaction": {
-      "prompt": "Draw the organic product(s).",
-      "reagents": "1) NaNH₂\n2) CH₃I"
+      "prompt": "Draw the organic product(s) for the reagents shown. Include relevant regiochemistry and stereochemistry; show both enantiomers when a pair forms.",
+      "reagents": "1) NaNH₂\n2) CH₃I",
+      "hide": "product"
+    },
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
     }
   },
   {
@@ -2900,7 +3270,7 @@
     "stage": 2,
     "topic": "Alkynes",
     "difficulty": "applied",
-    "front": "Draw or name the organic product(s) from 2-Pentyne with Na, NH₃(l).",
+    "front": "Draw the organic product(s) for the reagents shown. Include relevant regiochemistry and stereochemistry; show both enantiomers when a pair forms.",
     "back": "(E)-2-Pentene",
     "explanation": "Dissolving-metal reduction.",
     "source": {
@@ -2921,8 +3291,13 @@
       }
     },
     "reaction": {
-      "prompt": "Draw the organic product(s).",
-      "reagents": "Na, NH₃(l)"
+      "prompt": "Draw the organic product(s) for the reagents shown. Include relevant regiochemistry and stereochemistry; show both enantiomers when a pair forms.",
+      "reagents": "Na, NH₃(l)",
+      "hide": "product"
+    },
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
     }
   },
   {
@@ -2931,7 +3306,7 @@
     "stage": 2,
     "topic": "Alkynes",
     "difficulty": "applied",
-    "front": "Draw or name the organic product(s) from 2-Pentyne with H₂, Pt.",
+    "front": "Draw the organic product(s) for the reagents shown. Include relevant regiochemistry and stereochemistry; show both enantiomers when a pair forms.",
     "back": "Pentane",
     "explanation": "Complete hydrogenation.",
     "source": {
@@ -2952,8 +3327,13 @@
       }
     },
     "reaction": {
-      "prompt": "Draw the organic product(s).",
-      "reagents": "H₂, Pt"
+      "prompt": "Draw the organic product(s) for the reagents shown. Include relevant regiochemistry and stereochemistry; show both enantiomers when a pair forms.",
+      "reagents": "H₂, Pt",
+      "hide": "product"
+    },
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
     }
   },
   {
@@ -2962,7 +3342,7 @@
     "stage": 2,
     "topic": "Alkynes",
     "difficulty": "applied",
-    "front": "Draw or name the organic product(s) from 2-Pentyne with H₂, Lindlar catalyst.",
+    "front": "Draw the organic product(s) for the reagents shown. Include relevant regiochemistry and stereochemistry; show both enantiomers when a pair forms.",
     "back": "(Z)-2-Pentene",
     "explanation": "Partial hydrogenation.",
     "source": {
@@ -2983,8 +3363,13 @@
       }
     },
     "reaction": {
-      "prompt": "Draw the organic product(s).",
-      "reagents": "H₂, Lindlar catalyst"
+      "prompt": "Draw the organic product(s) for the reagents shown. Include relevant regiochemistry and stereochemistry; show both enantiomers when a pair forms.",
+      "reagents": "H₂, Lindlar catalyst",
+      "hide": "product"
+    },
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
     }
   },
   {
@@ -2993,7 +3378,7 @@
     "stage": 2,
     "topic": "Alkynes",
     "difficulty": "applied",
-    "front": "Draw or name the organic product(s) from 2-Pentyne with KMnO₄, H₃O⁺.",
+    "front": "Draw the organic product(s) for the reagents shown. Include relevant regiochemistry and stereochemistry; show both enantiomers when a pair forms.",
     "back": "Acetic acid and propanoic acid",
     "explanation": "Oxidative cleavage of internal alkyne.",
     "source": {
@@ -3014,8 +3399,13 @@
       }
     },
     "reaction": {
-      "prompt": "Draw the organic product(s).",
-      "reagents": "KMnO₄, H₃O⁺"
+      "prompt": "Draw the organic product(s) for the reagents shown. Include relevant regiochemistry and stereochemistry; show both enantiomers when a pair forms.",
+      "reagents": "KMnO₄, H₃O⁺",
+      "hide": "product"
+    },
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
     }
   },
   {
@@ -3047,7 +3437,12 @@
       "reagents": "HgSO₄, H₂SO₄, H₂O",
       "hide": "none",
       "answerOnly": true,
-      "examples": []
+      "examples": [],
+      "prompt": "Write the enol and final carbonyl compound from 1-butyne with aqueous acid and $\\ce{HgSO4}$."
+    },
+    "frontReview": {
+      "task": "text-recall",
+      "reason": "Question is complete in words; all reaction diagrams are reserved for the answer."
     }
   },
   {
@@ -3079,7 +3474,12 @@
       "reagents": "1) R₂BH\n2) H₂O₂, NaOH",
       "hide": "none",
       "answerOnly": true,
-      "examples": []
+      "examples": [],
+      "prompt": "Write the enol and final carbonyl compound from hydroboration–oxidation of 1-butyne."
+    },
+    "frontReview": {
+      "task": "text-recall",
+      "reason": "Question is complete in words; all reaction diagrams are reserved for the answer."
     }
   },
   {
@@ -3111,7 +3511,12 @@
       "reagents": "1) NaNH₂\n2) CH₃I",
       "hide": "none",
       "answerOnly": true,
-      "examples": []
+      "examples": [],
+      "prompt": "Why is a primary alkyl halide a better acetylide alkylation partner than a tertiary alkyl halide?"
+    },
+    "frontReview": {
+      "task": "text-recall",
+      "reason": "Question is complete in words; all reaction diagrams are reserved for the answer."
     }
   },
   {
@@ -3143,7 +3548,12 @@
       "reagents": "Na, NH₃(l)",
       "hide": "none",
       "answerOnly": true,
-      "examples": []
+      "examples": [],
+      "prompt": "Which metal/solvent combinations in the two sources give anti reduction of an internal alkyne?"
+    },
+    "frontReview": {
+      "task": "text-recall",
+      "reason": "Question is complete in words; all reaction diagrams are reserved for the answer."
     }
   },
   {
@@ -3218,6 +3628,10 @@
           "to": "alkane"
         }
       ]
+    },
+    "frontReview": {
+      "task": "recall",
+      "reason": "Prompt supplies the cue and asks for information reserved for the back."
     }
   },
   {
@@ -3266,7 +3680,12 @@
             "hide": "none"
           }
         }
-      ]
+      ],
+      "prompt": "Why is a water workup needed after excess sodium amide when making a terminal alkyne?"
+    },
+    "frontReview": {
+      "task": "text-recall",
+      "reason": "Question is complete in words; all reaction diagrams are reserved for the answer."
     }
   },
   {
@@ -3283,7 +3702,11 @@
     "prerequisites": [],
     "tags": [
       "Alkynes"
-    ]
+    ],
+    "frontReview": {
+      "task": "recall",
+      "reason": "Prompt supplies the cue and asks for information reserved for the back."
+    }
   },
   {
     "id": "oc.notation.x2",
@@ -3299,7 +3722,11 @@
     "prerequisites": [],
     "tags": [
       "Alkynes"
-    ]
+    ],
+    "frontReview": {
+      "task": "recall",
+      "reason": "Prompt supplies the cue and asks for information reserved for the back."
+    }
   },
   {
     "id": "oc.notation.hx",
@@ -3315,7 +3742,11 @@
     "prerequisites": [],
     "tags": [
       "Alkynes"
-    ]
+    ],
+    "frontReview": {
+      "task": "recall",
+      "reason": "Prompt supplies the cue and asks for information reserved for the back."
+    }
   },
   {
     "id": "oc.notation.r",
@@ -3331,7 +3762,11 @@
     "prerequisites": [],
     "tags": [
       "Alkynes"
-    ]
+    ],
+    "frontReview": {
+      "task": "recall",
+      "reason": "Prompt supplies the cue and asks for information reserved for the back."
+    }
   },
   {
     "id": "oc.notation.r-prime",
@@ -3347,7 +3782,11 @@
     "prerequisites": [],
     "tags": [
       "Alkynes"
-    ]
+    ],
+    "frontReview": {
+      "task": "recall",
+      "reason": "Prompt supplies the cue and asks for information reserved for the back."
+    }
   },
   {
     "id": "oc.notation.xs",
@@ -3363,7 +3802,11 @@
     "prerequisites": [],
     "tags": [
       "Alkynes"
-    ]
+    ],
+    "frontReview": {
+      "task": "recall",
+      "reason": "Prompt supplies the cue and asks for information reserved for the back."
+    }
   },
   {
     "id": "oc.notation.equiv",
@@ -3379,7 +3822,11 @@
     "prerequisites": [],
     "tags": [
       "Alkynes"
-    ]
+    ],
+    "frontReview": {
+      "task": "recall",
+      "reason": "Prompt supplies the cue and asks for information reserved for the back."
+    }
   },
   {
     "id": "oc.vicinal.draw",
@@ -3401,6 +3848,10 @@
         "src": "structures/generic-vicinal.svg",
         "alt": "R attached to a two-carbon chain with one X on each of the two neighboring carbons"
       }
+    },
+    "frontReview": {
+      "task": "recall",
+      "reason": "Prompt supplies the cue and asks for information reserved for the back."
     }
   },
   {
@@ -3423,6 +3874,10 @@
         "src": "structures/generic-vicinal.svg",
         "alt": "R attached to a two-carbon chain with one X on each of the two neighboring carbons"
       }
+    },
+    "frontReview": {
+      "task": "read-structure",
+      "reason": "Supplied structure is the evidence for naming, locating a bond, or explaining a change."
     }
   },
   {
@@ -3445,6 +3900,10 @@
         "src": "structures/generic-geminal.svg",
         "alt": "R attached to a two-carbon chain with both X labels on the same carbon"
       }
+    },
+    "frontReview": {
+      "task": "recall",
+      "reason": "Prompt supplies the cue and asks for information reserved for the back."
     }
   },
   {
@@ -3467,6 +3926,10 @@
         "src": "structures/generic-geminal.svg",
         "alt": "R attached to a two-carbon chain with both X labels on the same carbon"
       }
+    },
+    "frontReview": {
+      "task": "read-structure",
+      "reason": "Supplied structure is the evidence for naming, locating a bond, or explaining a change."
     }
   },
   {
@@ -3489,6 +3952,10 @@
         "src": "structures/generic-terminal-alkyne.svg",
         "alt": "R group attached to a carbon–carbon triple bond ending in H"
       }
+    },
+    "frontReview": {
+      "task": "recall",
+      "reason": "Prompt supplies the cue and asks for information reserved for the back."
     }
   },
   {
@@ -3511,6 +3978,10 @@
         "src": "structures/generic-terminal-alkyne.svg",
         "alt": "R group attached to a carbon–carbon triple bond ending in H"
       }
+    },
+    "frontReview": {
+      "task": "read-structure",
+      "reason": "Supplied structure is the evidence for naming, locating a bond, or explaining a change."
     }
   },
   {
@@ -3533,6 +4004,10 @@
         "src": "structures/generic-vicinal.svg",
         "alt": "R attached to a two-carbon chain with one X on each of the two neighboring carbons"
       }
+    },
+    "frontReview": {
+      "task": "read-structure",
+      "reason": "Supplied structure is the evidence for naming, locating a bond, or explaining a change."
     }
   },
   {
@@ -3555,6 +4030,10 @@
         "src": "structures/generic-vicinal.svg",
         "alt": "R attached to a two-carbon chain with one X on each of the two neighboring carbons"
       }
+    },
+    "frontReview": {
+      "task": "read-structure",
+      "reason": "Supplied structure is the evidence for naming, locating a bond, or explaining a change."
     }
   },
   {
@@ -3577,6 +4056,10 @@
         "src": "structures/generic-vicinal.svg",
         "alt": "R attached to a two-carbon chain with one X on each of the two neighboring carbons"
       }
+    },
+    "frontReview": {
+      "task": "read-structure",
+      "reason": "Supplied structure is the evidence for naming, locating a bond, or explaining a change."
     }
   },
   {
@@ -3585,7 +4068,7 @@
     "stage": 2,
     "topic": "Alkynes",
     "difficulty": "applied",
-    "front": "Which original alkyne carbon becomes the carbonyl carbon in each reaction? 1-Butyne with HgSO₄, H₂SO₄, H₂O | 1-Butyne with 1. Bulky R₂BH\n2. H₂O₂, OH⁻",
+    "front": "Which original alkyne carbon becomes the carbonyl carbon in each reaction?",
     "back": "Mercury-catalyzed hydration gives butan-2-one with the carbonyl at B. Hydroboration–oxidation gives butanal with the carbonyl at A.",
     "source": {
       "note": "Combined alkene and alkyne reaction chart (DOCX) · Mercury-catalyzed hydration and hydroboration–oxidation"
@@ -3629,6 +4112,10 @@
           }
         }
       ]
+    },
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
     }
   },
   {
@@ -3637,7 +4124,7 @@
     "stage": 2,
     "topic": "Alkynes",
     "difficulty": "applied",
-    "front": "Each structure is an enol. For each one, mark the carbon that becomes C=O and draw the carbonyl product. CH₂=C(OH)CH₂CH₃ with Tautomerization | HOCH=CHCH₂CH₃ with Tautomerization",
+    "front": "Each structure is an enol. For each one, mark the carbon that becomes C=O and draw the carbonyl product.",
     "back": "In each enol, the carbon already bearing OH becomes the carbonyl carbon. The enol with OH at B gives butan-2-one. The enol with OH at A gives butanal.",
     "source": {
       "note": "Combined alkene and alkyne reaction chart (DOCX) · Enol interconversion"
@@ -3679,6 +4166,10 @@
           }
         }
       ]
+    },
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
     }
   },
   {
@@ -3687,7 +4178,7 @@
     "stage": 2,
     "topic": "Alkynes",
     "difficulty": "applied",
-    "front": "If you double the amount of Br₂ from one to two equivalents, what happens to the remaining multiple bond? 1-Butyne with 1 equiv Br₂ | 1-Butyne with 2 equiv Br₂",
+    "front": "If you double the amount of Br₂ from one to two equivalents, what happens to the remaining multiple bond?",
     "back": "One equivalent typically adds anti and leaves the E dibromoalkene. A second equivalent consumes the C=C bond and gives the saturated tetrabromoalkane.",
     "source": {
       "note": "Combined alkene and alkyne reaction chart (DOCX) · Two successive additions of halogen to an alkyne"
@@ -3732,6 +4223,10 @@
           }
         }
       ]
+    },
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
     }
   },
   {
@@ -3740,7 +4235,7 @@
     "stage": 2,
     "topic": "Alkynes",
     "difficulty": "applied",
-    "front": "Which conditions give this Z alkene while keeping the carbon skeleton? 2-Pentyne → (Z)-2-Pentene",
+    "front": "Which conditions give this Z alkene while keeping the carbon skeleton?",
     "back": "H₂ with Lindlar catalyst. Syn delivery from the catalyst surface gives the Z alkene. Sodium or lithium in liquid NH₃ gives the E alkene, while H₂/Pt gives pentane.",
     "source": {
       "note": "Combined alkene and alkyne reaction chart (DOCX) · Partial and complete alkyne reductions"
@@ -3765,6 +4260,10 @@
       "reagents": "H₂, Lindlar catalyst",
       "hide": "reagents",
       "prompt": "Which conditions give this Z alkene while keeping the carbon skeleton?"
+    },
+    "frontReview": {
+      "task": "choose-reagents",
+      "reason": "Starting structure and target product are intentional givens; reagent labels are withheld."
     }
   },
   {
@@ -3773,7 +4272,7 @@
     "stage": 2,
     "topic": "Alkynes",
     "difficulty": "applied",
-    "front": "Which conditions give this E alkene? 2-Pentyne → (E)-2-Pentene",
+    "front": "Which conditions give this E alkene?",
     "back": "Na or Li in liquid NH₃. The dissolving-metal reduction gives net anti addition and produces the E alkene from this internal alkyne.",
     "source": {
       "note": "Combined alkene and alkyne reaction chart (DOCX) · Dissolving-metal reduction"
@@ -3798,6 +4297,10 @@
       "reagents": "Li, NH₃(l)",
       "hide": "reagents",
       "prompt": "Which conditions give this E alkene?"
+    },
+    "frontReview": {
+      "task": "choose-reagents",
+      "reason": "Starting structure and target product are intentional givens; reagent labels are withheld."
     }
   },
   {
@@ -3806,7 +4309,7 @@
     "stage": 2,
     "topic": "Alkynes",
     "difficulty": "applied",
-    "front": "What happens to the triple bond with H₂/Pt instead of H₂/Lindlar catalyst? 2-Pentyne with Excess H₂, Pt | 2-Pentyne with H₂, Lindlar catalyst",
+    "front": "What happens to the triple bond with H₂/Pt instead of H₂/Lindlar catalyst?",
     "back": "Both π bonds are reduced with H₂/Pt, giving pentane. Lindlar catalyst stops at the Z alkene.",
     "source": {
       "note": "Combined alkene and alkyne reaction chart (DOCX) · Platinum and Lindlar reductions"
@@ -3850,6 +4353,10 @@
           }
         }
       ]
+    },
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
     }
   }
 ]

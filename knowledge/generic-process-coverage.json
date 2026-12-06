@@ -1,0 +1,321 @@
+[
+  {
+    "reactionId": "a01",
+    "name": "Hydrohalogenation",
+    "source": "Chapter 8 #1",
+    "cardIds": [
+      "oc.process.a01.name-to-process",
+      "oc.process.a01.process-to-name",
+      "oc.process.a01.example-to-process"
+    ]
+  },
+  {
+    "reactionId": "a02",
+    "name": "Radical hydrohalogenation",
+    "source": "Chapter 8 #2",
+    "cardIds": [
+      "oc.process.a02.name-to-process",
+      "oc.process.a02.process-to-name",
+      "oc.process.a02.example-to-process"
+    ]
+  },
+  {
+    "reactionId": "a03a",
+    "name": "Acid-catalyzed hydration",
+    "source": "Chapter 8 #3",
+    "cardIds": [
+      "oc.process.a03a.name-to-process",
+      "oc.process.a03a.process-to-name",
+      "oc.process.a03a.example-to-process"
+    ]
+  },
+  {
+    "reactionId": "a03b",
+    "name": "Oxymercuration–demercuration",
+    "source": "Chapter 8 #3",
+    "cardIds": [
+      "oc.process.a03b.name-to-process",
+      "oc.process.a03b.process-to-name",
+      "oc.process.a03b.example-to-process"
+    ]
+  },
+  {
+    "reactionId": "a04",
+    "name": "Hydroboration–oxidation",
+    "source": "Chapter 8 #4",
+    "cardIds": [
+      "oc.process.a04.name-to-process",
+      "oc.process.a04.process-to-name",
+      "oc.process.a04.example-to-process"
+    ]
+  },
+  {
+    "reactionId": "a05",
+    "name": "Hydrogenation",
+    "source": "Chapter 8 #5",
+    "cardIds": [
+      "oc.process.a05.name-to-process",
+      "oc.process.a05.process-to-name",
+      "oc.process.a05.example-to-process"
+    ]
+  },
+  {
+    "reactionId": "a06",
+    "name": "Halogenation",
+    "source": "Chapter 8 #6",
+    "cardIds": [
+      "oc.process.a06.name-to-process",
+      "oc.process.a06.process-to-name",
+      "oc.process.a06.example-to-process"
+    ]
+  },
+  {
+    "reactionId": "a07",
+    "name": "Halohydrin formation",
+    "source": "Chapter 8 #7",
+    "cardIds": [
+      "oc.process.a07.name-to-process",
+      "oc.process.a07.process-to-name",
+      "oc.process.a07.example-to-process"
+    ]
+  },
+  {
+    "reactionId": "a08",
+    "name": "Anti dihydroxylation",
+    "source": "Chapter 8 #8",
+    "cardIds": [
+      "oc.process.a08.name-to-process",
+      "oc.process.a08.process-to-name",
+      "oc.process.a08.example-to-process"
+    ]
+  },
+  {
+    "reactionId": "a09a",
+    "name": "Syn dihydroxylation (osmium)",
+    "source": "Chapter 8 #9",
+    "cardIds": [
+      "oc.process.a09a.name-to-process",
+      "oc.process.a09a.process-to-name",
+      "oc.process.a09a.example-to-process"
+    ]
+  },
+  {
+    "reactionId": "a09b",
+    "name": "Syn dihydroxylation (permanganate)",
+    "source": "Chapter 8 #9",
+    "cardIds": [
+      "oc.process.a09b.name-to-process",
+      "oc.process.a09b.process-to-name",
+      "oc.process.a09b.example-to-process"
+    ]
+  },
+  {
+    "reactionId": "a10",
+    "name": "Reductive ozonolysis (DMS workup)",
+    "source": "Chapter 8 #10",
+    "cardIds": [
+      "oc.process.a10.name-to-process",
+      "oc.process.a10.process-to-name",
+      "oc.process.a10.example-to-process"
+    ]
+  },
+  {
+    "reactionId": "a11",
+    "name": "Dichlorocyclopropanation",
+    "source": "General chart p. 1",
+    "cardIds": [
+      "oc.process.a11.name-to-process",
+      "oc.process.a11.process-to-name",
+      "oc.process.a11.example-to-process"
+    ]
+  },
+  {
+    "reactionId": "a12",
+    "name": "Simmons–Smith cyclopropanation",
+    "source": "General chart p. 1",
+    "cardIds": [
+      "oc.process.a12.name-to-process",
+      "oc.process.a12.process-to-name",
+      "oc.process.a12.example-to-process"
+    ]
+  },
+  {
+    "reactionId": "a13",
+    "name": "Reductive ozonolysis (zinc workup)",
+    "source": "General chart p. 2",
+    "cardIds": [
+      "oc.process.a13.name-to-process",
+      "oc.process.a13.process-to-name",
+      "oc.process.a13.example-to-process"
+    ]
+  },
+  {
+    "reactionId": "a14",
+    "name": "Oxidative cleavage",
+    "source": "General chart p. 2",
+    "cardIds": [
+      "oc.process.a14.name-to-process",
+      "oc.process.a14.process-to-name",
+      "oc.process.a14.example-to-process"
+    ]
+  },
+  {
+    "reactionId": "b01a",
+    "name": "Double elimination of geminal dihalide",
+    "source": "Chapter 9 #1",
+    "cardIds": [
+      "oc.process.b01a.name-to-process",
+      "oc.process.b01a.process-to-name",
+      "oc.process.b01a.example-to-process"
+    ]
+  },
+  {
+    "reactionId": "b01b",
+    "name": "Double elimination of vicinal dihalide",
+    "source": "Chapter 9 #1",
+    "cardIds": [
+      "oc.process.b01b.name-to-process",
+      "oc.process.b01b.process-to-name",
+      "oc.process.b01b.example-to-process"
+    ]
+  },
+  {
+    "reactionId": "b02",
+    "name": "Hydrohalogenation (double addition)",
+    "source": "Chapter 9 #2",
+    "cardIds": [
+      "oc.process.b02.name-to-process",
+      "oc.process.b02.process-to-name",
+      "oc.process.b02.example-to-process"
+    ]
+  },
+  {
+    "reactionId": "b03",
+    "name": "Hydrohalogenation (single addition)",
+    "source": "Chapter 9 #3",
+    "cardIds": [
+      "oc.process.b03.name-to-process",
+      "oc.process.b03.process-to-name",
+      "oc.process.b03.example-to-process"
+    ]
+  },
+  {
+    "reactionId": "b04",
+    "name": "Mercury-catalyzed hydration",
+    "source": "Chapter 9 #4",
+    "cardIds": [
+      "oc.process.b04.name-to-process",
+      "oc.process.b04.process-to-name",
+      "oc.process.b04.example-to-process"
+    ]
+  },
+  {
+    "reactionId": "b05",
+    "name": "Hydroboration–oxidation",
+    "source": "Chapter 9 #5",
+    "cardIds": [
+      "oc.process.b05.name-to-process",
+      "oc.process.b05.process-to-name",
+      "oc.process.b05.example-to-process"
+    ]
+  },
+  {
+    "reactionId": "b06",
+    "name": "Halogenation (single addition)",
+    "source": "Chapter 9 #6",
+    "cardIds": [
+      "oc.process.b06.name-to-process",
+      "oc.process.b06.process-to-name",
+      "oc.process.b06.example-to-process"
+    ]
+  },
+  {
+    "reactionId": "b07",
+    "name": "Halogenation (double addition)",
+    "source": "Chapter 9 #7",
+    "cardIds": [
+      "oc.process.b07.name-to-process",
+      "oc.process.b07.process-to-name",
+      "oc.process.b07.example-to-process"
+    ]
+  },
+  {
+    "reactionId": "b08",
+    "name": "Ozonolysis",
+    "source": "Chapter 9 #8",
+    "cardIds": [
+      "oc.process.b08.name-to-process",
+      "oc.process.b08.process-to-name",
+      "oc.process.b08.example-to-process"
+    ]
+  },
+  {
+    "reactionId": "b09",
+    "name": "Terminal alkyne alkylation",
+    "source": "Chapter 9 #9",
+    "cardIds": [
+      "oc.process.b09.name-to-process",
+      "oc.process.b09.process-to-name",
+      "oc.process.b09.example-to-process"
+    ]
+  },
+  {
+    "reactionId": "b10",
+    "name": "Dissolving-metal reduction",
+    "source": "Chapter 9 #10",
+    "cardIds": [
+      "oc.process.b10.name-to-process",
+      "oc.process.b10.process-to-name",
+      "oc.process.b10.example-to-process"
+    ]
+  },
+  {
+    "reactionId": "b11",
+    "name": "Complete hydrogenation",
+    "source": "Chapter 9 #11",
+    "cardIds": [
+      "oc.process.b11.name-to-process",
+      "oc.process.b11.process-to-name",
+      "oc.process.b11.example-to-process"
+    ]
+  },
+  {
+    "reactionId": "b12",
+    "name": "Partial hydrogenation",
+    "source": "Chapter 9 #12",
+    "cardIds": [
+      "oc.process.b12.name-to-process",
+      "oc.process.b12.process-to-name",
+      "oc.process.b12.example-to-process"
+    ]
+  },
+  {
+    "reactionId": "b13",
+    "name": "Oxidative cleavage of internal alkyne",
+    "source": "General chart p. 2",
+    "cardIds": [
+      "oc.process.b13.name-to-process",
+      "oc.process.b13.process-to-name",
+      "oc.process.b13.example-to-process"
+    ]
+  },
+  {
+    "reactionId": "a07-nbs",
+    "name": "Halohydrin formation with NBS",
+    "source": "Combined chart; oc.docx.compare.nbs-equivalence",
+    "cardIds": [
+      "oc.process.a07-nbs.name-to-process",
+      "oc.process.a07-nbs.process-to-name",
+      "oc.process.a07-nbs.example-to-process"
+    ]
+  },
+  {
+    "reactionId": "a08-epoxide",
+    "name": "Epoxidation",
+    "source": "Chapter 8 #8, first step",
+    "cardIds": [
+      "oc.process.a08-epoxide.name-to-process",
+      "oc.process.a08-epoxide.process-to-name"
+    ]
+  }
+]

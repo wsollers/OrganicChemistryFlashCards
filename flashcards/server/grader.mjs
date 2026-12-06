@@ -21,6 +21,16 @@ function json(data, status = 200) {
   return new Response(JSON.stringify(data), {status, headers:{"content-type":"application/json", "cache-control":"no-store"}});
 }
 
+function reactionContext(card, reveal=false) {
+  if (!card.reaction || (!reveal && card.reaction.answerOnly)) return "";
+  return JSON.stringify([card,...(card.reaction.examples||[])].map(c=>({
+    substrate:c.structures?.question?.alt,
+    substrateCaption:c.structures?.question?.caption||"",
+    reagents:reveal||c.reaction.hide!=="reagents"?c.reaction.reagents:"[to determine]",
+    product:reveal||["none","reagents"].includes(c.reaction.hide)?c.structures?.answer?.alt:"[to predict]"
+  })));
+}
+
 export async function gradeRequest(request, env, cards, fetcher = fetch) {
   if (request.method !== "POST") return json({error:"Use Submit answer to request feedback."}, 405);
   if (request.headers.get("origin") !== new URL(request.url).origin) return json({error:"Please submit from this site."},403);
@@ -41,7 +51,7 @@ export async function gradeRequest(request, env, cards, fetcher = fetch) {
     return json({error:"Invalid answer submission."},400);
   }
   if (!input.text.trim() && !input.image) return json({error:"Write or say an answer first."},400);
-  const content = [{type:"input_text", text:JSON.stringify({question:card.front, referenceAnswer:card.back, explanation:card.explanation || "", studentAnswer:input.text})}];
+  const content = [{type:"input_text", text:JSON.stringify({question:card.front, questionDiagram:card.frontIllustration?.description || card.diagram?.alt || reactionContext(card), referenceAnswer:card.back, referenceDiagram:card.backIllustration?.description || card.answerDiagram?.alt || reactionContext(card,true), explanation:card.explanation || "", studentAnswer:input.text})}];
   if (input.image) content.push({type:"input_image", image_url:input.image, detail:"high"});
   try {
     const result = await fetcher("https://api.openai.com/v1/responses", {

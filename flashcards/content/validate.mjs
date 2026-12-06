@@ -7,6 +7,16 @@ const ids=cards.map(x=>x.id);assert.equal(new Set(ids).size,ids.length);
 for(const a of [m.cards.map(x=>x.id),u.levels.flatMap(x=>x.card_ids),c.subjects.flatMap(x=>x.topics.flatMap(t=>t.card_ids))])assert.deepEqual([...a].sort(),[...ids].sort());
 for(const x of cards)assert.ok(x.front&&x.back&&x.source.note);
 const catalog = read("../../knowledge/reactions.json");
+const generic = cards.filter(card => card.processId);
+if (generic.length) {
+  const coverage = read("../../knowledge/generic-process-coverage.json");
+  for (const reaction of catalog) {
+    const row = coverage.find(row => row.reactionId === reaction.id);
+    assert.ok(row && row.cardIds.length === 3, 'Missing generic coverage: ' + reaction.id);
+    for (const id of row.cardIds) assert.ok(ids.includes(id), id);
+  }
+  for (const card of generic) for (const id of card.relatedCardIds) assert.ok(ids.includes(id), id);
+}
 const drawingCards = cards.filter(card => card.type === "structure");
 assert.deepEqual(
   drawingCards.map(card => card.id).sort(),

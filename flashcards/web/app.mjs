@@ -2,6 +2,7 @@ import {schedule, selectCards, stats, levelCardIds} from "./scheduler.mjs";
 import {setupResponse} from "./response.mjs";
 import {indexCurriculum, buildCurriculum} from "./curriculum.mjs";
 import {renderDiagram, renderStructure, renderReaction} from "./diagrams.mjs";
+import {renderChemicalIllustration} from "./chemical-illustrations.mjs";
 
 const $ = id => document.getElementById(id);
 const response = setupResponse(document, window);
@@ -235,6 +236,7 @@ function showAnswer() {
   state.flipped = true;
   $("answer-section").hidden = false;
   math($("card-back"), state.current.back);
+  renderChemicalIllustration($("answer-illustration"), state.current.backIllustration);
   if (state.current.reaction) {
     renderReaction($("answer-diagram"), state.current, "answer", math);
   } else if (state.current.structures?.answer) {
@@ -300,6 +302,8 @@ function render() {
   $("response-workspace").hidden = $("mode").value === "browse";
   $("submit-answer").hidden = $("mode").value === "browse";
   const title = state.current ? state.current.front : "No cards in this selection.";
+  renderChemicalIllustration($("question-illustration"), state.current?.frontIllustration);
+  renderChemicalIllustration($("answer-illustration"), null);
   math($("card-front"), state.current?.reaction?.prompt || title);
   if (state.current?.reaction?.answerOnly) {
     renderDiagram($("card-diagram"), null);

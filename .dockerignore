@@ -1,0 +1,9 @@
+**
+!Dockerfile
+!tools/
+!tools/test-generation.sh
+!tools/test-rendering.py
+!tools/catalog.py
+!tools/export-pdf.py
+!tools/export-pages.mjs
+!tools/test-catalog.py

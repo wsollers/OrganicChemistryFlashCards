@@ -5,7 +5,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "basic",
-    "front": "Which reagents give the product shown? List steps in order if needed. Worked example: 1-Methylcyclohexene → 1-Bromo-1-methylcyclohexane.",
+    "front": "Choose reagents and conditions that convert the starting structure into the target shown. Give the steps in order and relevant equivalents.",
     "back": "HBr (no peroxide)",
     "source": {
       "note": "Chapter 8 #1"
@@ -27,9 +27,13 @@
     "reaction": {
       "reagents": "HBr (no peroxide)",
       "hide": "reagents",
-      "prompt": "Which reagents give the product shown? List steps in order if needed."
+      "prompt": "Choose reagents and conditions that convert the starting structure into the target shown. Give the steps in order and relevant equivalents."
     },
-    "explanation": "Hydrohalogenation."
+    "explanation": "Hydrohalogenation.",
+    "frontReview": {
+      "task": "choose-reagents",
+      "reason": "Starting structure and target product are intentional givens; reagent labels are withheld."
+    }
   },
   {
     "id": "oc.a01.regio",
@@ -37,7 +41,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "basic",
-    "front": "Which original alkene carbon receives the halogen? Describe the regioselectivity. Worked example: 1-Methylcyclohexene → 1-Bromo-1-methylcyclohexane.",
+    "front": "Predict which original multiple-bond carbon receives the new halogen or OH group. State the regiochemical orientation.",
     "back": "Markovnikov — addition places the new group on the more substituted carbon.",
     "source": {
       "note": "Chapter 8 #1"
@@ -58,10 +62,14 @@
     },
     "reaction": {
       "reagents": "HBr (no peroxide)",
-      "hide": "none",
-      "prompt": "Which original alkene carbon receives the halogen? Describe the regioselectivity."
+      "hide": "product",
+      "prompt": "Predict which original multiple-bond carbon receives the new halogen or OH group. State the regiochemical orientation."
     },
-    "explanation": "Worked example: 1-Methylcyclohexene → 1-Bromo-1-methylcyclohexane"
+    "explanation": "Worked example: 1-Methylcyclohexene → 1-Bromo-1-methylcyclohexane",
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
+    }
   },
   {
     "id": "oc.a01.stereo",
@@ -69,7 +77,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "basic",
-    "front": "What is the stereochemical outcome of this reaction? Worked example: 1-Methylcyclohexene → 1-Bromo-1-methylcyclohexane.",
+    "front": "Predict whether H and Br addition gives one required relative stereochemistry or is nonstereospecific.",
     "back": "Nonstereospecific — a single stereochemical outcome is not required.",
     "source": {
       "note": "Chapter 8 #1"
@@ -90,10 +98,14 @@
     },
     "reaction": {
       "reagents": "HBr (no peroxide)",
-      "hide": "none",
-      "prompt": "What is the stereochemical outcome of this reaction?"
+      "hide": "product",
+      "prompt": "Predict whether H and Br addition gives one required relative stereochemistry or is nonstereospecific."
     },
-    "explanation": "Worked example: 1-Methylcyclohexene → 1-Bromo-1-methylcyclohexane"
+    "explanation": "Worked example: 1-Methylcyclohexene → 1-Bromo-1-methylcyclohexane",
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
+    }
   },
   {
     "id": "oc.a01.product",
@@ -101,7 +113,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "basic",
-    "front": "What functional class or classes do the products shown belong to? Worked example: 1-Methylcyclohexene → 1-Bromo-1-methylcyclohexane.",
+    "front": "Predict the functional group or compound class of the organic product(s) under these conditions.",
     "back": "Alkyl halide.\nShown: 1-Bromo-1-methylcyclohexane.",
     "source": {
       "note": "Chapter 8 #1"
@@ -122,10 +134,14 @@
     },
     "reaction": {
       "reagents": "HBr (no peroxide)",
-      "hide": "none",
-      "prompt": "What functional class or classes do the products shown belong to?"
+      "hide": "product",
+      "prompt": "Predict the functional group or compound class of the organic product(s) under these conditions."
     },
-    "explanation": "Hydrohalogenation."
+    "explanation": "Hydrohalogenation.",
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
+    }
   },
   {
     "id": "oc.a01.master",
@@ -133,7 +149,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "basic",
-    "front": "Describe the bond and functional group changes in the reaction shown. Include the relevant selectivity. Worked example: 1-Methylcyclohexene → 1-Bromo-1-methylcyclohexane.",
+    "front": "Predict the product(s) of the reaction shown. Describe the bond and functional-group changes and any relevant regioselectivity or stereochemistry.",
     "back": "Hydrohalogenation. Product: 1-Bromo-1-methylcyclohexane.\nSelectivity: Markovnikov · Nonstereospecific.",
     "source": {
       "note": "Chapter 8 #1"
@@ -154,8 +170,12 @@
     },
     "reaction": {
       "reagents": "HBr (no peroxide)",
-      "hide": "none",
-      "prompt": "Describe the bond and functional group changes in the reaction shown. Include the relevant selectivity."
+      "hide": "product",
+      "prompt": "Predict the product(s) of the reaction shown. Describe the bond and functional-group changes and any relevant regioselectivity or stereochemistry."
+    },
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
     }
   },
   {
@@ -164,7 +184,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "basic",
-    "front": "Which reagents give the product shown? List steps in order if needed. Worked example: 1-Methylcyclohexene → 1-Bromo-2-methylcyclohexane.",
+    "front": "Choose reagents and conditions that convert the starting structure into the target shown. Give the steps in order and relevant equivalents.",
     "back": "HBr, ROOR",
     "source": {
       "note": "Chapter 8 #2"
@@ -186,9 +206,13 @@
     "reaction": {
       "reagents": "HBr, ROOR",
       "hide": "reagents",
-      "prompt": "Which reagents give the product shown? List steps in order if needed."
+      "prompt": "Choose reagents and conditions that convert the starting structure into the target shown. Give the steps in order and relevant equivalents."
     },
-    "explanation": "Radical hydrohalogenation."
+    "explanation": "Radical hydrohalogenation.",
+    "frontReview": {
+      "task": "choose-reagents",
+      "reason": "Starting structure and target product are intentional givens; reagent labels are withheld."
+    }
   },
   {
     "id": "oc.a02.regio",
@@ -196,7 +220,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "basic",
-    "front": "Which original alkene carbon receives the halogen? Describe the regioselectivity. Worked example: 1-Methylcyclohexene → 1-Bromo-2-methylcyclohexane.",
+    "front": "Predict which original multiple-bond carbon receives the new halogen or OH group. State the regiochemical orientation.",
     "back": "Anti-Markovnikov — addition places the new group on the less substituted carbon.",
     "source": {
       "note": "Chapter 8 #2"
@@ -217,10 +241,14 @@
     },
     "reaction": {
       "reagents": "HBr, ROOR",
-      "hide": "none",
-      "prompt": "Which original alkene carbon receives the halogen? Describe the regioselectivity."
+      "hide": "product",
+      "prompt": "Predict which original multiple-bond carbon receives the new halogen or OH group. State the regiochemical orientation."
     },
-    "explanation": "Worked example: 1-Methylcyclohexene → 1-Bromo-2-methylcyclohexane"
+    "explanation": "Worked example: 1-Methylcyclohexene → 1-Bromo-2-methylcyclohexane",
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
+    }
   },
   {
     "id": "oc.a02.stereo",
@@ -228,7 +256,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "basic",
-    "front": "What is the stereochemical outcome of this reaction? Worked example: 1-Methylcyclohexene → 1-Bromo-2-methylcyclohexane.",
+    "front": "Predict whether this HBr addition requires one relative stereochemistry or is nonstereospecific.",
     "back": "Nonstereospecific — a single stereochemical outcome is not required.",
     "source": {
       "note": "Chapter 8 #2"
@@ -249,10 +277,14 @@
     },
     "reaction": {
       "reagents": "HBr, ROOR",
-      "hide": "none",
-      "prompt": "What is the stereochemical outcome of this reaction?"
+      "hide": "product",
+      "prompt": "Predict whether this HBr addition requires one relative stereochemistry or is nonstereospecific."
     },
-    "explanation": "Worked example: 1-Methylcyclohexene → 1-Bromo-2-methylcyclohexane"
+    "explanation": "Worked example: 1-Methylcyclohexene → 1-Bromo-2-methylcyclohexane",
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
+    }
   },
   {
     "id": "oc.a02.product",
@@ -260,7 +292,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "basic",
-    "front": "What functional class or classes do the products shown belong to? Worked example: 1-Methylcyclohexene → 1-Bromo-2-methylcyclohexane.",
+    "front": "Predict the functional group or compound class of the organic product(s) under these conditions.",
     "back": "Alkyl bromide.\nShown: 1-Bromo-2-methylcyclohexane.",
     "source": {
       "note": "Chapter 8 #2"
@@ -281,10 +313,14 @@
     },
     "reaction": {
       "reagents": "HBr, ROOR",
-      "hide": "none",
-      "prompt": "What functional class or classes do the products shown belong to?"
+      "hide": "product",
+      "prompt": "Predict the functional group or compound class of the organic product(s) under these conditions."
     },
-    "explanation": "Radical hydrohalogenation."
+    "explanation": "Radical hydrohalogenation.",
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
+    }
   },
   {
     "id": "oc.a02.master",
@@ -292,7 +328,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "basic",
-    "front": "Describe the bond and functional group changes in the reaction shown. Include the relevant selectivity. Worked example: 1-Methylcyclohexene → 1-Bromo-2-methylcyclohexane.",
+    "front": "Predict the product(s) of the reaction shown. Describe the bond and functional-group changes and any relevant regioselectivity or stereochemistry.",
     "back": "Radical hydrohalogenation. Product: 1-Bromo-2-methylcyclohexane.\nSelectivity: Anti-Markovnikov · Nonstereospecific.",
     "source": {
       "note": "Chapter 8 #2"
@@ -313,8 +349,12 @@
     },
     "reaction": {
       "reagents": "HBr, ROOR",
-      "hide": "none",
-      "prompt": "Describe the bond and functional group changes in the reaction shown. Include the relevant selectivity."
+      "hide": "product",
+      "prompt": "Predict the product(s) of the reaction shown. Describe the bond and functional-group changes and any relevant regioselectivity or stereochemistry."
+    },
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
     }
   },
   {
@@ -323,7 +363,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "basic",
-    "front": "Which reagents give the product shown? List steps in order if needed. Worked example: 1-Methylcyclohexene → 1-Methylcyclohexan-1-ol.",
+    "front": "Choose reagents and conditions that convert the starting structure into the target shown. Give the steps in order and relevant equivalents.",
     "back": "H₃O⁺",
     "source": {
       "note": "Chapter 8 #3"
@@ -345,9 +385,13 @@
     "reaction": {
       "reagents": "H₃O⁺",
       "hide": "reagents",
-      "prompt": "Which reagents give the product shown? List steps in order if needed."
+      "prompt": "Choose reagents and conditions that convert the starting structure into the target shown. Give the steps in order and relevant equivalents."
     },
-    "explanation": "Acid-catalyzed hydration."
+    "explanation": "Acid-catalyzed hydration.",
+    "frontReview": {
+      "task": "choose-reagents",
+      "reason": "Starting structure and target product are intentional givens; reagent labels are withheld."
+    }
   },
   {
     "id": "oc.a03a.regio",
@@ -355,7 +399,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "basic",
-    "front": "Which original alkene carbon receives OH? Describe the regioselectivity. Worked example: 1-Methylcyclohexene → 1-Methylcyclohexan-1-ol.",
+    "front": "Predict which original multiple-bond carbon receives the new halogen or OH group. State the regiochemical orientation.",
     "back": "Markovnikov — addition places the new group on the more substituted carbon.",
     "source": {
       "note": "Chapter 8 #3"
@@ -376,10 +420,14 @@
     },
     "reaction": {
       "reagents": "H₃O⁺",
-      "hide": "none",
-      "prompt": "Which original alkene carbon receives OH? Describe the regioselectivity."
+      "hide": "product",
+      "prompt": "Predict which original multiple-bond carbon receives the new halogen or OH group. State the regiochemical orientation."
     },
-    "explanation": "Worked example: 1-Methylcyclohexene → 1-Methylcyclohexan-1-ol"
+    "explanation": "Worked example: 1-Methylcyclohexene → 1-Methylcyclohexan-1-ol",
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
+    }
   },
   {
     "id": "oc.a03a.stereo",
@@ -387,7 +435,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "basic",
-    "front": "What is the stereochemical outcome of this reaction? Worked example: 1-Methylcyclohexene → 1-Methylcyclohexan-1-ol.",
+    "front": "Predict whether the net H/OH addition requires one relative stereochemistry or is nonstereospecific.",
     "back": "Nonstereospecific — a single stereochemical outcome is not required.",
     "source": {
       "note": "Chapter 8 #3"
@@ -408,10 +456,14 @@
     },
     "reaction": {
       "reagents": "H₃O⁺",
-      "hide": "none",
-      "prompt": "What is the stereochemical outcome of this reaction?"
+      "hide": "product",
+      "prompt": "Predict whether the net H/OH addition requires one relative stereochemistry or is nonstereospecific."
     },
-    "explanation": "Worked example: 1-Methylcyclohexene → 1-Methylcyclohexan-1-ol"
+    "explanation": "Worked example: 1-Methylcyclohexene → 1-Methylcyclohexan-1-ol",
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
+    }
   },
   {
     "id": "oc.a03a.product",
@@ -419,7 +471,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "basic",
-    "front": "What functional class or classes do the products shown belong to? Worked example: 1-Methylcyclohexene → 1-Methylcyclohexan-1-ol.",
+    "front": "Predict the functional group or compound class of the organic product(s) under these conditions.",
     "back": "Alcohol.\nShown: 1-Methylcyclohexan-1-ol.",
     "source": {
       "note": "Chapter 8 #3"
@@ -440,10 +492,14 @@
     },
     "reaction": {
       "reagents": "H₃O⁺",
-      "hide": "none",
-      "prompt": "What functional class or classes do the products shown belong to?"
+      "hide": "product",
+      "prompt": "Predict the functional group or compound class of the organic product(s) under these conditions."
     },
-    "explanation": "Acid-catalyzed hydration."
+    "explanation": "Acid-catalyzed hydration.",
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
+    }
   },
   {
     "id": "oc.a03a.master",
@@ -451,7 +507,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "basic",
-    "front": "Describe the bond and functional group changes in the reaction shown. Include the relevant selectivity. Worked example: 1-Methylcyclohexene → 1-Methylcyclohexan-1-ol.",
+    "front": "Predict the product(s) of the reaction shown. Describe the bond and functional-group changes and any relevant regioselectivity or stereochemistry.",
     "back": "Acid-catalyzed hydration. Product: 1-Methylcyclohexan-1-ol.\nSelectivity: Markovnikov · Nonstereospecific.",
     "source": {
       "note": "Chapter 8 #3"
@@ -472,8 +528,12 @@
     },
     "reaction": {
       "reagents": "H₃O⁺",
-      "hide": "none",
-      "prompt": "Describe the bond and functional group changes in the reaction shown. Include the relevant selectivity."
+      "hide": "product",
+      "prompt": "Predict the product(s) of the reaction shown. Describe the bond and functional-group changes and any relevant regioselectivity or stereochemistry."
+    },
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
     }
   },
   {
@@ -482,7 +542,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "basic",
-    "front": "Which reagents give the product shown? List steps in order if needed. Worked example: 1-Methylcyclohexene → 1-Methylcyclohexan-1-ol.",
+    "front": "Choose reagents and conditions that convert the starting structure into the target shown. Give the steps in order and relevant equivalents.",
     "back": "1) Hg(OAc)₂, H₂O\n2) NaBH₄",
     "source": {
       "note": "Chapter 8 #3"
@@ -504,9 +564,13 @@
     "reaction": {
       "reagents": "1) Hg(OAc)₂, H₂O\n2) NaBH₄",
       "hide": "reagents",
-      "prompt": "Which reagents give the product shown? List steps in order if needed."
+      "prompt": "Choose reagents and conditions that convert the starting structure into the target shown. Give the steps in order and relevant equivalents."
     },
-    "explanation": "Oxymercuration–demercuration."
+    "explanation": "Oxymercuration–demercuration.",
+    "frontReview": {
+      "task": "choose-reagents",
+      "reason": "Starting structure and target product are intentional givens; reagent labels are withheld."
+    }
   },
   {
     "id": "oc.a03b.regio",
@@ -514,7 +578,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "basic",
-    "front": "Which original alkene carbon receives OH? Describe the regioselectivity. Worked example: 1-Methylcyclohexene → 1-Methylcyclohexan-1-ol.",
+    "front": "Predict which original multiple-bond carbon receives the new halogen or OH group. State the regiochemical orientation.",
     "back": "Markovnikov — addition places the new group on the more substituted carbon.",
     "source": {
       "note": "Chapter 8 #3"
@@ -535,10 +599,14 @@
     },
     "reaction": {
       "reagents": "1) Hg(OAc)₂, H₂O\n2) NaBH₄",
-      "hide": "none",
-      "prompt": "Which original alkene carbon receives OH? Describe the regioselectivity."
+      "hide": "product",
+      "prompt": "Predict which original multiple-bond carbon receives the new halogen or OH group. State the regiochemical orientation."
     },
-    "explanation": "Worked example: 1-Methylcyclohexene → 1-Methylcyclohexan-1-ol"
+    "explanation": "Worked example: 1-Methylcyclohexene → 1-Methylcyclohexan-1-ol",
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
+    }
   },
   {
     "id": "oc.a03b.stereo",
@@ -546,7 +614,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "basic",
-    "front": "What is the stereochemical outcome of this reaction? Worked example: 1-Methylcyclohexene → 1-Methylcyclohexan-1-ol.",
+    "front": "Predict whether the overall two-step H/OH addition is stereospecific. Do not describe only the first step.",
     "back": "Nonstereospecific overall — a single stereochemical outcome is not required.",
     "source": {
       "note": "Chapter 8 #3"
@@ -567,10 +635,14 @@
     },
     "reaction": {
       "reagents": "1) Hg(OAc)₂, H₂O\n2) NaBH₄",
-      "hide": "none",
-      "prompt": "What is the stereochemical outcome of this reaction?"
+      "hide": "product",
+      "prompt": "Predict whether the overall two-step H/OH addition is stereospecific. Do not describe only the first step."
     },
-    "explanation": "Worked example: 1-Methylcyclohexene → 1-Methylcyclohexan-1-ol"
+    "explanation": "Worked example: 1-Methylcyclohexene → 1-Methylcyclohexan-1-ol",
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
+    }
   },
   {
     "id": "oc.a03b.product",
@@ -578,7 +650,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "basic",
-    "front": "What functional class or classes do the products shown belong to? Worked example: 1-Methylcyclohexene → 1-Methylcyclohexan-1-ol.",
+    "front": "Predict the functional group or compound class of the organic product(s) under these conditions.",
     "back": "Alcohol.\nShown: 1-Methylcyclohexan-1-ol.",
     "source": {
       "note": "Chapter 8 #3"
@@ -599,10 +671,14 @@
     },
     "reaction": {
       "reagents": "1) Hg(OAc)₂, H₂O\n2) NaBH₄",
-      "hide": "none",
-      "prompt": "What functional class or classes do the products shown belong to?"
+      "hide": "product",
+      "prompt": "Predict the functional group or compound class of the organic product(s) under these conditions."
     },
-    "explanation": "Oxymercuration–demercuration."
+    "explanation": "Oxymercuration–demercuration.",
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
+    }
   },
   {
     "id": "oc.a03b.master",
@@ -610,7 +686,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "basic",
-    "front": "Describe the bond and functional group changes in the reaction shown. Include the relevant selectivity. Worked example: 1-Methylcyclohexene → 1-Methylcyclohexan-1-ol.",
+    "front": "Predict the product(s) of the reaction shown. Describe the bond and functional-group changes and any relevant regioselectivity or stereochemistry.",
     "back": "Oxymercuration–demercuration. Product: 1-Methylcyclohexan-1-ol.\nSelectivity: Markovnikov · Nonstereospecific overall.",
     "source": {
       "note": "Chapter 8 #3"
@@ -631,8 +707,12 @@
     },
     "reaction": {
       "reagents": "1) Hg(OAc)₂, H₂O\n2) NaBH₄",
-      "hide": "none",
-      "prompt": "Describe the bond and functional group changes in the reaction shown. Include the relevant selectivity."
+      "hide": "product",
+      "prompt": "Predict the product(s) of the reaction shown. Describe the bond and functional-group changes and any relevant regioselectivity or stereochemistry."
+    },
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
     }
   },
   {
@@ -641,7 +721,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "basic",
-    "front": "Which reagents give the product shown? List steps in order if needed. Worked example: 1-Methylcyclohexene → trans-2-Methylcyclohexan-1-ol, both enantiomers.",
+    "front": "Choose reagents and conditions that convert the starting structure into the target shown. Give the steps in order and relevant equivalents.",
     "back": "1) BH₃·THF\n2) H₂O₂, NaOH",
     "source": {
       "note": "Chapter 8 #4"
@@ -664,9 +744,13 @@
     "reaction": {
       "reagents": "1) BH₃·THF\n2) H₂O₂, NaOH",
       "hide": "reagents",
-      "prompt": "Which reagents give the product shown? List steps in order if needed."
+      "prompt": "Choose reagents and conditions that convert the starting structure into the target shown. Give the steps in order and relevant equivalents."
     },
-    "explanation": "Hydroboration–oxidation."
+    "explanation": "Hydroboration–oxidation.",
+    "frontReview": {
+      "task": "choose-reagents",
+      "reason": "Starting structure and target product are intentional givens; reagent labels are withheld."
+    }
   },
   {
     "id": "oc.a04.regio",
@@ -674,7 +758,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "basic",
-    "front": "Which original alkene carbon receives OH? Describe the regioselectivity. Worked example: 1-Methylcyclohexene → trans-2-Methylcyclohexan-1-ol, both enantiomers.",
+    "front": "Predict which original multiple-bond carbon receives the new halogen or OH group. State the regiochemical orientation.",
     "back": "Anti-Markovnikov — addition places the new group on the less substituted carbon.",
     "source": {
       "note": "Chapter 8 #4"
@@ -696,10 +780,14 @@
     },
     "reaction": {
       "reagents": "1) BH₃·THF\n2) H₂O₂, NaOH",
-      "hide": "none",
-      "prompt": "Which original alkene carbon receives OH? Describe the regioselectivity."
+      "hide": "product",
+      "prompt": "Predict which original multiple-bond carbon receives the new halogen or OH group. State the regiochemical orientation."
     },
-    "explanation": "Worked example: 1-Methylcyclohexene → trans-2-Methylcyclohexan-1-ol, both enantiomers"
+    "explanation": "Worked example: 1-Methylcyclohexene → trans-2-Methylcyclohexan-1-ol, both enantiomers",
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
+    }
   },
   {
     "id": "oc.a04.stereo",
@@ -707,7 +795,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "basic",
-    "front": "What is the stereochemical outcome of this reaction? Worked example: 1-Methylcyclohexene → trans-2-Methylcyclohexan-1-ol, both enantiomers.",
+    "front": "Predict the relative faces of the newly added H and OH: syn or anti?",
     "back": "Syn — the atoms added across the multiple bond add to the same face.",
     "source": {
       "note": "Chapter 8 #4"
@@ -729,10 +817,14 @@
     },
     "reaction": {
       "reagents": "1) BH₃·THF\n2) H₂O₂, NaOH",
-      "hide": "none",
-      "prompt": "What is the stereochemical outcome of this reaction?"
+      "hide": "product",
+      "prompt": "Predict the relative faces of the newly added H and OH: syn or anti?"
     },
-    "explanation": "Worked example: 1-Methylcyclohexene → trans-2-Methylcyclohexan-1-ol, both enantiomers"
+    "explanation": "Worked example: 1-Methylcyclohexene → trans-2-Methylcyclohexan-1-ol, both enantiomers",
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
+    }
   },
   {
     "id": "oc.a04.product",
@@ -740,7 +832,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "basic",
-    "front": "What functional class or classes do the products shown belong to? Worked example: 1-Methylcyclohexene → trans-2-Methylcyclohexan-1-ol, both enantiomers.",
+    "front": "Predict the functional group or compound class of the organic product(s) under these conditions.",
     "back": "Alcohol.\nShown: trans-2-Methylcyclohexan-1-ol, both enantiomers.",
     "source": {
       "note": "Chapter 8 #4"
@@ -762,10 +854,14 @@
     },
     "reaction": {
       "reagents": "1) BH₃·THF\n2) H₂O₂, NaOH",
-      "hide": "none",
-      "prompt": "What functional class or classes do the products shown belong to?"
+      "hide": "product",
+      "prompt": "Predict the functional group or compound class of the organic product(s) under these conditions."
     },
-    "explanation": "Hydroboration–oxidation."
+    "explanation": "Hydroboration–oxidation.",
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
+    }
   },
   {
     "id": "oc.a04.master",
@@ -773,7 +869,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "basic",
-    "front": "Describe the bond and functional group changes in the reaction shown. Include the relevant selectivity. Worked example: 1-Methylcyclohexene → trans-2-Methylcyclohexan-1-ol, both enantiomers.",
+    "front": "Predict the product(s) of the reaction shown. Describe the bond and functional-group changes and any relevant regioselectivity or stereochemistry.",
     "back": "Hydroboration–oxidation. Product: trans-2-Methylcyclohexan-1-ol, both enantiomers.\nSelectivity: Anti-Markovnikov · Syn.",
     "source": {
       "note": "Chapter 8 #4"
@@ -795,8 +891,12 @@
     },
     "reaction": {
       "reagents": "1) BH₃·THF\n2) H₂O₂, NaOH",
-      "hide": "none",
-      "prompt": "Describe the bond and functional group changes in the reaction shown. Include the relevant selectivity."
+      "hide": "product",
+      "prompt": "Predict the product(s) of the reaction shown. Describe the bond and functional-group changes and any relevant regioselectivity or stereochemistry."
+    },
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
     }
   },
   {
@@ -805,7 +905,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "basic",
-    "front": "Which reagents give the product shown? List steps in order if needed. Worked example: 1-Methylcyclohexene → Methylcyclohexane.",
+    "front": "Choose reagents and conditions that convert the starting structure into the target shown. Give the steps in order and relevant equivalents.",
     "back": "H₂, Pt",
     "source": {
       "note": "Chapter 8 #5"
@@ -827,9 +927,13 @@
     "reaction": {
       "reagents": "H₂, Pt",
       "hide": "reagents",
-      "prompt": "Which reagents give the product shown? List steps in order if needed."
+      "prompt": "Choose reagents and conditions that convert the starting structure into the target shown. Give the steps in order and relevant equivalents."
     },
-    "explanation": "Hydrogenation."
+    "explanation": "Hydrogenation.",
+    "frontReview": {
+      "task": "choose-reagents",
+      "reason": "Starting structure and target product are intentional givens; reagent labels are withheld."
+    }
   },
   {
     "id": "oc.a05.stereo",
@@ -837,7 +941,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "basic",
-    "front": "What is the stereochemical outcome of this reaction? Worked example: 1-Methylcyclohexene → Methylcyclohexane.",
+    "front": "Predict the relative faces of the two newly added H atoms: syn or anti?",
     "back": "Syn — the atoms added across the multiple bond add to the same face.",
     "source": {
       "note": "Chapter 8 #5"
@@ -858,10 +962,14 @@
     },
     "reaction": {
       "reagents": "H₂, Pt",
-      "hide": "none",
-      "prompt": "What is the stereochemical outcome of this reaction?"
+      "hide": "product",
+      "prompt": "Predict the relative faces of the two newly added H atoms: syn or anti?"
     },
-    "explanation": "Worked example: 1-Methylcyclohexene → Methylcyclohexane"
+    "explanation": "Worked example: 1-Methylcyclohexene → Methylcyclohexane",
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
+    }
   },
   {
     "id": "oc.a05.product",
@@ -869,7 +977,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "basic",
-    "front": "What functional class or classes do the products shown belong to? Worked example: 1-Methylcyclohexene → Methylcyclohexane.",
+    "front": "Predict the functional group or compound class of the organic product(s) under these conditions.",
     "back": "Alkane.\nShown: Methylcyclohexane.",
     "source": {
       "note": "Chapter 8 #5"
@@ -890,10 +998,14 @@
     },
     "reaction": {
       "reagents": "H₂, Pt",
-      "hide": "none",
-      "prompt": "What functional class or classes do the products shown belong to?"
+      "hide": "product",
+      "prompt": "Predict the functional group or compound class of the organic product(s) under these conditions."
     },
-    "explanation": "Hydrogenation."
+    "explanation": "Hydrogenation.",
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
+    }
   },
   {
     "id": "oc.a05.master",
@@ -901,7 +1013,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "basic",
-    "front": "Describe the bond and functional group changes in the reaction shown. Include the relevant selectivity. Worked example: 1-Methylcyclohexene → Methylcyclohexane.",
+    "front": "Predict the product(s) of the reaction shown. Describe the bond and functional-group changes and any relevant regioselectivity or stereochemistry.",
     "back": "Hydrogenation. Product: Methylcyclohexane.\nSelectivity: Syn.",
     "source": {
       "note": "Chapter 8 #5"
@@ -922,8 +1034,12 @@
     },
     "reaction": {
       "reagents": "H₂, Pt",
-      "hide": "none",
-      "prompt": "Describe the bond and functional group changes in the reaction shown. Include the relevant selectivity."
+      "hide": "product",
+      "prompt": "Predict the product(s) of the reaction shown. Describe the bond and functional-group changes and any relevant regioselectivity or stereochemistry."
+    },
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
     }
   },
   {
@@ -932,7 +1048,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "basic",
-    "front": "Which reagents give the product shown? List steps in order if needed. Worked example: 1-Methylcyclohexene → trans-1,2-Dibromo-1-methylcyclohexane, both enantiomers.",
+    "front": "Choose reagents and conditions that convert the starting structure into the target shown. Give the steps in order and relevant equivalents.",
     "back": "Br₂",
     "source": {
       "note": "Chapter 8 #6"
@@ -955,9 +1071,13 @@
     "reaction": {
       "reagents": "Br₂",
       "hide": "reagents",
-      "prompt": "Which reagents give the product shown? List steps in order if needed."
+      "prompt": "Choose reagents and conditions that convert the starting structure into the target shown. Give the steps in order and relevant equivalents."
     },
-    "explanation": "Halogenation."
+    "explanation": "Halogenation.",
+    "frontReview": {
+      "task": "choose-reagents",
+      "reason": "Starting structure and target product are intentional givens; reagent labels are withheld."
+    }
   },
   {
     "id": "oc.a06.stereo",
@@ -965,7 +1085,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "basic",
-    "front": "What is the stereochemical outcome of this reaction? Worked example: 1-Methylcyclohexene → trans-1,2-Dibromo-1-methylcyclohexane, both enantiomers.",
+    "front": "Predict the relationship of the two new Br groups: same or opposite ring faces (cis or trans), and syn or anti addition?",
     "back": "Anti — the atoms added across the multiple bond add to opposite faces.",
     "source": {
       "note": "Chapter 8 #6"
@@ -987,10 +1107,14 @@
     },
     "reaction": {
       "reagents": "Br₂",
-      "hide": "none",
-      "prompt": "What is the stereochemical outcome of this reaction?"
+      "hide": "product",
+      "prompt": "Predict the relationship of the two new Br groups: same or opposite ring faces (cis or trans), and syn or anti addition?"
     },
-    "explanation": "Worked example: 1-Methylcyclohexene → trans-1,2-Dibromo-1-methylcyclohexane, both enantiomers"
+    "explanation": "Worked example: 1-Methylcyclohexene → trans-1,2-Dibromo-1-methylcyclohexane, both enantiomers",
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
+    }
   },
   {
     "id": "oc.a06.product",
@@ -998,7 +1122,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "basic",
-    "front": "What functional class or classes do the products shown belong to? Worked example: 1-Methylcyclohexene → trans-1,2-Dibromo-1-methylcyclohexane, both enantiomers.",
+    "front": "Predict the functional group or compound class of the organic product(s) under these conditions.",
     "back": "Vicinal dibromide.\nShown: trans-1,2-Dibromo-1-methylcyclohexane, both enantiomers.",
     "source": {
       "note": "Chapter 8 #6"
@@ -1020,10 +1144,14 @@
     },
     "reaction": {
       "reagents": "Br₂",
-      "hide": "none",
-      "prompt": "What functional class or classes do the products shown belong to?"
+      "hide": "product",
+      "prompt": "Predict the functional group or compound class of the organic product(s) under these conditions."
     },
-    "explanation": "Halogenation."
+    "explanation": "Halogenation.",
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
+    }
   },
   {
     "id": "oc.a06.master",
@@ -1031,7 +1159,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "basic",
-    "front": "Describe the bond and functional group changes in the reaction shown. Include the relevant selectivity. Worked example: 1-Methylcyclohexene → trans-1,2-Dibromo-1-methylcyclohexane, both enantiomers.",
+    "front": "Predict the product(s) of the reaction shown. Describe the bond and functional-group changes and any relevant regioselectivity or stereochemistry.",
     "back": "Halogenation. Product: trans-1,2-Dibromo-1-methylcyclohexane, both enantiomers.\nSelectivity: Anti.",
     "source": {
       "note": "Chapter 8 #6"
@@ -1053,8 +1181,12 @@
     },
     "reaction": {
       "reagents": "Br₂",
-      "hide": "none",
-      "prompt": "Describe the bond and functional group changes in the reaction shown. Include the relevant selectivity."
+      "hide": "product",
+      "prompt": "Predict the product(s) of the reaction shown. Describe the bond and functional-group changes and any relevant regioselectivity or stereochemistry."
+    },
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
     }
   },
   {
@@ -1063,7 +1195,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "basic",
-    "front": "Which reagents give the product shown? List steps in order if needed. Worked example: 1-Methylcyclohexene → trans-2-Bromo-1-methylcyclohexan-1-ol, both enantiomers.",
+    "front": "Choose reagents and conditions that convert the starting structure into the target shown. Give the steps in order and relevant equivalents.",
     "back": "Br₂, H₂O",
     "source": {
       "note": "Chapter 8 #7"
@@ -1086,9 +1218,13 @@
     "reaction": {
       "reagents": "Br₂, H₂O",
       "hide": "reagents",
-      "prompt": "Which reagents give the product shown? List steps in order if needed."
+      "prompt": "Choose reagents and conditions that convert the starting structure into the target shown. Give the steps in order and relevant equivalents."
     },
-    "explanation": "Halohydrin formation."
+    "explanation": "Halohydrin formation.",
+    "frontReview": {
+      "task": "choose-reagents",
+      "reason": "Starting structure and target product are intentional givens; reagent labels are withheld."
+    }
   },
   {
     "id": "oc.a07.regio",
@@ -1096,7 +1232,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "basic",
-    "front": "Which original alkene carbon receives OH? Describe the regioselectivity. Worked example: 1-Methylcyclohexene → trans-2-Bromo-1-methylcyclohexan-1-ol, both enantiomers.",
+    "front": "Predict which original multiple-bond carbon receives the new halogen or OH group. State the regiochemical orientation.",
     "back": "OH on more substituted carbon",
     "source": {
       "note": "Chapter 8 #7"
@@ -1118,10 +1254,14 @@
     },
     "reaction": {
       "reagents": "Br₂, H₂O",
-      "hide": "none",
-      "prompt": "Which original alkene carbon receives OH? Describe the regioselectivity."
+      "hide": "product",
+      "prompt": "Predict which original multiple-bond carbon receives the new halogen or OH group. State the regiochemical orientation."
     },
-    "explanation": "Worked example: 1-Methylcyclohexene → trans-2-Bromo-1-methylcyclohexan-1-ol, both enantiomers"
+    "explanation": "Worked example: 1-Methylcyclohexene → trans-2-Bromo-1-methylcyclohexan-1-ol, both enantiomers",
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
+    }
   },
   {
     "id": "oc.a07.stereo",
@@ -1129,7 +1269,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "basic",
-    "front": "What is the stereochemical outcome of this reaction? Worked example: 1-Methylcyclohexene → trans-2-Bromo-1-methylcyclohexan-1-ol, both enantiomers.",
+    "front": "Predict the relationship of the newly added OH and Br: same or opposite ring faces (cis or trans), and syn or anti addition?",
     "back": "Anti — the atoms added across the multiple bond add to opposite faces.",
     "source": {
       "note": "Chapter 8 #7"
@@ -1151,10 +1291,14 @@
     },
     "reaction": {
       "reagents": "Br₂, H₂O",
-      "hide": "none",
-      "prompt": "What is the stereochemical outcome of this reaction?"
+      "hide": "product",
+      "prompt": "Predict the relationship of the newly added OH and Br: same or opposite ring faces (cis or trans), and syn or anti addition?"
     },
-    "explanation": "Worked example: 1-Methylcyclohexene → trans-2-Bromo-1-methylcyclohexan-1-ol, both enantiomers"
+    "explanation": "Worked example: 1-Methylcyclohexene → trans-2-Bromo-1-methylcyclohexan-1-ol, both enantiomers",
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
+    }
   },
   {
     "id": "oc.a07.product",
@@ -1162,7 +1306,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "basic",
-    "front": "What functional class or classes do the products shown belong to? Worked example: 1-Methylcyclohexene → trans-2-Bromo-1-methylcyclohexan-1-ol, both enantiomers.",
+    "front": "Predict the functional group or compound class of the organic product(s) under these conditions.",
     "back": "Halohydrin.\nShown: trans-2-Bromo-1-methylcyclohexan-1-ol, both enantiomers.",
     "source": {
       "note": "Chapter 8 #7"
@@ -1184,10 +1328,14 @@
     },
     "reaction": {
       "reagents": "Br₂, H₂O",
-      "hide": "none",
-      "prompt": "What functional class or classes do the products shown belong to?"
+      "hide": "product",
+      "prompt": "Predict the functional group or compound class of the organic product(s) under these conditions."
     },
-    "explanation": "Halohydrin formation."
+    "explanation": "Halohydrin formation.",
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
+    }
   },
   {
     "id": "oc.a07.master",
@@ -1195,7 +1343,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "basic",
-    "front": "Describe the bond and functional group changes in the reaction shown. Include the relevant selectivity. Worked example: 1-Methylcyclohexene → trans-2-Bromo-1-methylcyclohexan-1-ol, both enantiomers.",
+    "front": "Predict the product(s) of the reaction shown. Describe the bond and functional-group changes and any relevant regioselectivity or stereochemistry.",
     "back": "Halohydrin formation. Product: trans-2-Bromo-1-methylcyclohexan-1-ol, both enantiomers.\nSelectivity: OH on more substituted carbon · Anti.",
     "source": {
       "note": "Chapter 8 #7"
@@ -1217,8 +1365,12 @@
     },
     "reaction": {
       "reagents": "Br₂, H₂O",
-      "hide": "none",
-      "prompt": "Describe the bond and functional group changes in the reaction shown. Include the relevant selectivity."
+      "hide": "product",
+      "prompt": "Predict the product(s) of the reaction shown. Describe the bond and functional-group changes and any relevant regioselectivity or stereochemistry."
+    },
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
     }
   },
   {
@@ -1227,7 +1379,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "basic",
-    "front": "Which reagents give the product shown? List steps in order if needed. Worked example: 1-Methylcyclohexene → trans-1-Methylcyclohexane-1,2-diol, both enantiomers.",
+    "front": "Choose reagents and conditions that convert the starting structure into the target shown. Give the steps in order and relevant equivalents.",
     "back": "1) RCO₃H\n2) H₃O⁺",
     "source": {
       "note": "Chapter 8 #8"
@@ -1250,9 +1402,13 @@
     "reaction": {
       "reagents": "1) RCO₃H\n2) H₃O⁺",
       "hide": "reagents",
-      "prompt": "Which reagents give the product shown? List steps in order if needed."
+      "prompt": "Choose reagents and conditions that convert the starting structure into the target shown. Give the steps in order and relevant equivalents."
     },
-    "explanation": "Anti dihydroxylation."
+    "explanation": "Anti dihydroxylation.",
+    "frontReview": {
+      "task": "choose-reagents",
+      "reason": "Starting structure and target product are intentional givens; reagent labels are withheld."
+    }
   },
   {
     "id": "oc.a08.stereo",
@@ -1260,8 +1416,8 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "basic",
-    "front": "What is the stereochemical outcome of this reaction? Worked example: 1-Methylcyclohexene → trans-1-Methylcyclohexane-1,2-diol, both enantiomers.",
-    "back": "Anti — the atoms added across the multiple bond add to opposite faces.",
+    "front": "Predict the relationship of the two new OH groups: same or opposite ring faces (cis or trans), and syn or anti addition?",
+    "back": "The two new OH groups end up on opposite ring faces: a trans diol, formed by net anti addition. Both enantiomers form under these achiral conditions.",
     "source": {
       "note": "Chapter 8 #8"
     },
@@ -1282,10 +1438,14 @@
     },
     "reaction": {
       "reagents": "1) RCO₃H\n2) H₃O⁺",
-      "hide": "none",
-      "prompt": "What is the stereochemical outcome of this reaction?"
+      "hide": "product",
+      "prompt": "Predict the relationship of the two new OH groups: same or opposite ring faces (cis or trans), and syn or anti addition?"
     },
-    "explanation": "Worked example: 1-Methylcyclohexene → trans-1-Methylcyclohexane-1,2-diol, both enantiomers"
+    "explanation": "Worked example: 1-Methylcyclohexene → trans-1-Methylcyclohexane-1,2-diol, both enantiomers",
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
+    }
   },
   {
     "id": "oc.a08.product",
@@ -1293,7 +1453,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "basic",
-    "front": "What functional class or classes do the products shown belong to? Worked example: 1-Methylcyclohexene → trans-1-Methylcyclohexane-1,2-diol, both enantiomers.",
+    "front": "Predict the functional group or compound class of the organic product(s) under these conditions.",
     "back": "Vicinal diol.\nShown: trans-1-Methylcyclohexane-1,2-diol, both enantiomers.",
     "source": {
       "note": "Chapter 8 #8"
@@ -1315,10 +1475,14 @@
     },
     "reaction": {
       "reagents": "1) RCO₃H\n2) H₃O⁺",
-      "hide": "none",
-      "prompt": "What functional class or classes do the products shown belong to?"
+      "hide": "product",
+      "prompt": "Predict the functional group or compound class of the organic product(s) under these conditions."
     },
-    "explanation": "Anti dihydroxylation."
+    "explanation": "Anti dihydroxylation.",
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
+    }
   },
   {
     "id": "oc.a08.master",
@@ -1326,7 +1490,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "basic",
-    "front": "Describe the bond and functional group changes in the reaction shown. Include the relevant selectivity. Worked example: 1-Methylcyclohexene → trans-1-Methylcyclohexane-1,2-diol, both enantiomers.",
+    "front": "Predict the product(s) of the reaction shown. Describe the bond and functional-group changes and any relevant regioselectivity or stereochemistry.",
     "back": "Anti dihydroxylation. Product: trans-1-Methylcyclohexane-1,2-diol, both enantiomers.\nSelectivity: Anti.",
     "source": {
       "note": "Chapter 8 #8"
@@ -1348,8 +1512,12 @@
     },
     "reaction": {
       "reagents": "1) RCO₃H\n2) H₃O⁺",
-      "hide": "none",
-      "prompt": "Describe the bond and functional group changes in the reaction shown. Include the relevant selectivity."
+      "hide": "product",
+      "prompt": "Predict the product(s) of the reaction shown. Describe the bond and functional-group changes and any relevant regioselectivity or stereochemistry."
+    },
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
     }
   },
   {
@@ -1358,7 +1526,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "basic",
-    "front": "Which reagents give the product shown? List steps in order if needed. Worked example: 1-Methylcyclohexene → cis-1-Methylcyclohexane-1,2-diol, both enantiomers.",
+    "front": "Choose reagents and conditions that convert the starting structure into the target shown. Give the steps in order and relevant equivalents.",
     "back": "1) OsO₄\n2) NaHSO₃, H₂O",
     "source": {
       "note": "Chapter 8 #9"
@@ -1381,9 +1549,13 @@
     "reaction": {
       "reagents": "1) OsO₄\n2) NaHSO₃, H₂O",
       "hide": "reagents",
-      "prompt": "Which reagents give the product shown? List steps in order if needed."
+      "prompt": "Choose reagents and conditions that convert the starting structure into the target shown. Give the steps in order and relevant equivalents."
     },
-    "explanation": "Syn dihydroxylation (osmium)."
+    "explanation": "Syn dihydroxylation (osmium).",
+    "frontReview": {
+      "task": "choose-reagents",
+      "reason": "Starting structure and target product are intentional givens; reagent labels are withheld."
+    }
   },
   {
     "id": "oc.a09a.stereo",
@@ -1391,8 +1563,8 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "basic",
-    "front": "What is the stereochemical outcome of this reaction? Worked example: 1-Methylcyclohexene → cis-1-Methylcyclohexane-1,2-diol, both enantiomers.",
-    "back": "Syn — the atoms added across the multiple bond add to the same face.",
+    "front": "Predict the relationship of the two new OH groups: same or opposite ring faces (cis or trans), and syn or anti addition?",
+    "back": "The two new OH groups end up on the same ring face: a cis diol, formed by syn addition. Both enantiomers form under these achiral conditions.",
     "source": {
       "note": "Chapter 8 #9"
     },
@@ -1413,10 +1585,14 @@
     },
     "reaction": {
       "reagents": "1) OsO₄\n2) NaHSO₃, H₂O",
-      "hide": "none",
-      "prompt": "What is the stereochemical outcome of this reaction?"
+      "hide": "product",
+      "prompt": "Predict the relationship of the two new OH groups: same or opposite ring faces (cis or trans), and syn or anti addition?"
     },
-    "explanation": "Worked example: 1-Methylcyclohexene → cis-1-Methylcyclohexane-1,2-diol, both enantiomers"
+    "explanation": "Worked example: 1-Methylcyclohexene → cis-1-Methylcyclohexane-1,2-diol, both enantiomers",
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
+    }
   },
   {
     "id": "oc.a09a.product",
@@ -1424,7 +1600,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "basic",
-    "front": "What functional class or classes do the products shown belong to? Worked example: 1-Methylcyclohexene → cis-1-Methylcyclohexane-1,2-diol, both enantiomers.",
+    "front": "Predict the functional group or compound class of the organic product(s) under these conditions.",
     "back": "Vicinal diol.\nShown: cis-1-Methylcyclohexane-1,2-diol, both enantiomers.",
     "source": {
       "note": "Chapter 8 #9"
@@ -1446,10 +1622,14 @@
     },
     "reaction": {
       "reagents": "1) OsO₄\n2) NaHSO₃, H₂O",
-      "hide": "none",
-      "prompt": "What functional class or classes do the products shown belong to?"
+      "hide": "product",
+      "prompt": "Predict the functional group or compound class of the organic product(s) under these conditions."
     },
-    "explanation": "Syn dihydroxylation (osmium)."
+    "explanation": "Syn dihydroxylation (osmium).",
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
+    }
   },
   {
     "id": "oc.a09a.master",
@@ -1457,7 +1637,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "basic",
-    "front": "Describe the bond and functional group changes in the reaction shown. Include the relevant selectivity. Worked example: 1-Methylcyclohexene → cis-1-Methylcyclohexane-1,2-diol, both enantiomers.",
+    "front": "Predict the product(s) of the reaction shown. Describe the bond and functional-group changes and any relevant regioselectivity or stereochemistry.",
     "back": "Syn dihydroxylation (osmium). Product: cis-1-Methylcyclohexane-1,2-diol, both enantiomers.\nSelectivity: Syn.",
     "source": {
       "note": "Chapter 8 #9"
@@ -1479,8 +1659,12 @@
     },
     "reaction": {
       "reagents": "1) OsO₄\n2) NaHSO₃, H₂O",
-      "hide": "none",
-      "prompt": "Describe the bond and functional group changes in the reaction shown. Include the relevant selectivity."
+      "hide": "product",
+      "prompt": "Predict the product(s) of the reaction shown. Describe the bond and functional-group changes and any relevant regioselectivity or stereochemistry."
+    },
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
     }
   },
   {
@@ -1489,7 +1673,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "basic",
-    "front": "Which reagents give the product shown? List steps in order if needed. Worked example: 1-Methylcyclohexene → cis-1-Methylcyclohexane-1,2-diol, both enantiomers.",
+    "front": "Choose reagents and conditions that convert the starting structure into the target shown. Give the steps in order and relevant equivalents.",
     "back": "KMnO₄, NaOH, cold",
     "source": {
       "note": "Chapter 8 #9"
@@ -1512,9 +1696,13 @@
     "reaction": {
       "reagents": "KMnO₄, NaOH, cold",
       "hide": "reagents",
-      "prompt": "Which reagents give the product shown? List steps in order if needed."
+      "prompt": "Choose reagents and conditions that convert the starting structure into the target shown. Give the steps in order and relevant equivalents."
     },
-    "explanation": "Syn dihydroxylation (permanganate)."
+    "explanation": "Syn dihydroxylation (permanganate).",
+    "frontReview": {
+      "task": "choose-reagents",
+      "reason": "Starting structure and target product are intentional givens; reagent labels are withheld."
+    }
   },
   {
     "id": "oc.a09b.stereo",
@@ -1522,8 +1710,8 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "basic",
-    "front": "What is the stereochemical outcome of this reaction? Worked example: 1-Methylcyclohexene → cis-1-Methylcyclohexane-1,2-diol, both enantiomers.",
-    "back": "Syn — the atoms added across the multiple bond add to the same face.",
+    "front": "Predict the relationship of the two new OH groups: same or opposite ring faces (cis or trans), and syn or anti addition?",
+    "back": "The two new OH groups end up on the same ring face: a cis diol, formed by syn addition. Both enantiomers form under these achiral conditions.",
     "source": {
       "note": "Chapter 8 #9"
     },
@@ -1544,10 +1732,14 @@
     },
     "reaction": {
       "reagents": "KMnO₄, NaOH, cold",
-      "hide": "none",
-      "prompt": "What is the stereochemical outcome of this reaction?"
+      "hide": "product",
+      "prompt": "Predict the relationship of the two new OH groups: same or opposite ring faces (cis or trans), and syn or anti addition?"
     },
-    "explanation": "Worked example: 1-Methylcyclohexene → cis-1-Methylcyclohexane-1,2-diol, both enantiomers"
+    "explanation": "Worked example: 1-Methylcyclohexene → cis-1-Methylcyclohexane-1,2-diol, both enantiomers",
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
+    }
   },
   {
     "id": "oc.a09b.product",
@@ -1555,7 +1747,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "basic",
-    "front": "What functional class or classes do the products shown belong to? Worked example: 1-Methylcyclohexene → cis-1-Methylcyclohexane-1,2-diol, both enantiomers.",
+    "front": "Predict the functional group or compound class of the organic product(s) under these conditions.",
     "back": "Vicinal diol.\nShown: cis-1-Methylcyclohexane-1,2-diol, both enantiomers.",
     "source": {
       "note": "Chapter 8 #9"
@@ -1577,10 +1769,14 @@
     },
     "reaction": {
       "reagents": "KMnO₄, NaOH, cold",
-      "hide": "none",
-      "prompt": "What functional class or classes do the products shown belong to?"
+      "hide": "product",
+      "prompt": "Predict the functional group or compound class of the organic product(s) under these conditions."
     },
-    "explanation": "Syn dihydroxylation (permanganate)."
+    "explanation": "Syn dihydroxylation (permanganate).",
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
+    }
   },
   {
     "id": "oc.a09b.master",
@@ -1588,7 +1784,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "basic",
-    "front": "Describe the bond and functional group changes in the reaction shown. Include the relevant selectivity. Worked example: 1-Methylcyclohexene → cis-1-Methylcyclohexane-1,2-diol, both enantiomers.",
+    "front": "Predict the product(s) of the reaction shown. Describe the bond and functional-group changes and any relevant regioselectivity or stereochemistry.",
     "back": "Syn dihydroxylation (permanganate). Product: cis-1-Methylcyclohexane-1,2-diol, both enantiomers.\nSelectivity: Syn.",
     "source": {
       "note": "Chapter 8 #9"
@@ -1610,8 +1806,12 @@
     },
     "reaction": {
       "reagents": "KMnO₄, NaOH, cold",
-      "hide": "none",
-      "prompt": "Describe the bond and functional group changes in the reaction shown. Include the relevant selectivity."
+      "hide": "product",
+      "prompt": "Predict the product(s) of the reaction shown. Describe the bond and functional-group changes and any relevant regioselectivity or stereochemistry."
+    },
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
     }
   },
   {
@@ -1620,7 +1820,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "basic",
-    "front": "Which reagents give the product shown? List steps in order if needed. Worked example: 1-Methylcyclohexene → 6-Oxoheptanal.",
+    "front": "Choose reagents and conditions that convert the starting structure into the target shown. Give the steps in order and relevant equivalents.",
     "back": "1) O₃\n2) DMS",
     "source": {
       "note": "Chapter 8 #10"
@@ -1642,9 +1842,13 @@
     "reaction": {
       "reagents": "1) O₃\n2) DMS",
       "hide": "reagents",
-      "prompt": "Which reagents give the product shown? List steps in order if needed."
+      "prompt": "Choose reagents and conditions that convert the starting structure into the target shown. Give the steps in order and relevant equivalents."
     },
-    "explanation": "Reductive ozonolysis (DMS workup)."
+    "explanation": "Reductive ozonolysis (DMS workup).",
+    "frontReview": {
+      "task": "choose-reagents",
+      "reason": "Starting structure and target product are intentional givens; reagent labels are withheld."
+    }
   },
   {
     "id": "oc.a10.product",
@@ -1652,7 +1856,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "basic",
-    "front": "What functional class or classes do the products shown belong to? Worked example: 1-Methylcyclohexene → 6-Oxoheptanal.",
+    "front": "Predict the functional group or compound class of the organic product(s) under these conditions.",
     "back": "Aldehydes and/or ketones.\nShown: 6-Oxoheptanal.",
     "source": {
       "note": "Chapter 8 #10"
@@ -1673,10 +1877,14 @@
     },
     "reaction": {
       "reagents": "1) O₃\n2) DMS",
-      "hide": "none",
-      "prompt": "What functional class or classes do the products shown belong to?"
+      "hide": "product",
+      "prompt": "Predict the functional group or compound class of the organic product(s) under these conditions."
     },
-    "explanation": "Reductive ozonolysis (DMS workup)."
+    "explanation": "Reductive ozonolysis (DMS workup).",
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
+    }
   },
   {
     "id": "oc.a10.master",
@@ -1684,7 +1892,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "basic",
-    "front": "Describe the bond and functional group changes in the reaction shown. Worked example: 1-Methylcyclohexene → 6-Oxoheptanal.",
+    "front": "Predict the product(s) of the reaction shown. Describe the bond and functional-group changes and any relevant regioselectivity or stereochemistry.",
     "back": "Reductive ozonolysis (DMS workup). Product: 6-Oxoheptanal.",
     "source": {
       "note": "Chapter 8 #10"
@@ -1705,8 +1913,12 @@
     },
     "reaction": {
       "reagents": "1) O₃\n2) DMS",
-      "hide": "none",
-      "prompt": "Describe the bond and functional group changes in the reaction shown."
+      "hide": "product",
+      "prompt": "Predict the product(s) of the reaction shown. Describe the bond and functional-group changes and any relevant regioselectivity or stereochemistry."
+    },
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
     }
   },
   {
@@ -1715,7 +1927,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "basic",
-    "front": "Which reagents give the product shown? List steps in order if needed. Worked example: Cyclohexene → 7,7-Dichlorobicyclo[4.1.0]heptane.",
+    "front": "Choose reagents and conditions that convert the starting structure into the target shown. Give the steps in order and relevant equivalents.",
     "back": "CHCl₃, KOH",
     "source": {
       "note": "General chart p. 1"
@@ -1737,9 +1949,13 @@
     "reaction": {
       "reagents": "CHCl₃, KOH",
       "hide": "reagents",
-      "prompt": "Which reagents give the product shown? List steps in order if needed."
+      "prompt": "Choose reagents and conditions that convert the starting structure into the target shown. Give the steps in order and relevant equivalents."
     },
-    "explanation": "Dichlorocyclopropanation."
+    "explanation": "Dichlorocyclopropanation.",
+    "frontReview": {
+      "task": "choose-reagents",
+      "reason": "Starting structure and target product are intentional givens; reagent labels are withheld."
+    }
   },
   {
     "id": "oc.a11.product",
@@ -1747,7 +1963,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "basic",
-    "front": "What functional class or classes do the products shown belong to? Worked example: Cyclohexene → 7,7-Dichlorobicyclo[4.1.0]heptane.",
+    "front": "Predict the functional group or compound class of the organic product(s) under these conditions.",
     "back": "Dichlorocyclopropane derivative.\nShown: 7,7-Dichlorobicyclo[4.1.0]heptane.",
     "source": {
       "note": "General chart p. 1"
@@ -1768,10 +1984,14 @@
     },
     "reaction": {
       "reagents": "CHCl₃, KOH",
-      "hide": "none",
-      "prompt": "What functional class or classes do the products shown belong to?"
+      "hide": "product",
+      "prompt": "Predict the functional group or compound class of the organic product(s) under these conditions."
     },
-    "explanation": "Dichlorocyclopropanation."
+    "explanation": "Dichlorocyclopropanation.",
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
+    }
   },
   {
     "id": "oc.a11.master",
@@ -1779,7 +1999,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "basic",
-    "front": "Describe the bond and functional group changes in the reaction shown. Worked example: Cyclohexene → 7,7-Dichlorobicyclo[4.1.0]heptane.",
+    "front": "Predict the product(s) of the reaction shown. Describe the bond and functional-group changes and any relevant regioselectivity or stereochemistry.",
     "back": "Dichlorocyclopropanation. Product: 7,7-Dichlorobicyclo[4.1.0]heptane.",
     "source": {
       "note": "General chart p. 1"
@@ -1800,8 +2020,12 @@
     },
     "reaction": {
       "reagents": "CHCl₃, KOH",
-      "hide": "none",
-      "prompt": "Describe the bond and functional group changes in the reaction shown."
+      "hide": "product",
+      "prompt": "Predict the product(s) of the reaction shown. Describe the bond and functional-group changes and any relevant regioselectivity or stereochemistry."
+    },
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
     }
   },
   {
@@ -1810,7 +2034,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "basic",
-    "front": "Which reagents give the product shown? List steps in order if needed. Worked example: Cyclohexene → Bicyclo[4.1.0]heptane.",
+    "front": "Choose reagents and conditions that convert the starting structure into the target shown. Give the steps in order and relevant equivalents.",
     "back": "CH₂I₂, Zn(Cu), ether",
     "source": {
       "note": "General chart p. 1"
@@ -1832,9 +2056,13 @@
     "reaction": {
       "reagents": "CH₂I₂, Zn(Cu), ether",
       "hide": "reagents",
-      "prompt": "Which reagents give the product shown? List steps in order if needed."
+      "prompt": "Choose reagents and conditions that convert the starting structure into the target shown. Give the steps in order and relevant equivalents."
     },
-    "explanation": "Simmons–Smith cyclopropanation."
+    "explanation": "Simmons–Smith cyclopropanation.",
+    "frontReview": {
+      "task": "choose-reagents",
+      "reason": "Starting structure and target product are intentional givens; reagent labels are withheld."
+    }
   },
   {
     "id": "oc.a12.product",
@@ -1842,7 +2070,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "basic",
-    "front": "What functional class or classes do the products shown belong to? Worked example: Cyclohexene → Bicyclo[4.1.0]heptane.",
+    "front": "Predict the functional group or compound class of the organic product(s) under these conditions.",
     "back": "Cyclopropane derivative.\nShown: Bicyclo[4.1.0]heptane.",
     "source": {
       "note": "General chart p. 1"
@@ -1863,10 +2091,14 @@
     },
     "reaction": {
       "reagents": "CH₂I₂, Zn(Cu), ether",
-      "hide": "none",
-      "prompt": "What functional class or classes do the products shown belong to?"
+      "hide": "product",
+      "prompt": "Predict the functional group or compound class of the organic product(s) under these conditions."
     },
-    "explanation": "Simmons–Smith cyclopropanation."
+    "explanation": "Simmons–Smith cyclopropanation.",
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
+    }
   },
   {
     "id": "oc.a12.master",
@@ -1874,7 +2106,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "basic",
-    "front": "Describe the bond and functional group changes in the reaction shown. Worked example: Cyclohexene → Bicyclo[4.1.0]heptane.",
+    "front": "Predict the product(s) of the reaction shown. Describe the bond and functional-group changes and any relevant regioselectivity or stereochemistry.",
     "back": "Simmons–Smith cyclopropanation. Product: Bicyclo[4.1.0]heptane.",
     "source": {
       "note": "General chart p. 1"
@@ -1895,8 +2127,12 @@
     },
     "reaction": {
       "reagents": "CH₂I₂, Zn(Cu), ether",
-      "hide": "none",
-      "prompt": "Describe the bond and functional group changes in the reaction shown."
+      "hide": "product",
+      "prompt": "Predict the product(s) of the reaction shown. Describe the bond and functional-group changes and any relevant regioselectivity or stereochemistry."
+    },
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
     }
   },
   {
@@ -1905,7 +2141,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "basic",
-    "front": "Which reagents give the product shown? List steps in order if needed. Worked example: 1-Butene → Propanal and formaldehyde.",
+    "front": "Choose reagents and conditions that convert the starting structure into the target shown. Give the steps in order and relevant equivalents.",
     "back": "1) O₃\n2) Zn/H₃O⁺",
     "source": {
       "note": "General chart p. 2"
@@ -1927,9 +2163,13 @@
     "reaction": {
       "reagents": "1) O₃\n2) Zn/H₃O⁺",
       "hide": "reagents",
-      "prompt": "Which reagents give the product shown? List steps in order if needed."
+      "prompt": "Choose reagents and conditions that convert the starting structure into the target shown. Give the steps in order and relevant equivalents."
     },
-    "explanation": "Reductive ozonolysis (zinc workup)."
+    "explanation": "Reductive ozonolysis (zinc workup).",
+    "frontReview": {
+      "task": "choose-reagents",
+      "reason": "Starting structure and target product are intentional givens; reagent labels are withheld."
+    }
   },
   {
     "id": "oc.a13.product",
@@ -1937,7 +2177,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "basic",
-    "front": "What functional class or classes do the products shown belong to? Worked example: 1-Butene → Propanal and formaldehyde.",
+    "front": "Predict the functional group or compound class of the organic product(s) under these conditions.",
     "back": "Aldehydes and/or ketones.\nShown: Propanal and formaldehyde.",
     "source": {
       "note": "General chart p. 2"
@@ -1958,10 +2198,14 @@
     },
     "reaction": {
       "reagents": "1) O₃\n2) Zn/H₃O⁺",
-      "hide": "none",
-      "prompt": "What functional class or classes do the products shown belong to?"
+      "hide": "product",
+      "prompt": "Predict the functional group or compound class of the organic product(s) under these conditions."
     },
-    "explanation": "Reductive ozonolysis (zinc workup)."
+    "explanation": "Reductive ozonolysis (zinc workup).",
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
+    }
   },
   {
     "id": "oc.a13.master",
@@ -1969,7 +2213,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "basic",
-    "front": "Describe the bond and functional group changes in the reaction shown. Worked example: 1-Butene → Propanal and formaldehyde.",
+    "front": "Predict the product(s) of the reaction shown. Describe the bond and functional-group changes and any relevant regioselectivity or stereochemistry.",
     "back": "Reductive ozonolysis (zinc workup). Product: Propanal and formaldehyde.",
     "source": {
       "note": "General chart p. 2"
@@ -1990,8 +2234,12 @@
     },
     "reaction": {
       "reagents": "1) O₃\n2) Zn/H₃O⁺",
-      "hide": "none",
-      "prompt": "Describe the bond and functional group changes in the reaction shown."
+      "hide": "product",
+      "prompt": "Predict the product(s) of the reaction shown. Describe the bond and functional-group changes and any relevant regioselectivity or stereochemistry."
+    },
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
     }
   },
   {
@@ -2000,7 +2248,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "basic",
-    "front": "Which reagents give the product shown? List steps in order if needed. Worked example: 1-Butene → Propanoic acid and carbon dioxide.",
+    "front": "Choose reagents and conditions that convert the starting structure into the target shown. Give the steps in order and relevant equivalents.",
     "back": "KMnO₄, H₃O⁺",
     "source": {
       "note": "General chart p. 2"
@@ -2022,9 +2270,13 @@
     "reaction": {
       "reagents": "KMnO₄, H₃O⁺",
       "hide": "reagents",
-      "prompt": "Which reagents give the product shown? List steps in order if needed."
+      "prompt": "Choose reagents and conditions that convert the starting structure into the target shown. Give the steps in order and relevant equivalents."
     },
-    "explanation": "Oxidative cleavage."
+    "explanation": "Oxidative cleavage.",
+    "frontReview": {
+      "task": "choose-reagents",
+      "reason": "Starting structure and target product are intentional givens; reagent labels are withheld."
+    }
   },
   {
     "id": "oc.a14.product",
@@ -2032,7 +2284,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "basic",
-    "front": "What functional class or classes do the products shown belong to? Worked example: 1-Butene → Propanoic acid and carbon dioxide.",
+    "front": "Predict the functional group or compound class of the organic product(s) under these conditions.",
     "back": "Carboxylic acids, ketones and/or CO₂ depending on substitution.\nShown: Propanoic acid and carbon dioxide.",
     "source": {
       "note": "General chart p. 2"
@@ -2053,10 +2305,14 @@
     },
     "reaction": {
       "reagents": "KMnO₄, H₃O⁺",
-      "hide": "none",
-      "prompt": "What functional class or classes do the products shown belong to?"
+      "hide": "product",
+      "prompt": "Predict the functional group or compound class of the organic product(s) under these conditions."
     },
-    "explanation": "Oxidative cleavage."
+    "explanation": "Oxidative cleavage.",
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
+    }
   },
   {
     "id": "oc.a14.master",
@@ -2064,7 +2320,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "basic",
-    "front": "Describe the bond and functional group changes in the reaction shown. Worked example: 1-Butene → Propanoic acid and carbon dioxide.",
+    "front": "Predict the product(s) of the reaction shown. Describe the bond and functional-group changes and any relevant regioselectivity or stereochemistry.",
     "back": "Oxidative cleavage. Product: Propanoic acid and carbon dioxide.",
     "source": {
       "note": "General chart p. 2"
@@ -2085,8 +2341,12 @@
     },
     "reaction": {
       "reagents": "KMnO₄, H₃O⁺",
-      "hide": "none",
-      "prompt": "Describe the bond and functional group changes in the reaction shown."
+      "hide": "product",
+      "prompt": "Predict the product(s) of the reaction shown. Describe the bond and functional-group changes and any relevant regioselectivity or stereochemistry."
+    },
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
     }
   },
   {
@@ -2095,7 +2355,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "basic",
-    "front": "Name the reaction shown. 1-Methylcyclohexene → 1-Bromo-1-methylcyclohexane",
+    "front": "Name the reaction shown.",
     "back": "Hydrohalogenation",
     "source": {
       "note": "Chapter 8 #1"
@@ -2118,6 +2378,10 @@
       "reagents": "HBr (no peroxide)",
       "hide": "none",
       "prompt": "Name the reaction shown."
+    },
+    "frontReview": {
+      "task": "identify-process",
+      "reason": "The completed scheme is the evidence; the reaction name is withheld."
     }
   },
   {
@@ -2126,7 +2390,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "basic",
-    "front": "Name the reaction shown. 1-Methylcyclohexene → 1-Bromo-2-methylcyclohexane",
+    "front": "Name the reaction shown.",
     "back": "Radical hydrohalogenation",
     "source": {
       "note": "Chapter 8 #2"
@@ -2149,6 +2413,10 @@
       "reagents": "HBr, ROOR",
       "hide": "none",
       "prompt": "Name the reaction shown."
+    },
+    "frontReview": {
+      "task": "identify-process",
+      "reason": "The completed scheme is the evidence; the reaction name is withheld."
     }
   },
   {
@@ -2157,7 +2425,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "basic",
-    "front": "Name the reaction shown. 1-Methylcyclohexene → 1-Methylcyclohexan-1-ol",
+    "front": "Name the reaction shown.",
     "back": "Acid-catalyzed hydration",
     "source": {
       "note": "Chapter 8 #3"
@@ -2180,6 +2448,10 @@
       "reagents": "H₃O⁺",
       "hide": "none",
       "prompt": "Name the reaction shown."
+    },
+    "frontReview": {
+      "task": "identify-process",
+      "reason": "The completed scheme is the evidence; the reaction name is withheld."
     }
   },
   {
@@ -2188,7 +2460,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "basic",
-    "front": "Name the reaction shown. 1-Methylcyclohexene → 1-Methylcyclohexan-1-ol",
+    "front": "Name the reaction shown.",
     "back": "Oxymercuration–demercuration",
     "source": {
       "note": "Chapter 8 #3"
@@ -2211,6 +2483,10 @@
       "reagents": "1) Hg(OAc)₂, H₂O\n2) NaBH₄",
       "hide": "none",
       "prompt": "Name the reaction shown."
+    },
+    "frontReview": {
+      "task": "identify-process",
+      "reason": "The completed scheme is the evidence; the reaction name is withheld."
     }
   },
   {
@@ -2219,7 +2495,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "basic",
-    "front": "Name the reaction shown. 1-Methylcyclohexene → trans-2-Methylcyclohexan-1-ol, both enantiomers",
+    "front": "Name the reaction shown.",
     "back": "Hydroboration–oxidation",
     "source": {
       "note": "Chapter 8 #4"
@@ -2243,6 +2519,10 @@
       "reagents": "1) BH₃·THF\n2) H₂O₂, NaOH",
       "hide": "none",
       "prompt": "Name the reaction shown."
+    },
+    "frontReview": {
+      "task": "identify-process",
+      "reason": "The completed scheme is the evidence; the reaction name is withheld."
     }
   },
   {
@@ -2251,7 +2531,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "basic",
-    "front": "Name the reaction shown. 1-Methylcyclohexene → Methylcyclohexane",
+    "front": "Name the reaction shown.",
     "back": "Hydrogenation",
     "source": {
       "note": "Chapter 8 #5"
@@ -2274,6 +2554,10 @@
       "reagents": "H₂, Pt",
       "hide": "none",
       "prompt": "Name the reaction shown."
+    },
+    "frontReview": {
+      "task": "identify-process",
+      "reason": "The completed scheme is the evidence; the reaction name is withheld."
     }
   },
   {
@@ -2282,7 +2566,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "basic",
-    "front": "Name the reaction shown. 1-Methylcyclohexene → trans-1,2-Dibromo-1-methylcyclohexane, both enantiomers",
+    "front": "Name the reaction shown.",
     "back": "Halogenation",
     "source": {
       "note": "Chapter 8 #6"
@@ -2306,6 +2590,10 @@
       "reagents": "Br₂",
       "hide": "none",
       "prompt": "Name the reaction shown."
+    },
+    "frontReview": {
+      "task": "identify-process",
+      "reason": "The completed scheme is the evidence; the reaction name is withheld."
     }
   },
   {
@@ -2314,7 +2602,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "basic",
-    "front": "Name the reaction shown. 1-Methylcyclohexene → trans-2-Bromo-1-methylcyclohexan-1-ol, both enantiomers",
+    "front": "Name the reaction shown.",
     "back": "Halohydrin formation",
     "source": {
       "note": "Chapter 8 #7"
@@ -2338,6 +2626,10 @@
       "reagents": "Br₂, H₂O",
       "hide": "none",
       "prompt": "Name the reaction shown."
+    },
+    "frontReview": {
+      "task": "identify-process",
+      "reason": "The completed scheme is the evidence; the reaction name is withheld."
     }
   },
   {
@@ -2346,7 +2638,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "basic",
-    "front": "Name the reaction shown. 1-Methylcyclohexene → trans-1-Methylcyclohexane-1,2-diol, both enantiomers",
+    "front": "Name the reaction shown.",
     "back": "Anti dihydroxylation",
     "source": {
       "note": "Chapter 8 #8"
@@ -2370,6 +2662,10 @@
       "reagents": "1) RCO₃H\n2) H₃O⁺",
       "hide": "none",
       "prompt": "Name the reaction shown."
+    },
+    "frontReview": {
+      "task": "identify-process",
+      "reason": "The completed scheme is the evidence; the reaction name is withheld."
     }
   },
   {
@@ -2378,7 +2674,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "basic",
-    "front": "Name the reaction shown. 1-Methylcyclohexene → cis-1-Methylcyclohexane-1,2-diol, both enantiomers",
+    "front": "Name the reaction shown.",
     "back": "Syn dihydroxylation (osmium)",
     "source": {
       "note": "Chapter 8 #9"
@@ -2402,6 +2698,10 @@
       "reagents": "1) OsO₄\n2) NaHSO₃, H₂O",
       "hide": "none",
       "prompt": "Name the reaction shown."
+    },
+    "frontReview": {
+      "task": "identify-process",
+      "reason": "The completed scheme is the evidence; the reaction name is withheld."
     }
   },
   {
@@ -2410,7 +2710,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "basic",
-    "front": "Name the reaction shown. 1-Methylcyclohexene → cis-1-Methylcyclohexane-1,2-diol, both enantiomers",
+    "front": "Name the reaction shown.",
     "back": "Syn dihydroxylation (permanganate)",
     "source": {
       "note": "Chapter 8 #9"
@@ -2434,6 +2734,10 @@
       "reagents": "KMnO₄, NaOH, cold",
       "hide": "none",
       "prompt": "Name the reaction shown."
+    },
+    "frontReview": {
+      "task": "identify-process",
+      "reason": "The completed scheme is the evidence; the reaction name is withheld."
     }
   },
   {
@@ -2442,7 +2746,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "basic",
-    "front": "Name the reaction shown. 1-Methylcyclohexene → 6-Oxoheptanal",
+    "front": "Name the reaction shown.",
     "back": "Reductive ozonolysis (DMS workup)",
     "source": {
       "note": "Chapter 8 #10"
@@ -2465,6 +2769,10 @@
       "reagents": "1) O₃\n2) DMS",
       "hide": "none",
       "prompt": "Name the reaction shown."
+    },
+    "frontReview": {
+      "task": "identify-process",
+      "reason": "The completed scheme is the evidence; the reaction name is withheld."
     }
   },
   {
@@ -2473,7 +2781,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "basic",
-    "front": "Name the reaction shown. Cyclohexene → 7,7-Dichlorobicyclo[4.1.0]heptane",
+    "front": "Name the reaction shown.",
     "back": "Dichlorocyclopropanation",
     "source": {
       "note": "General chart p. 1"
@@ -2496,6 +2804,10 @@
       "reagents": "CHCl₃, KOH",
       "hide": "none",
       "prompt": "Name the reaction shown."
+    },
+    "frontReview": {
+      "task": "identify-process",
+      "reason": "The completed scheme is the evidence; the reaction name is withheld."
     }
   },
   {
@@ -2504,7 +2816,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "basic",
-    "front": "Name the reaction shown. Cyclohexene → Bicyclo[4.1.0]heptane",
+    "front": "Name the reaction shown.",
     "back": "Simmons–Smith cyclopropanation",
     "source": {
       "note": "General chart p. 1"
@@ -2527,6 +2839,10 @@
       "reagents": "CH₂I₂, Zn(Cu), ether",
       "hide": "none",
       "prompt": "Name the reaction shown."
+    },
+    "frontReview": {
+      "task": "identify-process",
+      "reason": "The completed scheme is the evidence; the reaction name is withheld."
     }
   },
   {
@@ -2535,7 +2851,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "basic",
-    "front": "Name the reaction shown. 1-Butene → Propanal and formaldehyde",
+    "front": "Name the reaction shown.",
     "back": "Reductive ozonolysis (zinc workup)",
     "source": {
       "note": "General chart p. 2"
@@ -2558,6 +2874,10 @@
       "reagents": "1) O₃\n2) Zn/H₃O⁺",
       "hide": "none",
       "prompt": "Name the reaction shown."
+    },
+    "frontReview": {
+      "task": "identify-process",
+      "reason": "The completed scheme is the evidence; the reaction name is withheld."
     }
   },
   {
@@ -2566,7 +2886,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "basic",
-    "front": "Name the reaction shown. 1-Butene → Propanoic acid and carbon dioxide",
+    "front": "Name the reaction shown.",
     "back": "Oxidative cleavage",
     "source": {
       "note": "General chart p. 2"
@@ -2589,6 +2909,10 @@
       "reagents": "KMnO₄, H₃O⁺",
       "hide": "none",
       "prompt": "Name the reaction shown."
+    },
+    "frontReview": {
+      "task": "identify-process",
+      "reason": "The completed scheme is the evidence; the reaction name is withheld."
     }
   },
   {
@@ -2597,7 +2921,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "basic",
-    "front": "Target regioselectivity: Markovnikov. What reagents give each transformation shown? 1-Methylcyclohexene → 1-Bromo-1-methylcyclohexane | 1-Methylcyclohexene → 1-Methylcyclohexan-1-ol | 1-Methylcyclohexene → 1-Methylcyclohexan-1-ol",
+    "front": "For each of the 3 transformations shown, give a suitable reagent sequence and name the method. Include steps and equivalents where needed. Alternative valid routes are acceptable.",
     "back": "Hydrohalogenation: HBr (no peroxide)\nAcid-catalyzed hydration: H₃O⁺\nOxymercuration–demercuration: 1) Hg(OAc)₂, H₂O; 2) NaBH₄",
     "source": {
       "note": "Chapter 8 #1; Chapter 8 #3; Chapter 8 #3"
@@ -2619,7 +2943,7 @@
     "reaction": {
       "reagents": "HBr (no peroxide)",
       "hide": "reagents",
-      "prompt": "Target regioselectivity: Markovnikov. What reagents give each transformation shown?",
+      "prompt": "For each of the 3 transformations shown, give a suitable reagent sequence and name the method. Include steps and equivalents where needed. Alternative valid routes are acceptable.",
       "examples": [
         {
           "structures": {
@@ -2654,6 +2978,10 @@
           }
         }
       ]
+    },
+    "frontReview": {
+      "task": "choose-reagents",
+      "reason": "Starting structure and target product are intentional givens; reagent labels are withheld."
     }
   },
   {
@@ -2662,7 +2990,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "basic",
-    "front": "Target regioselectivity: Anti-Markovnikov. What reagents give each transformation shown? 1-Methylcyclohexene → 1-Bromo-2-methylcyclohexane | 1-Methylcyclohexene → trans-2-Methylcyclohexan-1-ol, both enantiomers",
+    "front": "For each of the 2 transformations shown, give a suitable reagent sequence and name the method. Include steps and equivalents where needed. Alternative valid routes are acceptable.",
     "back": "Radical hydrohalogenation: HBr, ROOR\nHydroboration–oxidation: 1) BH₃·THF; 2) H₂O₂, NaOH",
     "source": {
       "note": "Chapter 8 #2; Chapter 8 #4"
@@ -2684,7 +3012,7 @@
     "reaction": {
       "reagents": "HBr, ROOR",
       "hide": "reagents",
-      "prompt": "Target regioselectivity: Anti-Markovnikov. What reagents give each transformation shown?",
+      "prompt": "For each of the 2 transformations shown, give a suitable reagent sequence and name the method. Include steps and equivalents where needed. Alternative valid routes are acceptable.",
       "examples": [
         {
           "structures": {
@@ -2704,6 +3032,10 @@
           }
         }
       ]
+    },
+    "frontReview": {
+      "task": "choose-reagents",
+      "reason": "Starting structure and target product are intentional givens; reagent labels are withheld."
     }
   },
   {
@@ -2712,7 +3044,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "basic",
-    "front": "Target regioselectivity: OH on more substituted carbon. What reagents give the transformation shown? 1-Methylcyclohexene → trans-2-Bromo-1-methylcyclohexan-1-ol, both enantiomers",
+    "front": "For the transformation shown, give a suitable reagent sequence and name the method. Include steps and equivalents where needed. Alternative valid routes are acceptable.",
     "back": "Halohydrin formation: Br₂, H₂O",
     "source": {
       "note": "Chapter 8 #7"
@@ -2735,7 +3067,11 @@
     "reaction": {
       "reagents": "Br₂, H₂O",
       "hide": "reagents",
-      "prompt": "Target regioselectivity: OH on more substituted carbon. What reagents give the transformation shown?"
+      "prompt": "For the transformation shown, give a suitable reagent sequence and name the method. Include steps and equivalents where needed. Alternative valid routes are acceptable."
+    },
+    "frontReview": {
+      "task": "choose-reagents",
+      "reason": "Starting structure and target product are intentional givens; reagent labels are withheld."
     }
   },
   {
@@ -2744,7 +3080,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "basic",
-    "front": "Target stereochemistry: Nonstereospecific. What reagents give each transformation shown? 1-Methylcyclohexene → 1-Bromo-1-methylcyclohexane | 1-Methylcyclohexene → 1-Bromo-2-methylcyclohexane | 1-Methylcyclohexene → 1-Methylcyclohexan-1-ol",
+    "front": "For each of the 3 transformations shown, give a suitable reagent sequence and name the method. Include steps and equivalents where needed. Alternative valid routes are acceptable.",
     "back": "Hydrohalogenation: HBr (no peroxide)\nRadical hydrohalogenation: HBr, ROOR\nAcid-catalyzed hydration: H₃O⁺",
     "source": {
       "note": "Chapter 8 #1; Chapter 8 #2; Chapter 8 #3"
@@ -2766,7 +3102,7 @@
     "reaction": {
       "reagents": "HBr (no peroxide)",
       "hide": "reagents",
-      "prompt": "Target stereochemistry: Nonstereospecific. What reagents give each transformation shown?",
+      "prompt": "For each of the 3 transformations shown, give a suitable reagent sequence and name the method. Include steps and equivalents where needed. Alternative valid routes are acceptable.",
       "examples": [
         {
           "structures": {
@@ -2801,6 +3137,10 @@
           }
         }
       ]
+    },
+    "frontReview": {
+      "task": "choose-reagents",
+      "reason": "Starting structure and target product are intentional givens; reagent labels are withheld."
     }
   },
   {
@@ -2809,7 +3149,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "basic",
-    "front": "Target stereochemistry: Nonstereospecific overall. What reagents give the transformation shown? 1-Methylcyclohexene → 1-Methylcyclohexan-1-ol",
+    "front": "For the transformation shown, give a suitable reagent sequence and name the method. Include steps and equivalents where needed. Alternative valid routes are acceptable.",
     "back": "Oxymercuration–demercuration: 1) Hg(OAc)₂, H₂O; 2) NaBH₄",
     "source": {
       "note": "Chapter 8 #3"
@@ -2831,7 +3171,11 @@
     "reaction": {
       "reagents": "1) Hg(OAc)₂, H₂O\n2) NaBH₄",
       "hide": "reagents",
-      "prompt": "Target stereochemistry: Nonstereospecific overall. What reagents give the transformation shown?"
+      "prompt": "For the transformation shown, give a suitable reagent sequence and name the method. Include steps and equivalents where needed. Alternative valid routes are acceptable."
+    },
+    "frontReview": {
+      "task": "choose-reagents",
+      "reason": "Starting structure and target product are intentional givens; reagent labels are withheld."
     }
   },
   {
@@ -2840,7 +3184,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "basic",
-    "front": "Target stereochemistry: Syn. What reagents give each transformation shown? 1-Methylcyclohexene → trans-2-Methylcyclohexan-1-ol, both enantiomers | 1-Methylcyclohexene → Methylcyclohexane | 1-Methylcyclohexene → cis-1-Methylcyclohexane-1,2-diol, both enantiomers | 1-Methylcyclohexene → cis-1-Methylcyclohexane-1,2-diol, both enantiomers",
+    "front": "For each of the 4 transformations shown, give a suitable reagent sequence and name the method. Include steps and equivalents where needed. Alternative valid routes are acceptable.",
     "back": "Hydroboration–oxidation: 1) BH₃·THF; 2) H₂O₂, NaOH\nHydrogenation: H₂, Pt\nSyn dihydroxylation (osmium): 1) OsO₄; 2) NaHSO₃, H₂O\nSyn dihydroxylation (permanganate): KMnO₄, NaOH, cold",
     "source": {
       "note": "Chapter 8 #4; Chapter 8 #5; Chapter 8 #9; Chapter 8 #9"
@@ -2863,7 +3207,7 @@
     "reaction": {
       "reagents": "1) BH₃·THF\n2) H₂O₂, NaOH",
       "hide": "reagents",
-      "prompt": "Target stereochemistry: Syn. What reagents give each transformation shown?",
+      "prompt": "For each of the 4 transformations shown, give a suitable reagent sequence and name the method. Include steps and equivalents where needed. Alternative valid routes are acceptable.",
       "examples": [
         {
           "structures": {
@@ -2916,6 +3260,10 @@
           }
         }
       ]
+    },
+    "frontReview": {
+      "task": "choose-reagents",
+      "reason": "Starting structure and target product are intentional givens; reagent labels are withheld."
     }
   },
   {
@@ -2924,7 +3272,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "basic",
-    "front": "Target stereochemistry: Anti. What reagents give each transformation shown? 1-Methylcyclohexene → trans-1,2-Dibromo-1-methylcyclohexane, both enantiomers | 1-Methylcyclohexene → trans-2-Bromo-1-methylcyclohexan-1-ol, both enantiomers | 1-Methylcyclohexene → trans-1-Methylcyclohexane-1,2-diol, both enantiomers",
+    "front": "For each of the 3 transformations shown, give a suitable reagent sequence and name the method. Include steps and equivalents where needed. Alternative valid routes are acceptable.",
     "back": "Halogenation: Br₂\nHalohydrin formation: Br₂, H₂O\nAnti dihydroxylation: 1) RCO₃H; 2) H₃O⁺",
     "source": {
       "note": "Chapter 8 #6; Chapter 8 #7; Chapter 8 #8"
@@ -2947,7 +3295,7 @@
     "reaction": {
       "reagents": "Br₂",
       "hide": "reagents",
-      "prompt": "Target stereochemistry: Anti. What reagents give each transformation shown?",
+      "prompt": "For each of the 3 transformations shown, give a suitable reagent sequence and name the method. Include steps and equivalents where needed. Alternative valid routes are acceptable.",
       "examples": [
         {
           "structures": {
@@ -2984,6 +3332,10 @@
           }
         }
       ]
+    },
+    "frontReview": {
+      "task": "choose-reagents",
+      "reason": "Starting structure and target product are intentional givens; reagent labels are withheld."
     }
   },
   {
@@ -2992,7 +3344,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "basic",
-    "front": "Target product class: Alkyl halide. What reagents give the transformation shown? 1-Methylcyclohexene → 1-Bromo-1-methylcyclohexane",
+    "front": "For the transformation shown, give a suitable reagent sequence and name the method. Include steps and equivalents where needed. Alternative valid routes are acceptable.",
     "back": "Hydrohalogenation: HBr (no peroxide)",
     "source": {
       "note": "Chapter 8 #1"
@@ -3014,7 +3366,11 @@
     "reaction": {
       "reagents": "HBr (no peroxide)",
       "hide": "reagents",
-      "prompt": "Target product class: Alkyl halide. What reagents give the transformation shown?"
+      "prompt": "For the transformation shown, give a suitable reagent sequence and name the method. Include steps and equivalents where needed. Alternative valid routes are acceptable."
+    },
+    "frontReview": {
+      "task": "choose-reagents",
+      "reason": "Starting structure and target product are intentional givens; reagent labels are withheld."
     }
   },
   {
@@ -3023,7 +3379,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "basic",
-    "front": "Target product class: Alkyl bromide. What reagents give the transformation shown? 1-Methylcyclohexene → 1-Bromo-2-methylcyclohexane",
+    "front": "For the transformation shown, give a suitable reagent sequence and name the method. Include steps and equivalents where needed. Alternative valid routes are acceptable.",
     "back": "Radical hydrohalogenation: HBr, ROOR",
     "source": {
       "note": "Chapter 8 #2"
@@ -3045,7 +3401,11 @@
     "reaction": {
       "reagents": "HBr, ROOR",
       "hide": "reagents",
-      "prompt": "Target product class: Alkyl bromide. What reagents give the transformation shown?"
+      "prompt": "For the transformation shown, give a suitable reagent sequence and name the method. Include steps and equivalents where needed. Alternative valid routes are acceptable."
+    },
+    "frontReview": {
+      "task": "choose-reagents",
+      "reason": "Starting structure and target product are intentional givens; reagent labels are withheld."
     }
   },
   {
@@ -3054,7 +3414,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "basic",
-    "front": "Target product class: Alcohol. What reagents give each transformation shown? 1-Methylcyclohexene → 1-Methylcyclohexan-1-ol | 1-Methylcyclohexene → 1-Methylcyclohexan-1-ol | 1-Methylcyclohexene → trans-2-Methylcyclohexan-1-ol, both enantiomers",
+    "front": "For each of the 3 transformations shown, give a suitable reagent sequence and name the method. Include steps and equivalents where needed. Alternative valid routes are acceptable.",
     "back": "Acid-catalyzed hydration: H₃O⁺\nOxymercuration–demercuration: 1) Hg(OAc)₂, H₂O; 2) NaBH₄\nHydroboration–oxidation: 1) BH₃·THF; 2) H₂O₂, NaOH",
     "source": {
       "note": "Chapter 8 #3; Chapter 8 #3; Chapter 8 #4"
@@ -3076,7 +3436,7 @@
     "reaction": {
       "reagents": "H₃O⁺",
       "hide": "reagents",
-      "prompt": "Target product class: Alcohol. What reagents give each transformation shown?",
+      "prompt": "For each of the 3 transformations shown, give a suitable reagent sequence and name the method. Include steps and equivalents where needed. Alternative valid routes are acceptable.",
       "examples": [
         {
           "structures": {
@@ -3112,6 +3472,10 @@
           }
         }
       ]
+    },
+    "frontReview": {
+      "task": "choose-reagents",
+      "reason": "Starting structure and target product are intentional givens; reagent labels are withheld."
     }
   },
   {
@@ -3120,7 +3484,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "basic",
-    "front": "Target product class: Alkane. What reagents give the transformation shown? 1-Methylcyclohexene → Methylcyclohexane",
+    "front": "For the transformation shown, give a suitable reagent sequence and name the method. Include steps and equivalents where needed. Alternative valid routes are acceptable.",
     "back": "Hydrogenation: H₂, Pt",
     "source": {
       "note": "Chapter 8 #5"
@@ -3142,7 +3506,11 @@
     "reaction": {
       "reagents": "H₂, Pt",
       "hide": "reagents",
-      "prompt": "Target product class: Alkane. What reagents give the transformation shown?"
+      "prompt": "For the transformation shown, give a suitable reagent sequence and name the method. Include steps and equivalents where needed. Alternative valid routes are acceptable."
+    },
+    "frontReview": {
+      "task": "choose-reagents",
+      "reason": "Starting structure and target product are intentional givens; reagent labels are withheld."
     }
   },
   {
@@ -3151,7 +3519,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "basic",
-    "front": "Target product class: Vicinal dibromide. What reagents give the transformation shown? 1-Methylcyclohexene → trans-1,2-Dibromo-1-methylcyclohexane, both enantiomers",
+    "front": "For the transformation shown, give a suitable reagent sequence and name the method. Include steps and equivalents where needed. Alternative valid routes are acceptable.",
     "back": "Halogenation: Br₂",
     "source": {
       "note": "Chapter 8 #6"
@@ -3174,7 +3542,11 @@
     "reaction": {
       "reagents": "Br₂",
       "hide": "reagents",
-      "prompt": "Target product class: Vicinal dibromide. What reagents give the transformation shown?"
+      "prompt": "For the transformation shown, give a suitable reagent sequence and name the method. Include steps and equivalents where needed. Alternative valid routes are acceptable."
+    },
+    "frontReview": {
+      "task": "choose-reagents",
+      "reason": "Starting structure and target product are intentional givens; reagent labels are withheld."
     }
   },
   {
@@ -3183,7 +3555,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "basic",
-    "front": "Target product class: Halohydrin. What reagents give the transformation shown? 1-Methylcyclohexene → trans-2-Bromo-1-methylcyclohexan-1-ol, both enantiomers",
+    "front": "For the transformation shown, give a suitable reagent sequence and name the method. Include steps and equivalents where needed. Alternative valid routes are acceptable.",
     "back": "Halohydrin formation: Br₂, H₂O",
     "source": {
       "note": "Chapter 8 #7"
@@ -3206,7 +3578,11 @@
     "reaction": {
       "reagents": "Br₂, H₂O",
       "hide": "reagents",
-      "prompt": "Target product class: Halohydrin. What reagents give the transformation shown?"
+      "prompt": "For the transformation shown, give a suitable reagent sequence and name the method. Include steps and equivalents where needed. Alternative valid routes are acceptable."
+    },
+    "frontReview": {
+      "task": "choose-reagents",
+      "reason": "Starting structure and target product are intentional givens; reagent labels are withheld."
     }
   },
   {
@@ -3215,7 +3591,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "basic",
-    "front": "Target product class: Vicinal diol. What reagents give each transformation shown? 1-Methylcyclohexene → trans-1-Methylcyclohexane-1,2-diol, both enantiomers | 1-Methylcyclohexene → cis-1-Methylcyclohexane-1,2-diol, both enantiomers | 1-Methylcyclohexene → cis-1-Methylcyclohexane-1,2-diol, both enantiomers",
+    "front": "For each of the 3 transformations shown, give a suitable reagent sequence and name the method. Include steps and equivalents where needed. Alternative valid routes are acceptable.",
     "back": "Anti dihydroxylation: 1) RCO₃H; 2) H₃O⁺\nSyn dihydroxylation (osmium): 1) OsO₄; 2) NaHSO₃, H₂O\nSyn dihydroxylation (permanganate): KMnO₄, NaOH, cold",
     "source": {
       "note": "Chapter 8 #8; Chapter 8 #9; Chapter 8 #9"
@@ -3238,7 +3614,7 @@
     "reaction": {
       "reagents": "1) RCO₃H\n2) H₃O⁺",
       "hide": "reagents",
-      "prompt": "Target product class: Vicinal diol. What reagents give each transformation shown?",
+      "prompt": "For each of the 3 transformations shown, give a suitable reagent sequence and name the method. Include steps and equivalents where needed. Alternative valid routes are acceptable.",
       "examples": [
         {
           "structures": {
@@ -3275,6 +3651,10 @@
           }
         }
       ]
+    },
+    "frontReview": {
+      "task": "choose-reagents",
+      "reason": "Starting structure and target product are intentional givens; reagent labels are withheld."
     }
   },
   {
@@ -3283,7 +3663,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "basic",
-    "front": "Target product class: Aldehydes and/or ketones. What reagents give each transformation shown? 1-Methylcyclohexene → 6-Oxoheptanal | 1-Butene → Propanal and formaldehyde",
+    "front": "For each of the 2 transformations shown, give a suitable reagent sequence and name the method. Include steps and equivalents where needed. Alternative valid routes are acceptable.",
     "back": "Reductive ozonolysis (DMS workup): 1) O₃; 2) DMS\nReductive ozonolysis (zinc workup): 1) O₃; 2) Zn/H₃O⁺",
     "source": {
       "note": "Chapter 8 #10; General chart p. 2"
@@ -3305,7 +3685,7 @@
     "reaction": {
       "reagents": "1) O₃\n2) DMS",
       "hide": "reagents",
-      "prompt": "Target product class: Aldehydes and/or ketones. What reagents give each transformation shown?",
+      "prompt": "For each of the 2 transformations shown, give a suitable reagent sequence and name the method. Include steps and equivalents where needed. Alternative valid routes are acceptable.",
       "examples": [
         {
           "structures": {
@@ -3324,6 +3704,10 @@
           }
         }
       ]
+    },
+    "frontReview": {
+      "task": "choose-reagents",
+      "reason": "Starting structure and target product are intentional givens; reagent labels are withheld."
     }
   },
   {
@@ -3332,7 +3716,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "basic",
-    "front": "Target product class: Dichlorocyclopropane derivative. What reagents give the transformation shown? Cyclohexene → 7,7-Dichlorobicyclo[4.1.0]heptane",
+    "front": "For the transformation shown, give a suitable reagent sequence and name the method. Include steps and equivalents where needed. Alternative valid routes are acceptable.",
     "back": "Dichlorocyclopropanation: CHCl₃, KOH",
     "source": {
       "note": "General chart p. 1"
@@ -3354,7 +3738,11 @@
     "reaction": {
       "reagents": "CHCl₃, KOH",
       "hide": "reagents",
-      "prompt": "Target product class: Dichlorocyclopropane derivative. What reagents give the transformation shown?"
+      "prompt": "For the transformation shown, give a suitable reagent sequence and name the method. Include steps and equivalents where needed. Alternative valid routes are acceptable."
+    },
+    "frontReview": {
+      "task": "choose-reagents",
+      "reason": "Starting structure and target product are intentional givens; reagent labels are withheld."
     }
   },
   {
@@ -3363,7 +3751,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "basic",
-    "front": "Target product class: Cyclopropane derivative. What reagents give the transformation shown? Cyclohexene → Bicyclo[4.1.0]heptane",
+    "front": "For the transformation shown, give a suitable reagent sequence and name the method. Include steps and equivalents where needed. Alternative valid routes are acceptable.",
     "back": "Simmons–Smith cyclopropanation: CH₂I₂, Zn(Cu), ether",
     "source": {
       "note": "General chart p. 1"
@@ -3385,7 +3773,11 @@
     "reaction": {
       "reagents": "CH₂I₂, Zn(Cu), ether",
       "hide": "reagents",
-      "prompt": "Target product class: Cyclopropane derivative. What reagents give the transformation shown?"
+      "prompt": "For the transformation shown, give a suitable reagent sequence and name the method. Include steps and equivalents where needed. Alternative valid routes are acceptable."
+    },
+    "frontReview": {
+      "task": "choose-reagents",
+      "reason": "Starting structure and target product are intentional givens; reagent labels are withheld."
     }
   },
   {
@@ -3394,7 +3786,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "basic",
-    "front": "Target product class: Carboxylic acids, ketones and/or CO₂ depending on substitution. What reagents give the transformation shown? 1-Butene → Propanoic acid and carbon dioxide",
+    "front": "For the transformation shown, give a suitable reagent sequence and name the method. Include steps and equivalents where needed. Alternative valid routes are acceptable.",
     "back": "Oxidative cleavage: KMnO₄, H₃O⁺",
     "source": {
       "note": "General chart p. 2"
@@ -3416,7 +3808,11 @@
     "reaction": {
       "reagents": "KMnO₄, H₃O⁺",
       "hide": "reagents",
-      "prompt": "Target product class: Carboxylic acids, ketones and/or CO₂ depending on substitution. What reagents give the transformation shown?"
+      "prompt": "For the transformation shown, give a suitable reagent sequence and name the method. Include steps and equivalents where needed. Alternative valid routes are acceptable."
+    },
+    "frontReview": {
+      "task": "choose-reagents",
+      "reason": "Starting structure and target product are intentional givens; reagent labels are withheld."
     }
   },
   {
@@ -3425,7 +3821,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "applied",
-    "front": "Draw or name the organic product(s) from 1-Methylcyclohexene with HBr. Use HBr without peroxide.",
+    "front": "Draw the organic product(s) for the reagents shown. Include relevant regiochemistry and stereochemistry; show both enantiomers when a pair forms.",
     "back": "1-Bromo-1-methylcyclohexane",
     "explanation": "Hydrohalogenation.",
     "source": {
@@ -3446,8 +3842,13 @@
       }
     },
     "reaction": {
-      "prompt": "Draw the organic product(s).",
-      "reagents": "HBr (no peroxide)"
+      "prompt": "Draw the organic product(s) for the reagents shown. Include relevant regiochemistry and stereochemistry; show both enantiomers when a pair forms.",
+      "reagents": "HBr (no peroxide)",
+      "hide": "product"
+    },
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
     }
   },
   {
@@ -3456,7 +3857,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "applied",
-    "front": "Draw or name the organic product(s) from 1-Methylcyclohexene with HBr, ROOR. Specify connectivity. The radical addition does not prescribe a single relative configuration.",
+    "front": "Draw the organic product(s) for the reagents shown. Include relevant regiochemistry and stereochemistry; show both enantiomers when a pair forms.",
     "back": "1-Bromo-2-methylcyclohexane",
     "explanation": "Radical hydrohalogenation.",
     "source": {
@@ -3477,8 +3878,13 @@
       }
     },
     "reaction": {
-      "prompt": "Draw the connectivity of the organic product.",
-      "reagents": "HBr, ROOR"
+      "prompt": "Draw the organic product(s) for the reagents shown. Include relevant regiochemistry and stereochemistry; show both enantiomers when a pair forms.",
+      "reagents": "HBr, ROOR",
+      "hide": "product"
+    },
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
     }
   },
   {
@@ -3487,7 +3893,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "applied",
-    "front": "Draw or name the organic product(s) from 1-Methylcyclohexene with H₃O⁺.",
+    "front": "Draw the organic product(s) for the reagents shown. Include relevant regiochemistry and stereochemistry; show both enantiomers when a pair forms.",
     "back": "1-Methylcyclohexan-1-ol",
     "explanation": "Acid-catalyzed hydration.",
     "source": {
@@ -3508,8 +3914,13 @@
       }
     },
     "reaction": {
-      "prompt": "Draw the organic product(s).",
-      "reagents": "H₃O⁺"
+      "prompt": "Draw the organic product(s) for the reagents shown. Include relevant regiochemistry and stereochemistry; show both enantiomers when a pair forms.",
+      "reagents": "H₃O⁺",
+      "hide": "product"
+    },
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
     }
   },
   {
@@ -3518,7 +3929,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "applied",
-    "front": "Draw or name the organic product(s) from 1-Methylcyclohexene with 1) Hg(OAc)₂, H₂O; 2) NaBH₄.",
+    "front": "Draw the organic product(s) for the reagents shown. Include relevant regiochemistry and stereochemistry; show both enantiomers when a pair forms.",
     "back": "1-Methylcyclohexan-1-ol",
     "explanation": "Oxymercuration–demercuration.",
     "source": {
@@ -3539,8 +3950,13 @@
       }
     },
     "reaction": {
-      "prompt": "Draw the organic product(s).",
-      "reagents": "1) Hg(OAc)₂, H₂O\n2) NaBH₄"
+      "prompt": "Draw the organic product(s) for the reagents shown. Include relevant regiochemistry and stereochemistry; show both enantiomers when a pair forms.",
+      "reagents": "1) Hg(OAc)₂, H₂O\n2) NaBH₄",
+      "hide": "product"
+    },
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
     }
   },
   {
@@ -3549,7 +3965,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "applied",
-    "front": "Draw or name the organic product(s) from 1-Methylcyclohexene with 1) BH₃·THF; 2) H₂O₂, NaOH. Specify the relationship between OH and methyl.",
+    "front": "Draw the organic product(s) for the reagents shown. Include relevant regiochemistry and stereochemistry; show both enantiomers when a pair forms.",
     "back": "trans-2-Methylcyclohexan-1-ol, both enantiomers",
     "explanation": "Hydroboration–oxidation.",
     "source": {
@@ -3571,8 +3987,13 @@
       }
     },
     "reaction": {
-      "prompt": "Draw the organic product(s).",
-      "reagents": "1) BH₃·THF\n2) H₂O₂, NaOH"
+      "prompt": "Draw the organic product(s) for the reagents shown. Include relevant regiochemistry and stereochemistry; show both enantiomers when a pair forms.",
+      "reagents": "1) BH₃·THF\n2) H₂O₂, NaOH",
+      "hide": "product"
+    },
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
     }
   },
   {
@@ -3581,7 +4002,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "applied",
-    "front": "Draw or name the organic product(s) from 1-Methylcyclohexene with H₂, Pt.",
+    "front": "Draw the organic product(s) for the reagents shown. Include relevant regiochemistry and stereochemistry; show both enantiomers when a pair forms.",
     "back": "Methylcyclohexane",
     "explanation": "Hydrogenation.",
     "source": {
@@ -3602,8 +4023,13 @@
       }
     },
     "reaction": {
-      "prompt": "Draw the organic product(s).",
-      "reagents": "H₂, Pt"
+      "prompt": "Draw the organic product(s) for the reagents shown. Include relevant regiochemistry and stereochemistry; show both enantiomers when a pair forms.",
+      "reagents": "H₂, Pt",
+      "hide": "product"
+    },
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
     }
   },
   {
@@ -3612,7 +4038,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "applied",
-    "front": "Draw or name the organic product(s) from 1-Methylcyclohexene with Br₂.",
+    "front": "Draw the organic product(s) for the reagents shown. Include relevant regiochemistry and stereochemistry; show both enantiomers when a pair forms.",
     "back": "trans-1,2-Dibromo-1-methylcyclohexane, both enantiomers",
     "explanation": "Halogenation.",
     "source": {
@@ -3634,8 +4060,13 @@
       }
     },
     "reaction": {
-      "prompt": "Draw the organic product(s).",
-      "reagents": "Br₂"
+      "prompt": "Draw the organic product(s) for the reagents shown. Include relevant regiochemistry and stereochemistry; show both enantiomers when a pair forms.",
+      "reagents": "Br₂",
+      "hide": "product"
+    },
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
     }
   },
   {
@@ -3644,7 +4075,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "applied",
-    "front": "Draw or name the organic product(s) from 1-Methylcyclohexene with Br₂, H₂O. Give the relationship between Br and OH.",
+    "front": "Draw the organic product(s) for the reagents shown. Include relevant regiochemistry and stereochemistry; show both enantiomers when a pair forms.",
     "back": "trans-2-Bromo-1-methylcyclohexan-1-ol, both enantiomers",
     "explanation": "Halohydrin formation.",
     "source": {
@@ -3666,8 +4097,13 @@
       }
     },
     "reaction": {
-      "prompt": "Draw the organic product(s).",
-      "reagents": "Br₂, H₂O"
+      "prompt": "Draw the organic product(s) for the reagents shown. Include relevant regiochemistry and stereochemistry; show both enantiomers when a pair forms.",
+      "reagents": "Br₂, H₂O",
+      "hide": "product"
+    },
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
     }
   },
   {
@@ -3676,7 +4112,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "applied",
-    "front": "Draw or name the organic product(s) from 1-Methylcyclohexene with 1) RCO₃H; 2) H₃O⁺.",
+    "front": "Draw the organic product(s) for the reagents shown. Include relevant regiochemistry and stereochemistry; show both enantiomers when a pair forms.",
     "back": "trans-1-Methylcyclohexane-1,2-diol, both enantiomers",
     "explanation": "Anti dihydroxylation.",
     "source": {
@@ -3698,8 +4134,13 @@
       }
     },
     "reaction": {
-      "prompt": "Draw the organic product(s).",
-      "reagents": "1) RCO₃H\n2) H₃O⁺"
+      "prompt": "Draw the organic product(s) for the reagents shown. Include relevant regiochemistry and stereochemistry; show both enantiomers when a pair forms.",
+      "reagents": "1) RCO₃H\n2) H₃O⁺",
+      "hide": "product"
+    },
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
     }
   },
   {
@@ -3708,7 +4149,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "applied",
-    "front": "Draw or name the organic product(s) from 1-Methylcyclohexene with 1) OsO₄; 2) NaHSO₃, H₂O.",
+    "front": "Draw the organic product(s) for the reagents shown. Include relevant regiochemistry and stereochemistry; show both enantiomers when a pair forms.",
     "back": "cis-1-Methylcyclohexane-1,2-diol, both enantiomers",
     "explanation": "Syn dihydroxylation (osmium).",
     "source": {
@@ -3730,8 +4171,13 @@
       }
     },
     "reaction": {
-      "prompt": "Draw the organic product(s).",
-      "reagents": "1) OsO₄\n2) NaHSO₃, H₂O"
+      "prompt": "Draw the organic product(s) for the reagents shown. Include relevant regiochemistry and stereochemistry; show both enantiomers when a pair forms.",
+      "reagents": "1) OsO₄\n2) NaHSO₃, H₂O",
+      "hide": "product"
+    },
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
     }
   },
   {
@@ -3740,7 +4186,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "applied",
-    "front": "Draw or name the organic product(s) from 1-Methylcyclohexene with KMnO₄, NaOH, cold.",
+    "front": "Draw the organic product(s) for the reagents shown. Include relevant regiochemistry and stereochemistry; show both enantiomers when a pair forms.",
     "back": "cis-1-Methylcyclohexane-1,2-diol, both enantiomers",
     "explanation": "Syn dihydroxylation (permanganate).",
     "source": {
@@ -3762,8 +4208,13 @@
       }
     },
     "reaction": {
-      "prompt": "Draw the organic product(s).",
-      "reagents": "KMnO₄, NaOH, cold"
+      "prompt": "Draw the organic product(s) for the reagents shown. Include relevant regiochemistry and stereochemistry; show both enantiomers when a pair forms.",
+      "reagents": "KMnO₄, NaOH, cold",
+      "hide": "product"
+    },
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
     }
   },
   {
@@ -3772,7 +4223,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "applied",
-    "front": "Draw or name the organic product(s) from 1-Methylcyclohexene with 1) O₃; 2) DMS. Both carbonyl groups are in the same molecule.",
+    "front": "Draw the organic product(s) for the reagents shown. Include relevant regiochemistry and stereochemistry; show both enantiomers when a pair forms.",
     "back": "6-Oxoheptanal",
     "explanation": "Reductive ozonolysis (DMS workup).",
     "source": {
@@ -3793,8 +4244,13 @@
       }
     },
     "reaction": {
-      "prompt": "Draw the organic product(s).",
-      "reagents": "1) O₃\n2) DMS"
+      "prompt": "Draw the organic product(s) for the reagents shown. Include relevant regiochemistry and stereochemistry; show both enantiomers when a pair forms.",
+      "reagents": "1) O₃\n2) DMS",
+      "hide": "product"
+    },
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
     }
   },
   {
@@ -3803,7 +4259,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "applied",
-    "front": "Draw or name the organic product(s) from Cyclohexene with CHCl₃, KOH.",
+    "front": "Draw the organic product(s) for the reagents shown. Include relevant regiochemistry and stereochemistry; show both enantiomers when a pair forms.",
     "back": "7,7-Dichlorobicyclo[4.1.0]heptane",
     "explanation": "Dichlorocyclopropanation.",
     "source": {
@@ -3824,8 +4280,13 @@
       }
     },
     "reaction": {
-      "prompt": "Draw the organic product(s).",
-      "reagents": "CHCl₃, KOH"
+      "prompt": "Draw the organic product(s) for the reagents shown. Include relevant regiochemistry and stereochemistry; show both enantiomers when a pair forms.",
+      "reagents": "CHCl₃, KOH",
+      "hide": "product"
+    },
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
     }
   },
   {
@@ -3834,7 +4295,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "applied",
-    "front": "Draw or name the organic product(s) from Cyclohexene with CH₂I₂, Zn(Cu), ether.",
+    "front": "Draw the organic product(s) for the reagents shown. Include relevant regiochemistry and stereochemistry; show both enantiomers when a pair forms.",
     "back": "Bicyclo[4.1.0]heptane",
     "explanation": "Simmons–Smith cyclopropanation.",
     "source": {
@@ -3855,8 +4316,13 @@
       }
     },
     "reaction": {
-      "prompt": "Draw the organic product(s).",
-      "reagents": "CH₂I₂, Zn(Cu), ether"
+      "prompt": "Draw the organic product(s) for the reagents shown. Include relevant regiochemistry and stereochemistry; show both enantiomers when a pair forms.",
+      "reagents": "CH₂I₂, Zn(Cu), ether",
+      "hide": "product"
+    },
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
     }
   },
   {
@@ -3865,7 +4331,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "applied",
-    "front": "Draw or name the organic product(s) from 1-Butene with 1) O₃; 2) Zn/H₃O⁺.",
+    "front": "Draw the organic product(s) for the reagents shown. Include relevant regiochemistry and stereochemistry; show both enantiomers when a pair forms.",
     "back": "Propanal and formaldehyde",
     "explanation": "Reductive ozonolysis (zinc workup).",
     "source": {
@@ -3886,8 +4352,13 @@
       }
     },
     "reaction": {
-      "prompt": "Draw the organic product(s).",
-      "reagents": "1) O₃\n2) Zn/H₃O⁺"
+      "prompt": "Draw the organic product(s) for the reagents shown. Include relevant regiochemistry and stereochemistry; show both enantiomers when a pair forms.",
+      "reagents": "1) O₃\n2) Zn/H₃O⁺",
+      "hide": "product"
+    },
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
     }
   },
   {
@@ -3896,7 +4367,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "applied",
-    "front": "Draw or name the organic product(s) from 1-Butene with KMnO₄, H₃O⁺.",
+    "front": "Draw the organic product(s) for the reagents shown. Include relevant regiochemistry and stereochemistry; show both enantiomers when a pair forms.",
     "back": "Propanoic acid and carbon dioxide",
     "explanation": "Oxidative cleavage.",
     "source": {
@@ -3917,8 +4388,13 @@
       }
     },
     "reaction": {
-      "prompt": "Draw the organic product(s).",
-      "reagents": "KMnO₄, H₃O⁺"
+      "prompt": "Draw the organic product(s) for the reagents shown. Include relevant regiochemistry and stereochemistry; show both enantiomers when a pair forms.",
+      "reagents": "KMnO₄, H₃O⁺",
+      "hide": "product"
+    },
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
     }
   },
   {
@@ -3967,7 +4443,12 @@
             "hide": "none"
           }
         }
-      ]
+      ],
+      "prompt": "Why do HBr alone and HBr with peroxide give different bromine positions on 1-butene?"
+    },
+    "frontReview": {
+      "task": "text-recall",
+      "reason": "Question is complete in words; all reaction diagrams are reserved for the answer."
     }
   },
   {
@@ -4017,7 +4498,12 @@
             "hide": "none"
           }
         }
-      ]
+      ],
+      "prompt": "Which Markovnikov hydration avoids carbocation rearrangement, and what gives the opposite OH position?"
+    },
+    "frontReview": {
+      "task": "text-recall",
+      "reason": "Question is complete in words; all reaction diagrams are reserved for the answer."
     }
   },
   {
@@ -4050,7 +4536,12 @@
       "reagents": "Br₂, H₂O",
       "hide": "none",
       "answerOnly": true,
-      "examples": []
+      "examples": [],
+      "prompt": "Which reagent combination in the DOCX can replace $\\ce{Br2/H2O}$ for bromohydrin formation, and where does OH go?"
+    },
+    "frontReview": {
+      "task": "text-recall",
+      "reason": "Question is complete in words; all reaction diagrams are reserved for the answer."
     }
   },
   {
@@ -4118,7 +4609,12 @@
             "hide": "none"
           }
         }
-      ]
+      ],
+      "prompt": "Starting with 1-methylcyclohexene, which sequences give a cis diol and which give a trans diol?"
+    },
+    "frontReview": {
+      "task": "text-recall",
+      "reason": "Question is complete in words; all reaction diagrams are reserved for the answer."
     }
   },
   {
@@ -4135,7 +4631,11 @@
     "prerequisites": [],
     "tags": [
       "Alkenes"
-    ]
+    ],
+    "frontReview": {
+      "task": "recall",
+      "reason": "Prompt supplies the cue and asks for information reserved for the back."
+    }
   },
   {
     "id": "oc.alkenes.compare.terminal-cleavage",
@@ -4183,7 +4683,12 @@
             "hide": "none"
           }
         }
-      ]
+      ],
+      "prompt": "What happens to the terminal $\\ce{CH2}$ carbon of 1-butene under reductive ozonolysis versus oxidative permanganate cleavage?"
+    },
+    "frontReview": {
+      "task": "text-recall",
+      "reason": "Question is complete in words; all reaction diagrams are reserved for the answer."
     }
   },
   {
@@ -4232,7 +4737,12 @@
             "hide": "none"
           }
         }
-      ]
+      ],
+      "prompt": "Which methods add CH₂ and CCl₂, respectively, across an alkene double bond?"
+    },
+    "frontReview": {
+      "task": "text-recall",
+      "reason": "Question is complete in words; all reaction diagrams are reserved for the answer."
     }
   },
   {
@@ -4241,8 +4751,8 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "basic",
-    "front": "For the illustrated diol, are the two OH groups on the same or opposite faces of the ring? Is the addition syn or anti?",
-    "back": "Same face (cis diol). The addition is syn.",
+    "front": "Read the drawn product: are the two OH groups on the same or opposite faces of the ring? Name that relationship (cis or trans).",
+    "back": "The OH groups are on the same face: a cis diol.",
     "source": {
       "note": "Chapter 8 #9"
     },
@@ -4254,8 +4764,12 @@
       "question": {
         "src": "structures/a09a-product.svg",
         "alt": "Skeletal product with wedges and dashes indicating the relative orientation of substituents",
-        "caption": "One enantiomer shown. Include its mirror image."
+        "caption": "Read the wedges and the relative substituent positions."
       }
+    },
+    "frontReview": {
+      "task": "read-structure",
+      "reason": "The product is intentionally given to test reading stereochemical notation, not predicting a reaction."
     }
   },
   {
@@ -4264,8 +4778,8 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "basic",
-    "front": "For the illustrated diol, are the two OH groups on the same or opposite faces of the ring? Is the net addition syn or anti?",
-    "back": "Opposite faces (trans diol). The net addition is anti.",
+    "front": "Read the drawn product: are the two OH groups on the same or opposite faces of the ring? Name that relationship (cis or trans).",
+    "back": "The OH groups are on opposite faces: a trans diol.",
     "source": {
       "note": "Chapter 8 #8"
     },
@@ -4277,8 +4791,12 @@
       "question": {
         "src": "structures/a08-product.svg",
         "alt": "Skeletal product with wedges and dashes indicating the relative orientation of substituents",
-        "caption": "One enantiomer shown. Include its mirror image."
+        "caption": "Read the wedges and the relative substituent positions."
       }
+    },
+    "frontReview": {
+      "task": "read-structure",
+      "reason": "The product is intentionally given to test reading stereochemical notation, not predicting a reaction."
     }
   },
   {
@@ -4287,7 +4805,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "basic",
-    "front": "Which original alkene carbon bears OH in this halohydrin, and how is OH oriented relative to Br?",
+    "front": "Read the drawn product: is OH attached to the methyl-bearing ring carbon or its neighbor, and are OH and Br cis or trans?",
     "back": "OH is on the more substituted carbon, the one bearing methyl. OH and Br are on opposite faces (anti addition).",
     "source": {
       "note": "Chapter 8 #7"
@@ -4302,6 +4820,10 @@
         "alt": "Skeletal product with wedges and dashes indicating the relative orientation of substituents",
         "caption": "One enantiomer shown. Include its mirror image."
       }
+    },
+    "frontReview": {
+      "task": "read-structure",
+      "reason": "This asks for interpretation of a supplied product, not a reaction prediction."
     }
   },
   {
@@ -4310,7 +4832,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "applied",
-    "front": "What does ROOR mean above the arrow?",
+    "front": "In a reaction scheme labeled HBr, ROOR, what does ROOR mean and what role does it play?",
     "back": "A peroxide. It initiates the radical-chain addition of HBr in this reaction.",
     "source": {
       "note": "Chapter 8 reaction chart, annotated page · #2"
@@ -4319,7 +4841,11 @@
     "tags": [
       "Alkenes",
       "Chapter 8 annotated chart"
-    ]
+    ],
+    "frontReview": {
+      "task": "recall",
+      "reason": "Prompt supplies the cue and asks for information reserved for the back."
+    }
   },
   {
     "id": "oc.ch8.annotated.vicinal-draw",
@@ -4347,6 +4873,10 @@
         "alt": "trans-1,2-Dibromo-1-methylcyclohexane, both enantiomers",
         "caption": "One enantiomer shown."
       }
+    },
+    "frontReview": {
+      "task": "read-structure",
+      "reason": "Supplied structure is the evidence for naming, locating a bond, or explaining a change."
     }
   },
   {
@@ -4371,6 +4901,10 @@
         "alt": "Ring bearing adjacent OH and Br substituents",
         "caption": "One stereoisomer shown."
       }
+    },
+    "frontReview": {
+      "task": "read-structure",
+      "reason": "Supplied structure is the evidence for naming, locating a bond, or explaining a change."
     }
   },
   {
@@ -4379,7 +4913,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "applied",
-    "front": "Draw the product. Show the position of OH. Starting material: 1-methylcyclohexene. A is the methyl-bearing alkene carbon. B is the neighboring alkene carbon. Reagents: H₃O⁺.",
+    "front": "Draw the product. Show the position of OH.",
     "back": "OH attaches at A, the methyl-bearing carbon. The product is 1-methylcyclohexan-1-ol.",
     "source": {
       "note": "Chapter 8 reaction chart, annotated page · #3"
@@ -4404,6 +4938,10 @@
       "prompt": "Draw the product. Show the position of OH.",
       "reagents": "H₃O⁺",
       "hide": "product"
+    },
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
     }
   },
   {
@@ -4412,7 +4950,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "applied",
-    "front": "Which reagents give the product shown? Give the steps in order. Starting material: 1-methylcyclohexene. A is the methyl-bearing alkene carbon. B is the neighboring alkene carbon. Product shown: trans-2-Methylcyclohexan-1-ol, both enantiomers.",
+    "front": "Which reagents give the product shown? Give the steps in order.",
     "back": "1. BH₃ · THF\n2. H₂O₂, NaOH",
     "source": {
       "note": "Chapter 8 reaction chart, annotated page · #4"
@@ -4438,6 +4976,10 @@
       "prompt": "Which reagents give the product shown? Give the steps in order.",
       "reagents": "1) BH₃·THF\n2) H₂O₂, NaOH",
       "hide": "reagents"
+    },
+    "frontReview": {
+      "task": "choose-reagents",
+      "reason": "Starting structure and target product are intentional givens; reagent labels are withheld."
     }
   },
   {
@@ -4446,7 +4988,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "applied",
-    "front": "Name the reaction shown. Starting material: 1-methylcyclohexene. A is the methyl-bearing alkene carbon. B is the neighboring alkene carbon. Product shown: 1-Methylcyclohexan-1-ol. Reagents: 1) Hg(OAc)₂, H₂O\n2) NaBH₄.",
+    "front": "Name the reaction shown.",
     "back": "Oxymercuration–demercuration.",
     "source": {
       "note": "Chapter 8 reaction chart, annotated page · #3"
@@ -4471,6 +5013,10 @@
       "prompt": "Name the reaction shown.",
       "reagents": "1) Hg(OAc)₂, H₂O\n2) NaBH₄",
       "hide": "none"
+    },
+    "frontReview": {
+      "task": "identify-process",
+      "reason": "The completed scheme is the evidence; the reaction name is withheld."
     }
   },
   {
@@ -4479,7 +5025,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "applied",
-    "front": "Does Br attach to carbon A or B? Name the regiochemical pattern. Starting material: 1-methylcyclohexene. A is the methyl-bearing alkene carbon. B is the neighboring alkene carbon. Product shown: 1-Bromo-2-methylcyclohexane. Reagents: HBr, ROOR.",
+    "front": "Predict whether Br attaches to carbon A or B. Name the regiochemical orientation.",
     "back": "Br attaches to B, the less substituted original alkene carbon. This is anti-Markovnikov addition.",
     "source": {
       "note": "Chapter 8 reaction chart, annotated page · #2"
@@ -4501,9 +5047,13 @@
       }
     },
     "reaction": {
-      "prompt": "Does Br attach to carbon A or B? Name the regiochemical pattern.",
+      "prompt": "Predict whether Br attaches to carbon A or B. Name the regiochemical orientation.",
       "reagents": "HBr, ROOR",
-      "hide": "none"
+      "hide": "product"
+    },
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
     }
   },
   {
@@ -4512,7 +5062,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "applied",
-    "front": "Are OH and methyl cis or trans? Do H and OH add syn or anti? Starting material: 1-methylcyclohexene. A is the methyl-bearing alkene carbon. B is the neighboring alkene carbon. Product shown: trans-2-Methylcyclohexan-1-ol, both enantiomers. Reagents: 1) BH₃·THF\n2) H₂O₂, NaOH.",
+    "front": "Predict whether product OH and the original methyl group are cis or trans. Separately, do the newly added H and OH add syn or anti?",
     "back": "OH and methyl are trans. The two newly added groups, H and OH, add syn.",
     "source": {
       "note": "Chapter 8 reaction chart, annotated page · #4"
@@ -4535,9 +5085,13 @@
       }
     },
     "reaction": {
-      "prompt": "Are OH and methyl cis or trans? Do H and OH add syn or anti?",
+      "prompt": "Predict whether product OH and the original methyl group are cis or trans. Separately, do the newly added H and OH add syn or anti?",
       "reagents": "1) BH₃·THF\n2) H₂O₂, NaOH",
-      "hide": "none"
+      "hide": "product"
+    },
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
     }
   },
   {
@@ -4572,6 +5126,10 @@
       "reagents": "1) Hg(OAc)₂, H₂O\n2) NaBH₄",
       "hide": "none",
       "answerOnly": true
+    },
+    "frontReview": {
+      "task": "text-recall",
+      "reason": "Question is complete in words; all reaction diagrams are reserved for the answer."
     }
   },
   {
@@ -4580,7 +5138,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "applied",
-    "front": "Which carbon–carbon bond breaks? Draw the product. Starting material: 1-methylcyclohexene. A is the methyl-bearing alkene carbon. B is the neighboring alkene carbon. Reagents: 1) O₃\n2) DMS.",
+    "front": "Which carbon–carbon bond breaks? Draw the product.",
     "back": "The bond between A and B is cleaved and the ring opens. A becomes the ketone carbonyl and B becomes the aldehyde carbonyl in a single molecule, 6-oxoheptanal.",
     "source": {
       "note": "Chapter 8 reaction chart, annotated page · #10"
@@ -4605,6 +5163,10 @@
       "prompt": "Which carbon–carbon bond breaks? Draw the product.",
       "reagents": "1) O₃\n2) DMS",
       "hide": "product"
+    },
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
     }
   },
   {
@@ -4613,7 +5175,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "applied",
-    "front": "Without peroxide, does X attach to A or B? Name the regiochemical pattern. Starting material: 1-methylcyclohexene. A is the methyl-bearing alkene carbon. B is the neighboring alkene carbon. Product shown: 1-Bromo-1-methylcyclohexane. Reagents: HBr (no peroxide).",
+    "front": "With the shown reagents, predict whether the halogen attaches to A or B. Name the regiochemical orientation.",
     "back": "X attaches at A, the more substituted original alkene carbon. This is Markovnikov addition. The drawing uses Br as an example of X.",
     "source": {
       "note": "Chapter 8 reaction chart, annotated page · #1"
@@ -4635,9 +5197,13 @@
       }
     },
     "reaction": {
-      "prompt": "Without peroxide, does X attach to A or B? Name the regiochemical pattern.",
+      "prompt": "With the shown reagents, predict whether the halogen attaches to A or B. Name the regiochemical orientation.",
       "reagents": "HBr (no peroxide)",
-      "hide": "none"
+      "hide": "product"
+    },
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
     }
   },
   {
@@ -4646,7 +5212,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "applied",
-    "front": "Do the two hydrogen atoms add on the same face or opposite faces of the alkene? Starting material: 1-methylcyclohexene. A is the methyl-bearing alkene carbon. B is the neighboring alkene carbon. Product shown: Methylcyclohexane. Reagents: H₂, Pt.",
+    "front": "Predict whether the two new H atoms add to the same or opposite faces of the alkene.",
     "back": "Same face. Catalytic hydrogenation is syn addition. The saturated product here is methylcyclohexane.",
     "source": {
       "note": "Chapter 8 reaction chart, annotated page · #5"
@@ -4668,9 +5234,13 @@
       }
     },
     "reaction": {
-      "prompt": "Do the two hydrogen atoms add on the same face or opposite faces of the alkene?",
+      "prompt": "Predict whether the two new H atoms add to the same or opposite faces of the alkene.",
       "reagents": "H₂, Pt",
-      "hide": "none"
+      "hide": "product"
+    },
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
     }
   },
   {
@@ -4679,7 +5249,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "applied",
-    "front": "Are the two new Br groups cis or trans? Is the addition syn or anti? Starting material: 1-methylcyclohexene. A is the methyl-bearing alkene carbon. B is the neighboring alkene carbon. Product shown: trans-1,2-Dibromo-1-methylcyclohexane, both enantiomers. Reagents: Br₂.",
+    "front": "Predict whether the two new Br groups are cis or trans on the ring. Is the addition syn or anti?",
     "back": "The Br groups are trans on the ring. Bromination is anti addition.",
     "source": {
       "note": "Chapter 8 reaction chart, annotated page · #6"
@@ -4702,9 +5272,13 @@
       }
     },
     "reaction": {
-      "prompt": "Are the two new Br groups cis or trans? Is the addition syn or anti?",
+      "prompt": "Predict whether the two new Br groups are cis or trans on the ring. Is the addition syn or anti?",
       "reagents": "Br₂",
-      "hide": "none"
+      "hide": "product"
+    },
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
     }
   },
   {
@@ -4713,7 +5287,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "applied",
-    "front": "Which carbon receives OH, and is OH cis or trans to Br? Starting material: 1-methylcyclohexene. A is the methyl-bearing alkene carbon. B is the neighboring alkene carbon. Product shown: trans-2-Bromo-1-methylcyclohexan-1-ol, both enantiomers. Reagents: Br₂, H₂O.",
+    "front": "Predict which original alkene carbon receives OH, and whether OH and Br are cis or trans.",
     "back": "OH attaches at A, the more substituted carbon. Br attaches at B, on the opposite face. The addition is anti.",
     "source": {
       "note": "Chapter 8 reaction chart, annotated page · #7"
@@ -4736,9 +5310,13 @@
       }
     },
     "reaction": {
-      "prompt": "Which carbon receives OH, and is OH cis or trans to Br?",
+      "prompt": "Predict which original alkene carbon receives OH, and whether OH and Br are cis or trans.",
       "reagents": "Br₂, H₂O",
-      "hide": "none"
+      "hide": "product"
+    },
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
     }
   },
   {
@@ -4747,7 +5325,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "applied",
-    "front": "This sequence gives a vicinal diol. Are its OH groups cis or trans? Starting material: 1-methylcyclohexene. A is the methyl-bearing alkene carbon. B is the neighboring alkene carbon. Reagents: 1) RCO₃H\n2) H₃O⁺.",
+    "front": "Predict whether the two OH groups in the product are cis or trans on the ring. Explain using the reaction sequence.",
     "back": "Trans. Epoxidation followed by acid-catalyzed opening gives net anti dihydroxylation.",
     "source": {
       "note": "Chapter 8 reaction chart, annotated page · #8"
@@ -4770,9 +5348,13 @@
       }
     },
     "reaction": {
-      "prompt": "This sequence gives a vicinal diol. Are its OH groups cis or trans?",
+      "prompt": "Predict whether the two OH groups in the product are cis or trans on the ring. Explain using the reaction sequence.",
       "reagents": "1) RCO₃H\n2) H₃O⁺",
       "hide": "product"
+    },
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
     }
   },
   {
@@ -4781,7 +5363,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "applied",
-    "front": "This sequence gives a vicinal diol. Are its OH groups cis or trans? Starting material: 1-methylcyclohexene. A is the methyl-bearing alkene carbon. B is the neighboring alkene carbon. Reagents: 1) OsO₄\n2) NaHSO₃, H₂O.",
+    "front": "Predict whether the two OH groups in the product are cis or trans on the ring.",
     "back": "Cis. OsO₄ and the aqueous workup give syn dihydroxylation.",
     "source": {
       "note": "Chapter 8 reaction chart, annotated page · #9"
@@ -4804,9 +5386,13 @@
       }
     },
     "reaction": {
-      "prompt": "This sequence gives a vicinal diol. Are its OH groups cis or trans?",
+      "prompt": "Predict whether the two OH groups in the product are cis or trans on the ring.",
       "reagents": "1) OsO₄\n2) NaHSO₃, H₂O",
       "hide": "product"
+    },
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
     }
   },
   {
@@ -4815,7 +5401,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "applied",
-    "front": "What stereochemistry does cold basic KMnO₄ give in this dihydroxylation? Starting material: 1-methylcyclohexene. A is the methyl-bearing alkene carbon. B is the neighboring alkene carbon. Reagents: KMnO₄, NaOH, cold.",
+    "front": "Predict the relative faces of the two new OH groups and the product diol geometry.",
     "back": "Syn addition gives a cis vicinal diol.",
     "source": {
       "note": "Chapter 8 reaction chart, annotated page · #9"
@@ -4838,9 +5424,13 @@
       }
     },
     "reaction": {
-      "prompt": "What stereochemistry does cold basic KMnO₄ give in this dihydroxylation?",
+      "prompt": "Predict the relative faces of the two new OH groups and the product diol geometry.",
       "reagents": "KMnO₄, NaOH, cold",
       "hide": "product"
+    },
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
     }
   },
   {
@@ -4849,7 +5439,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "applied",
-    "front": "Which conditions preserve the bond between A and B? Draw the products for both arrows. 1-Butene with Cold KMnO₄, OH⁻/H₂O | 1-Butene with Oxidative KMnO₄, then H₃O⁺",
+    "front": "Which conditions preserve the bond between A and B? Draw the products for both arrows.",
     "back": "Cold, basic permanganate preserves A–B and adds two OH groups syn, giving butane-1,2-diol. Oxidative cleavage breaks A–B. A becomes CO₂ and B becomes the carboxyl carbon of propanoic acid.",
     "source": {
       "note": "Combined alkene and alkyne reaction chart (DOCX) · Alkene syn dihydroxylation and oxidative cleavage"
@@ -4894,6 +5484,10 @@
           }
         }
       ]
+    },
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
     }
   },
   {
@@ -4902,7 +5496,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "applied",
-    "front": "A classmate predicts formaldehyde from carbon A under both conditions. Which prediction is wrong? 1-Butene with 1. O₃\n2. Zn/H₃O⁺ | 1-Butene with Oxidative KMnO₄, then H₃O⁺",
+    "front": "A classmate predicts formaldehyde from carbon A under both conditions. Which prediction is wrong?",
     "back": "The oxidative permanganate prediction is wrong. A gives formaldehyde under reductive ozonolysis and CO₂ under oxidative permanganate cleavage. B gives propanal or propanoic acid, respectively.",
     "source": {
       "note": "Combined alkene and alkyne reaction chart (DOCX) · Reductive and oxidative cleavage of a terminal alkene"
@@ -4946,6 +5540,10 @@
           }
         }
       ]
+    },
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
     }
   },
   {
@@ -4954,7 +5552,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "applied",
-    "front": "Reductive ozonolysis gives propanal and formaldehyde. Reconstruct the original alkene. Propanal and methanal with Join the carbonyl carbon positions",
+    "front": "Reductive ozonolysis gives propanal and formaldehyde. Reconstruct the original alkene.",
     "back": "1-Butene. Remove the two carbonyl oxygens and join the labeled carbonyl carbons A and B with a double bond.",
     "source": {
       "note": "Combined alkene and alkyne reaction chart (DOCX) · Reductive ozonolysis of a terminal alkene"
@@ -4979,6 +5577,10 @@
       "reagents": "Join the carbonyl carbon positions",
       "hide": "product",
       "prompt": "Reductive ozonolysis gives propanal and formaldehyde. Reconstruct the original alkene."
+    },
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
     }
   },
   {
@@ -4987,7 +5589,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "applied",
-    "front": "Which reagents give each three-membered ring? Look at the two substituents on the new carbon. Cyclohexene → 7,7-Dichlorobicyclo[4.1.0]heptane | Cyclohexene → Bicyclo[4.1.0]heptane",
+    "front": "Which reagents give each three-membered ring? Look at the two substituents on the new carbon.",
     "back": "CHCl₃ and KOH generate dichlorocarbene, so the new carbon bears two Cl atoms. CH₂I₂ and Zn(Cu) in ether give the Simmons–Smith product, with a CH₂ as the new carbon.",
     "source": {
       "note": "Combined alkene and alkyne reaction chart (DOCX) · Dichlorocarbene and Simmons–Smith cyclopropanation"
@@ -5031,6 +5633,10 @@
           }
         }
       ]
+    },
+    "frontReview": {
+      "task": "choose-reagents",
+      "reason": "Starting structure and target product are intentional givens; reagent labels are withheld."
     }
   },
   {
@@ -5039,7 +5645,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "applied",
-    "front": "Which arrow gives a bromohydrin? What changes at the more substituted carbon A? 1-Methylcyclohexene, with A as the methyl-bearing alkene carbon with Br₂, nonnucleophilic medium | 1-Methylcyclohexene, with A as the methyl-bearing alkene carbon with Br₂, H₂O",
+    "front": "Which arrow gives a bromohydrin? What changes at the more substituted carbon A?",
     "back": "Br₂ in water gives the bromohydrin. Water opens the bromonium ion, placing OH at A and Br at B, with anti addition. Br₂ in a nonnucleophilic medium instead gives the vicinal dibromide.",
     "source": {
       "note": "Combined alkene and alkyne reaction chart (DOCX) · Alkene halogenation and halohydrin formation"
@@ -5085,6 +5691,10 @@
           }
         }
       ]
+    },
+    "frontReview": {
+      "task": "predict",
+      "reason": "Starting structures and conditions are given; products and their captions stay on the back."
     }
   },
   {
@@ -5093,7 +5703,7 @@
     "stage": 1,
     "topic": "Alkenes",
     "difficulty": "applied",
-    "front": "The target has OH at A and Br at B. Which alternative to Br₂ in water is listed in the combined chart? 1-Methylcyclohexene, with A as the methyl-bearing alkene carbon → Trans bromohydrin",
+    "front": "The target has OH at A and Br at B. Which alternative to Br₂ in water is listed in the combined chart?",
     "back": "NBS with water in DMSO. The target is the anti bromohydrin, with OH on the more substituted carbon A.",
     "source": {
       "note": "Combined alkene and alkyne reaction chart (DOCX) · Alternative halohydrin conditions"
@@ -5119,6 +5729,10 @@
       "reagents": "NBS, H₂O/DMSO",
       "hide": "reagents",
       "prompt": "The target has OH at A and Br at B. Which alternative to Br₂ in water is listed in the combined chart?"
+    },
+    "frontReview": {
+      "task": "choose-reagents",
+      "reason": "Starting structure and target product are intentional givens; reagent labels are withheld."
     }
   }
 ]

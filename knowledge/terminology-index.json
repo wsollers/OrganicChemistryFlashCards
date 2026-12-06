@@ -1,0 +1,2549 @@
+{
+  "scope": "Terms represented in the extracted notes and prerequisite explanations, not a claim of an independent audit of unavailable original documents.",
+  "newTerms": [
+    {
+      "id": "substrate",
+      "name": "Substrate",
+      "definition": "The starting molecule whose structure is being changed in a reaction.",
+      "example": [
+        "starting molecule",
+        "reagents",
+        "changed molecule"
+      ],
+      "category": "Mechanisms & reaction language",
+      "cardIds": [
+        "oc.term.substrate.term-to-definition",
+        "oc.term.substrate.definition-to-term"
+      ]
+    },
+    {
+      "id": "reagent",
+      "name": "Reagent",
+      "definition": "A substance supplied to cause a chemical change; it may supply atoms, remove atoms, or enable the transformation.",
+      "example": [
+        "C=C",
+        "HBr added",
+        "C–C with H and Br"
+      ],
+      "category": "Mechanisms & reaction language",
+      "cardIds": [
+        "oc.term.reagent.term-to-definition",
+        "oc.term.reagent.definition-to-term"
+      ]
+    },
+    {
+      "id": "product",
+      "name": "Product",
+      "definition": "A substance formed by the reaction. A reaction can produce more than one organic or inorganic substance.",
+      "example": [
+        "starting material",
+        "reaction",
+        "new substance"
+      ],
+      "category": "Mechanisms & reaction language",
+      "cardIds": [
+        "oc.term.product.term-to-definition",
+        "oc.term.product.definition-to-term"
+      ]
+    },
+    {
+      "id": "intermediate",
+      "name": "Reaction intermediate",
+      "definition": "A species formed in one step and consumed in a later step. It has a finite lifetime, unlike a transition state.",
+      "example": [
+        "starting material",
+        "short-lived species",
+        "final material"
+      ],
+      "category": "Mechanisms & reaction language",
+      "cardIds": [
+        "oc.term.intermediate.term-to-definition",
+        "oc.term.intermediate.definition-to-term"
+      ]
+    },
+    {
+      "id": "mechanism",
+      "name": "Reaction mechanism",
+      "definition": "A stepwise account of bond changes and electron movement that explains how reactants become products.",
+      "example": [
+        "electron movement",
+        "bond changes",
+        "products"
+      ],
+      "category": "Mechanisms & reaction language",
+      "cardIds": [
+        "oc.term.mechanism.term-to-definition",
+        "oc.term.mechanism.definition-to-term"
+      ]
+    },
+    {
+      "id": "nucleophile",
+      "name": "Nucleophile",
+      "definition": "An electron-pair donor that forms a bond to an electron-poor atom. Negative charge is common but not required; water can also act in this role.",
+      "example": [
+        "electron pair donor",
+        "electron-poor center",
+        "new bond"
+      ],
+      "category": "Mechanisms & reaction language",
+      "cardIds": [
+        "oc.term.nucleophile.term-to-definition",
+        "oc.term.nucleophile.definition-to-term"
+      ]
+    },
+    {
+      "id": "electrophile",
+      "name": "Electrophile",
+      "definition": "An electron-pair acceptor at the atom where a new bond forms. A positively charged carbon or a polarized neutral molecule can provide such a site.",
+      "example": [
+        "electron-poor center",
+        "accepts pair",
+        "new bond"
+      ],
+      "category": "Mechanisms & reaction language",
+      "cardIds": [
+        "oc.term.electrophile.term-to-definition",
+        "oc.term.electrophile.definition-to-term"
+      ]
+    },
+    {
+      "id": "carbocation",
+      "name": "Carbocation",
+      "definition": "An organic ion with a positively charged carbon. A typical three-coordinate carbon has an empty p orbital and can undergo rearrangement.",
+      "example": [
+        "three carbon bonds",
+        "C⁺",
+        "empty p orbital"
+      ],
+      "category": "Mechanisms & reaction language",
+      "cardIds": [
+        "oc.term.carbocation.term-to-definition",
+        "oc.term.carbocation.definition-to-term"
+      ]
+    },
+    {
+      "id": "carbanion",
+      "name": "Carbanion",
+      "definition": "An organic ion with a negatively charged carbon bearing an electron pair. It can act as a base or an electron-pair donor.",
+      "example": [
+        "carbon lone pair",
+        "C⁻",
+        "bond formation"
+      ],
+      "category": "Mechanisms & reaction language",
+      "cardIds": [
+        "oc.term.carbanion.term-to-definition",
+        "oc.term.carbanion.definition-to-term"
+      ]
+    },
+    {
+      "id": "radical",
+      "name": "Radical",
+      "definition": "A species with an unpaired electron. Radical-chain addition of HBr is different from the carbocation pathway.",
+      "example": [
+        "unpaired electron",
+        "C·",
+        "radical chain"
+      ],
+      "category": "Mechanisms & reaction language",
+      "cardIds": [
+        "oc.term.radical.term-to-definition",
+        "oc.term.radical.definition-to-term"
+      ]
+    },
+    {
+      "id": "radical-initiator",
+      "name": "Radical initiator",
+      "definition": "A substance that generates the first radicals needed to start a chain reaction, often by homolytic bond breaking.",
+      "example": [
+        "RO–OR",
+        "heat or light",
+        "2 RO·"
+      ],
+      "category": "Mechanisms & reaction language",
+      "cardIds": [
+        "oc.term.radical-initiator.term-to-definition",
+        "oc.term.radical-initiator.definition-to-term"
+      ]
+    },
+    {
+      "id": "homolysis",
+      "name": "Homolytic bond cleavage",
+      "definition": "Breaking a bond so that each fragment receives one of its two bonding electrons, producing radicals.",
+      "example": [
+        "A–B",
+        "one electron each",
+        "A· + B·"
+      ],
+      "category": "Mechanisms & reaction language",
+      "cardIds": [
+        "oc.term.homolysis.term-to-definition",
+        "oc.term.homolysis.definition-to-term"
+      ]
+    },
+    {
+      "id": "heterolysis",
+      "name": "Heterolytic bond cleavage",
+      "definition": "Breaking a bond so that one fragment receives both bonding electrons, producing ions from a neutral bond.",
+      "example": [
+        "A–B",
+        "both electrons to B",
+        "A⁺ + B⁻"
+      ],
+      "category": "Mechanisms & reaction language",
+      "cardIds": [
+        "oc.term.heterolysis.term-to-definition",
+        "oc.term.heterolysis.definition-to-term"
+      ]
+    },
+    {
+      "id": "halonium",
+      "name": "Halonium ion",
+      "definition": "A positively charged halogen bridging two carbon atoms in a three-membered intermediate; it helps explain anti addition during alkene halogenation.",
+      "example": [
+        "carbon 1",
+        "bridging X⁺",
+        "carbon 2"
+      ],
+      "category": "Mechanisms & reaction language",
+      "cardIds": [
+        "oc.term.halonium.term-to-definition",
+        "oc.term.halonium.definition-to-term"
+      ]
+    },
+    {
+      "id": "bromonium",
+      "name": "Bromonium ion",
+      "definition": "The bromine-bridged member of the halonium-ion family, formed during typical Br₂ addition to an alkene.",
+      "example": [
+        "C=C + Br₂",
+        "bridging Br⁺",
+        "ring opening"
+      ],
+      "category": "Mechanisms & reaction language",
+      "cardIds": [
+        "oc.term.bromonium.term-to-definition",
+        "oc.term.bromonium.definition-to-term"
+      ]
+    },
+    {
+      "id": "carbocation-rearrangement",
+      "name": "Carbocation rearrangement",
+      "definition": "A neighboring H or carbon group migrates with its bonding electrons, moving the positive charge and sometimes changing the carbon skeleton.",
+      "example": [
+        "adjacent H or group",
+        "1,2 shift",
+        "new C⁺ location"
+      ],
+      "category": "Mechanisms & reaction language",
+      "cardIds": [
+        "oc.term.carbocation-rearrangement.term-to-definition",
+        "oc.term.carbocation-rearrangement.definition-to-term"
+      ]
+    },
+    {
+      "id": "hydride-shift",
+      "name": "1,2-Hydride shift",
+      "definition": "Migration of H with its electron pair from a neighboring carbon to a carbocation center. The positive charge moves to the carbon that lost H.",
+      "example": [
+        "neighboring C–H",
+        "H and pair migrate",
+        "charge moves"
+      ],
+      "category": "Mechanisms & reaction language",
+      "cardIds": [
+        "oc.term.hydride-shift.term-to-definition",
+        "oc.term.hydride-shift.definition-to-term"
+      ]
+    },
+    {
+      "id": "alkyl-shift",
+      "name": "1,2-Alkyl shift",
+      "definition": "Migration of a carbon substituent with its bonding pair to a neighboring carbocation, changing connectivity and moving the positive charge.",
+      "example": [
+        "neighboring C–C",
+        "group migrates",
+        "new carbon skeleton"
+      ],
+      "category": "Mechanisms & reaction language",
+      "cardIds": [
+        "oc.term.alkyl-shift.term-to-definition",
+        "oc.term.alkyl-shift.definition-to-term"
+      ]
+    },
+    {
+      "id": "leaving-group",
+      "name": "Leaving group",
+      "definition": "An atom or group that departs with the bonding electron pair during substitution or elimination.",
+      "example": [
+        "C–Br",
+        "bond pair leaves",
+        "Br⁻"
+      ],
+      "category": "Mechanisms & reaction language",
+      "cardIds": [
+        "oc.term.leaving-group.term-to-definition",
+        "oc.term.leaving-group.definition-to-term"
+      ]
+    },
+    {
+      "id": "sn2",
+      "name": "SN2 substitution",
+      "definition": "A concerted substitution in which an electron-pair donor attacks as a leaving group departs. Backside attack inverts a stereogenic reaction center.",
+      "example": [
+        "Nu⁻ + C–X",
+        "one concerted step",
+        "C–Nu + X⁻"
+      ],
+      "category": "Mechanisms & reaction language",
+      "cardIds": [
+        "oc.term.sn2.term-to-definition",
+        "oc.term.sn2.definition-to-term"
+      ]
+    },
+    {
+      "id": "e2",
+      "name": "E2 elimination",
+      "definition": "A concerted elimination in which a base removes a β hydrogen while a leaving group departs and a double bond forms; anti-periplanar geometry is usually favored.",
+      "example": [
+        "base removes H",
+        "X leaves",
+        "C=C forms"
+      ],
+      "category": "Mechanisms & reaction language",
+      "cardIds": [
+        "oc.term.e2.term-to-definition",
+        "oc.term.e2.definition-to-term"
+      ]
+    },
+    {
+      "id": "dehydrohalogenation",
+      "name": "Dehydrohalogenation",
+      "definition": "Elimination of H and halogen from a substrate to create a multiple bond; two such eliminations can make an alkyne.",
+      "example": [
+        "C–C with H and X",
+        "loss of HX",
+        "C=C"
+      ],
+      "category": "Mechanisms & reaction language",
+      "cardIds": [
+        "oc.term.dehydrohalogenation.term-to-definition",
+        "oc.term.dehydrohalogenation.definition-to-term"
+      ]
+    },
+    {
+      "id": "alkylation",
+      "name": "Alkylation",
+      "definition": "Introducing an alkyl group into a molecule. Acetylide reaction with an appropriate alkyl halide forms a new carbon–carbon bond.",
+      "example": [
+        "R–C≡C⁻",
+        "CH₃–I",
+        "R–C≡C–CH₃"
+      ],
+      "category": "Mechanisms & reaction language",
+      "cardIds": [
+        "oc.term.alkylation.term-to-definition",
+        "oc.term.alkylation.definition-to-term"
+      ]
+    },
+    {
+      "id": "cleavage",
+      "name": "Bond cleavage",
+      "definition": "Breaking a specified bond. Oxidative cleavage of an alkene breaks the bond between its original double-bond carbons, rather than merely lowering its bond order.",
+      "example": [
+        "C=C connection",
+        "connection broken",
+        "two C=O sites"
+      ],
+      "category": "Mechanisms & reaction language",
+      "cardIds": [
+        "oc.term.cleavage.term-to-definition",
+        "oc.term.cleavage.definition-to-term"
+      ]
+    },
+    {
+      "id": "ring-opening",
+      "name": "Ring opening",
+      "definition": "Breaking a ring bond to give a less cyclic or acyclic structure. Opening an epoxide and cleaving a cyclic alkene are different examples.",
+      "example": [
+        "closed ring",
+        "one bond broken",
+        "open structure"
+      ],
+      "category": "Mechanisms & reaction language",
+      "cardIds": [
+        "oc.term.ring-opening.term-to-definition",
+        "oc.term.ring-opening.definition-to-term"
+      ]
+    },
+    {
+      "id": "tautomer",
+      "name": "Tautomer",
+      "definition": "One of a pair of interconverting constitutional isomers that differ in proton position and double-bond placement, such as an enol and a carbonyl compound.",
+      "example": [
+        "C=C–OH",
+        "proton and π shift",
+        "C–C=O"
+      ],
+      "category": "Mechanisms & reaction language",
+      "cardIds": [
+        "oc.term.tautomer.term-to-definition",
+        "oc.term.tautomer.definition-to-term"
+      ]
+    },
+    {
+      "id": "resonance",
+      "name": "Resonance structures",
+      "definition": "Alternative electron-placement drawings of the same species with the same atom connectivity. They are not separate molecules in equilibrium.",
+      "example": [
+        "fixed atom positions",
+        "different electron marks",
+        "one species"
+      ],
+      "category": "Mechanisms & reaction language",
+      "cardIds": [
+        "oc.term.resonance.term-to-definition",
+        "oc.term.resonance.definition-to-term"
+      ]
+    },
+    {
+      "id": "protonation",
+      "name": "Protonation",
+      "definition": "Addition of H⁺ to a species by bonding to an available electron pair.",
+      "example": [
+        "electron pair",
+        "H⁺ added",
+        "new X–H bond"
+      ],
+      "category": "Mechanisms & reaction language",
+      "cardIds": [
+        "oc.term.protonation.term-to-definition",
+        "oc.term.protonation.definition-to-term"
+      ]
+    },
+    {
+      "id": "deprotonation",
+      "name": "Deprotonation",
+      "definition": "Removal of H⁺ by a base; the original bond electrons remain with the atom that was bonded to H.",
+      "example": [
+        "R–C≡C–H",
+        "base removes H⁺",
+        "R–C≡C⁻"
+      ],
+      "category": "Mechanisms & reaction language",
+      "cardIds": [
+        "oc.term.deprotonation.term-to-definition",
+        "oc.term.deprotonation.definition-to-term"
+      ]
+    },
+    {
+      "id": "acid",
+      "name": "Brønsted acid",
+      "definition": "A proton donor. Acidic hydration conditions supply H⁺ to activate an alkene or other reaction site.",
+      "example": [
+        "H–A",
+        "H⁺ transfer",
+        "A⁻"
+      ],
+      "category": "Mechanisms & reaction language",
+      "cardIds": [
+        "oc.term.acid.term-to-definition",
+        "oc.term.acid.definition-to-term"
+      ]
+    },
+    {
+      "id": "base",
+      "name": "Brønsted base",
+      "definition": "A proton acceptor. Amide ion can remove the terminal proton from an alkyne.",
+      "example": [
+        "NH₂⁻",
+        "accepts H⁺",
+        "NH₃"
+      ],
+      "category": "Mechanisms & reaction language",
+      "cardIds": [
+        "oc.term.base.term-to-definition",
+        "oc.term.base.definition-to-term"
+      ]
+    },
+    {
+      "id": "catalyst",
+      "name": "Catalyst",
+      "definition": "A species that provides a faster reaction pathway and is regenerated overall. It does not change the equilibrium constant.",
+      "example": [
+        "consumed in a step",
+        "regenerated later",
+        "used again"
+      ],
+      "category": "Mechanisms & reaction language",
+      "cardIds": [
+        "oc.term.catalyst.term-to-definition",
+        "oc.term.catalyst.definition-to-term"
+      ]
+    },
+    {
+      "id": "poisoned-catalyst",
+      "name": "Poisoned catalyst",
+      "definition": "A catalyst whose activity is deliberately reduced by additives, allowing a selective partial reaction such as stopping alkyne reduction at an alkene.",
+      "example": [
+        "active metal",
+        "activity reduced",
+        "partial reduction"
+      ],
+      "category": "Mechanisms & reaction language",
+      "cardIds": [
+        "oc.term.poisoned-catalyst.term-to-definition",
+        "oc.term.poisoned-catalyst.definition-to-term"
+      ]
+    },
+    {
+      "id": "solvent",
+      "name": "Solvent",
+      "definition": "The medium in which a reaction takes place. Its ability to dissolve, donate protons, or attack intermediates can affect the outcome.",
+      "example": [
+        "reactants dissolved",
+        "liquid medium",
+        "reaction environment"
+      ],
+      "category": "Mechanisms & reaction language",
+      "cardIds": [
+        "oc.term.solvent.term-to-definition",
+        "oc.term.solvent.definition-to-term"
+      ]
+    },
+    {
+      "id": "nonnucleophilic",
+      "name": "Nonnucleophilic medium",
+      "definition": "A reaction medium that does not significantly compete as an electron-pair donor to the relevant intermediate under the conditions used.",
+      "example": [
+        "Br₂ + alkene",
+        "medium does not attack",
+        "Br on both carbons"
+      ],
+      "category": "Mechanisms & reaction language",
+      "cardIds": [
+        "oc.term.nonnucleophilic.term-to-definition",
+        "oc.term.nonnucleophilic.definition-to-term"
+      ]
+    },
+    {
+      "id": "workup",
+      "name": "Workup",
+      "definition": "Treatment after the principal reaction steps to quench reagents, convert intermediates, or isolate products. The workup can determine the final functional group.",
+      "example": [
+        "reaction mixture",
+        "water or other treatment",
+        "isolated product"
+      ],
+      "category": "Mechanisms & reaction language",
+      "cardIds": [
+        "oc.term.workup.term-to-definition",
+        "oc.term.workup.definition-to-term"
+      ]
+    },
+    {
+      "id": "reductive-workup",
+      "name": "Reductive workup",
+      "definition": "Post-reaction treatment with reducing conditions. Following alkene ozonolysis, it typically gives aldehydes or ketones instead of further oxidizing aldehydes.",
+      "example": [
+        "after O₃",
+        "DMS or Zn treatment",
+        "aldehyde or ketone"
+      ],
+      "category": "Mechanisms & reaction language",
+      "cardIds": [
+        "oc.term.reductive-workup.term-to-definition",
+        "oc.term.reductive-workup.definition-to-term"
+      ]
+    },
+    {
+      "id": "oxidant",
+      "name": "Oxidizing agent",
+      "definition": "A species that accepts electrons overall while another species is oxidized; in these notes it can introduce C–O bonds or cause oxidative cleavage.",
+      "example": [
+        "organic substrate",
+        "electron acceptor",
+        "oxidized product"
+      ],
+      "category": "Mechanisms & reaction language",
+      "cardIds": [
+        "oc.term.oxidant.term-to-definition",
+        "oc.term.oxidant.definition-to-term"
+      ]
+    },
+    {
+      "id": "reductant",
+      "name": "Reducing agent",
+      "definition": "A species that supplies reducing equivalents while another species is reduced, often increasing C–H bonding in the organic product.",
+      "example": [
+        "organic substrate",
+        "reducing equivalents",
+        "reduced product"
+      ],
+      "category": "Mechanisms & reaction language",
+      "cardIds": [
+        "oc.term.reductant.term-to-definition",
+        "oc.term.reductant.definition-to-term"
+      ]
+    },
+    {
+      "id": "concerted",
+      "name": "Concerted reaction",
+      "definition": "A reaction step in which the relevant bond changes occur in a single elementary event, without a discrete intermediate between those changes.",
+      "example": [
+        "bond formation",
+        "one event",
+        "bond breaking"
+      ],
+      "category": "Mechanisms & reaction language",
+      "cardIds": [
+        "oc.term.concerted.term-to-definition",
+        "oc.term.concerted.definition-to-term"
+      ]
+    },
+    {
+      "id": "stepwise",
+      "name": "Stepwise reaction",
+      "definition": "A transformation proceeding through multiple elementary steps with at least one intermediate between reactants and products.",
+      "example": [
+        "reactants",
+        "intermediate",
+        "products"
+      ],
+      "category": "Mechanisms & reaction language",
+      "cardIds": [
+        "oc.term.stepwise.term-to-definition",
+        "oc.term.stepwise.definition-to-term"
+      ]
+    },
+    {
+      "id": "transition-state",
+      "name": "Transition state",
+      "definition": "The highest-energy configuration along an elementary reaction step; it is not an isolable reaction intermediate.",
+      "example": [
+        "reactants",
+        "energy maximum",
+        "products"
+      ],
+      "category": "Mechanisms & reaction language",
+      "cardIds": [
+        "oc.term.transition-state.term-to-definition",
+        "oc.term.transition-state.definition-to-term"
+      ]
+    },
+    {
+      "id": "chain-reaction",
+      "name": "Chain reaction",
+      "definition": "A sequence in which a reactive species is regenerated during propagation, allowing many substrate molecules to react after initiation.",
+      "example": [
+        "initiation",
+        "repeated propagation",
+        "termination"
+      ],
+      "category": "Mechanisms & reaction language",
+      "cardIds": [
+        "oc.term.chain-reaction.term-to-definition",
+        "oc.term.chain-reaction.definition-to-term"
+      ]
+    },
+    {
+      "id": "initiation",
+      "name": "Initiation",
+      "definition": "The step or steps that generate the reactive carriers needed to begin a chain reaction.",
+      "example": [
+        "RO–OR",
+        "bond splits",
+        "radicals appear"
+      ],
+      "category": "Mechanisms & reaction language",
+      "cardIds": [
+        "oc.term.initiation.term-to-definition",
+        "oc.term.initiation.definition-to-term"
+      ]
+    },
+    {
+      "id": "propagation",
+      "name": "Propagation",
+      "definition": "Chain steps that consume a reactive carrier and generate another carrier, maintaining the chain.",
+      "example": [
+        "radical reacts",
+        "product forms",
+        "new radical"
+      ],
+      "category": "Mechanisms & reaction language",
+      "cardIds": [
+        "oc.term.propagation.term-to-definition",
+        "oc.term.propagation.definition-to-term"
+      ]
+    },
+    {
+      "id": "termination",
+      "name": "Termination",
+      "definition": "A step that removes reactive chain carriers without regenerating them, ending that chain.",
+      "example": [
+        "radical A",
+        "radical B",
+        "paired-electron product"
+      ],
+      "category": "Mechanisms & reaction language",
+      "cardIds": [
+        "oc.term.termination.term-to-definition",
+        "oc.term.termination.definition-to-term"
+      ]
+    },
+    {
+      "id": "regioisomer",
+      "name": "Regioisomer",
+      "definition": "One of the constitutional isomers differing in the position at which a reaction occurred, such as OH on one versus the other alkene carbon.",
+      "example": [
+        "OH on carbon 1",
+        "versus",
+        "OH on carbon 2"
+      ],
+      "category": "Mechanisms & reaction language",
+      "cardIds": [
+        "oc.term.regioisomer.term-to-definition",
+        "oc.term.regioisomer.definition-to-term"
+      ]
+    },
+    {
+      "id": "major-product",
+      "name": "Major product",
+      "definition": "The product formed in the greatest amount under the specified conditions. Showing it does not imply other products are impossible.",
+      "example": [
+        "product A: more",
+        "product B: less",
+        "compare amounts"
+      ],
+      "category": "Mechanisms & reaction language",
+      "cardIds": [
+        "oc.term.major-product.term-to-definition",
+        "oc.term.major-product.definition-to-term"
+      ]
+    },
+    {
+      "id": "minor-product",
+      "name": "Minor product",
+      "definition": "A product formed in a smaller amount than the main product under the same conditions.",
+      "example": [
+        "product A: more",
+        "product B: less",
+        "smaller fraction"
+      ],
+      "category": "Mechanisms & reaction language",
+      "cardIds": [
+        "oc.term.minor-product.term-to-definition",
+        "oc.term.minor-product.definition-to-term"
+      ]
+    },
+    {
+      "id": "equilibrium",
+      "name": "Chemical equilibrium",
+      "definition": "A dynamic state in which forward and reverse reaction rates are equal; concentrations remain constant but need not be equal.",
+      "example": [
+        "forward reaction",
+        "equal rates",
+        "reverse reaction"
+      ],
+      "category": "Mechanisms & reaction language",
+      "cardIds": [
+        "oc.term.equilibrium.term-to-definition",
+        "oc.term.equilibrium.definition-to-term"
+      ]
+    },
+    {
+      "id": "regioselectivity",
+      "name": "Regioselectivity",
+      "definition": "Preference for reaction at one of the possible positions in a molecule. It addresses where groups attach, rather than which face they approach.",
+      "example": [
+        "group on carbon 1",
+        "or",
+        "group on carbon 2"
+      ],
+      "category": "Stereochemistry & structure language",
+      "cardIds": [
+        "oc.term.regioselectivity.term-to-definition",
+        "oc.term.regioselectivity.definition-to-term"
+      ]
+    },
+    {
+      "id": "stereochemistry",
+      "name": "Stereochemistry",
+      "definition": "The three-dimensional arrangement of atoms and how that arrangement affects or results from reactions.",
+      "example": [
+        "same connectivity",
+        "different spatial layout",
+        "different behavior"
+      ],
+      "category": "Stereochemistry & structure language",
+      "cardIds": [
+        "oc.term.stereochemistry.term-to-definition",
+        "oc.term.stereochemistry.definition-to-term"
+      ]
+    },
+    {
+      "id": "stereoselectivity",
+      "name": "Stereoselectivity",
+      "definition": "Preferential formation of one stereoisomer over another from a given starting material.",
+      "example": [
+        "one starting material",
+        "unequal amounts",
+        "two stereoisomers"
+      ],
+      "category": "Stereochemistry & structure language",
+      "cardIds": [
+        "oc.term.stereoselectivity.term-to-definition",
+        "oc.term.stereoselectivity.definition-to-term"
+      ]
+    },
+    {
+      "id": "stereospecificity",
+      "name": "Stereospecificity",
+      "definition": "A relationship in which different substrate stereoisomers lead to different product stereoisomers because of the reaction pathway.",
+      "example": [
+        "substrate geometry A",
+        "distinct outcome",
+        "substrate geometry B"
+      ],
+      "category": "Stereochemistry & structure language",
+      "cardIds": [
+        "oc.term.stereospecificity.term-to-definition",
+        "oc.term.stereospecificity.definition-to-term"
+      ]
+    },
+    {
+      "id": "nonstereospecific",
+      "name": "Nonstereospecific reaction",
+      "definition": "A reaction that does not enforce a unique substrate-to-product stereochemical mapping. This does not necessarily mean every possible product forms equally.",
+      "example": [
+        "starting geometry",
+        "more than one outcome",
+        "check actual selectivity"
+      ],
+      "category": "Stereochemistry & structure language",
+      "cardIds": [
+        "oc.term.nonstereospecific.term-to-definition",
+        "oc.term.nonstereospecific.definition-to-term"
+      ]
+    },
+    {
+      "id": "cis",
+      "name": "Cis",
+      "definition": "Specified substituents lie on the same side of a ring or double bond where that comparison is defined. This describes a structure, not an addition mechanism.",
+      "example": [
+        "group above plane",
+        "same side",
+        "group above plane"
+      ],
+      "category": "Stereochemistry & structure language",
+      "cardIds": [
+        "oc.term.cis.term-to-definition",
+        "oc.term.cis.definition-to-term"
+      ]
+    },
+    {
+      "id": "trans",
+      "name": "Trans",
+      "definition": "Specified substituents lie on opposite sides of a ring or double bond where that comparison is defined. This is different from naming anti addition.",
+      "example": [
+        "group above plane",
+        "opposite sides",
+        "group below plane"
+      ],
+      "category": "Stereochemistry & structure language",
+      "cardIds": [
+        "oc.term.trans.term-to-definition",
+        "oc.term.trans.definition-to-term"
+      ]
+    },
+    {
+      "id": "e-geometry",
+      "name": "E alkene configuration",
+      "definition": "The higher-priority substituent on each double-bond carbon lies on the opposite side from the other higher-priority substituent, using CIP priority rules.",
+      "example": [
+        "high priority left: up",
+        "C=C",
+        "high priority right: down"
+      ],
+      "category": "Stereochemistry & structure language",
+      "cardIds": [
+        "oc.term.e-geometry.term-to-definition",
+        "oc.term.e-geometry.definition-to-term"
+      ]
+    },
+    {
+      "id": "z-geometry",
+      "name": "Z alkene configuration",
+      "definition": "The higher-priority substituents on the two double-bond carbons lie on the same side, using CIP priority rules.",
+      "example": [
+        "high priority left: up",
+        "C=C",
+        "high priority right: up"
+      ],
+      "category": "Stereochemistry & structure language",
+      "cardIds": [
+        "oc.term.z-geometry.term-to-definition",
+        "oc.term.z-geometry.definition-to-term"
+      ]
+    },
+    {
+      "id": "cip-priority",
+      "name": "CIP priority",
+      "definition": "A sequence-rule ranking of substituents for assigning stereochemical descriptors. Compare atomic numbers at the first point of difference, with special rules for isotopes and multiple bonds.",
+      "example": [
+        "compare attached atoms",
+        "first difference",
+        "rank substituents"
+      ],
+      "category": "Stereochemistry & structure language",
+      "cardIds": [
+        "oc.term.cip-priority.term-to-definition",
+        "oc.term.cip-priority.definition-to-term"
+      ]
+    },
+    {
+      "id": "stereoisomer",
+      "name": "Stereoisomer",
+      "definition": "A molecule with the same atom connectivity as another but a different spatial arrangement that defines a distinct isomer.",
+      "example": [
+        "same bonds",
+        "different 3D arrangement",
+        "distinct isomer"
+      ],
+      "category": "Stereochemistry & structure language",
+      "cardIds": [
+        "oc.term.stereoisomer.term-to-definition",
+        "oc.term.stereoisomer.definition-to-term"
+      ]
+    },
+    {
+      "id": "constitutional-isomer",
+      "name": "Constitutional isomer",
+      "definition": "A compound with the same molecular formula as another but different atom connectivity.",
+      "example": [
+        "same atom counts",
+        "different connections",
+        "different structure"
+      ],
+      "category": "Stereochemistry & structure language",
+      "cardIds": [
+        "oc.term.constitutional-isomer.term-to-definition",
+        "oc.term.constitutional-isomer.definition-to-term"
+      ]
+    },
+    {
+      "id": "enantiomer",
+      "name": "Enantiomer",
+      "definition": "One of two molecules that are mirror images and cannot be superimposed. An achiral starting material can produce a pair of these under achiral conditions.",
+      "example": [
+        "molecule",
+        "mirror image",
+        "cannot overlap"
+      ],
+      "category": "Stereochemistry & structure language",
+      "cardIds": [
+        "oc.term.enantiomer.term-to-definition",
+        "oc.term.enantiomer.definition-to-term"
+      ]
+    },
+    {
+      "id": "diastereomer",
+      "name": "Diastereomer",
+      "definition": "A stereoisomer that is not the mirror image of the other stereoisomer. Cis/trans pairs can belong to this category.",
+      "example": [
+        "same connectivity",
+        "not mirror images",
+        "different stereoisomers"
+      ],
+      "category": "Stereochemistry & structure language",
+      "cardIds": [
+        "oc.term.diastereomer.term-to-definition",
+        "oc.term.diastereomer.definition-to-term"
+      ]
+    },
+    {
+      "id": "racemic",
+      "name": "Racemic mixture",
+      "definition": "An equal-molar mixture of two enantiomers. Showing one enantiomer in a reaction scheme may stand for both when the stated conditions produce the pair.",
+      "example": [
+        "enantiomer A: 50%",
+        "enantiomer B: 50%",
+        "equal mixture"
+      ],
+      "category": "Stereochemistry & structure language",
+      "cardIds": [
+        "oc.term.racemic.term-to-definition",
+        "oc.term.racemic.definition-to-term"
+      ]
+    },
+    {
+      "id": "chiral",
+      "name": "Chiral",
+      "definition": "Not superimposable on the mirror image. A tetrahedral carbon with four different substituents is a common source of this property.",
+      "example": [
+        "object",
+        "mirror reflection",
+        "no perfect overlap"
+      ],
+      "category": "Stereochemistry & structure language",
+      "cardIds": [
+        "oc.term.chiral.term-to-definition",
+        "oc.term.chiral.definition-to-term"
+      ]
+    },
+    {
+      "id": "achiral",
+      "name": "Achiral",
+      "definition": "Superimposable on the mirror image. The absence of a labeled stereocenter alone is not a complete test for this property.",
+      "example": [
+        "object",
+        "mirror reflection",
+        "perfect overlap possible"
+      ],
+      "category": "Stereochemistry & structure language",
+      "cardIds": [
+        "oc.term.achiral.term-to-definition",
+        "oc.term.achiral.definition-to-term"
+      ]
+    },
+    {
+      "id": "stereocenter",
+      "name": "Stereogenic center",
+      "definition": "An atom where exchanging two substituents generates a stereoisomer; a tetrahedral carbon with four different groups is a common example.",
+      "example": [
+        "tetrahedral C",
+        "four different groups",
+        "swap two groups"
+      ],
+      "category": "Stereochemistry & structure language",
+      "cardIds": [
+        "oc.term.stereocenter.term-to-definition",
+        "oc.term.stereocenter.definition-to-term"
+      ]
+    },
+    {
+      "id": "wedge",
+      "name": "Solid-wedge bond",
+      "definition": "A drawing convention for a bond projecting toward the viewer from the drawing plane.",
+      "example": [
+        "drawing plane",
+        "bond toward viewer",
+        "solid triangle"
+      ],
+      "category": "Stereochemistry & structure language",
+      "cardIds": [
+        "oc.term.wedge.term-to-definition",
+        "oc.term.wedge.definition-to-term"
+      ]
+    },
+    {
+      "id": "dash",
+      "name": "Hashed-wedge bond",
+      "definition": "A drawing convention for a bond projecting away from the viewer behind the drawing plane.",
+      "example": [
+        "drawing plane",
+        "bond away from viewer",
+        "hashed triangle"
+      ],
+      "category": "Stereochemistry & structure language",
+      "cardIds": [
+        "oc.term.dash.term-to-definition",
+        "oc.term.dash.definition-to-term"
+      ]
+    },
+    {
+      "id": "skeletal",
+      "name": "Skeletal (bond-line) formula",
+      "definition": "A drawing in which unlabeled line ends and corners represent carbon atoms and carbon-bound H atoms are usually implied by valence; heteroatoms are shown.",
+      "example": [
+        "unlabeled corner = C",
+        "lines = bonds",
+        "H on C usually omitted"
+      ],
+      "category": "Stereochemistry & structure language",
+      "cardIds": [
+        "oc.term.skeletal.term-to-definition",
+        "oc.term.skeletal.definition-to-term"
+      ]
+    },
+    {
+      "id": "substituent",
+      "name": "Substituent",
+      "definition": "An atom or group attached to the main structural framework in the description being used; methyl on a ring is one example.",
+      "example": [
+        "main framework",
+        "attached group",
+        "CH₃ on a ring"
+      ],
+      "category": "Stereochemistry & structure language",
+      "cardIds": [
+        "oc.term.substituent.term-to-definition",
+        "oc.term.substituent.definition-to-term"
+      ]
+    },
+    {
+      "id": "more-substituted",
+      "name": "More substituted alkene carbon",
+      "definition": "The double-bond carbon bearing more directly attached carbon substituents compared with the other alkene carbon. Count carbon groups, not simply all non-H atoms.",
+      "example": [
+        "R₂C=CH₂",
+        "left: two C groups",
+        "right: zero C groups"
+      ],
+      "category": "Stereochemistry & structure language",
+      "cardIds": [
+        "oc.term.more-substituted.term-to-definition",
+        "oc.term.more-substituted.definition-to-term"
+      ]
+    },
+    {
+      "id": "primary-carbon",
+      "name": "Primary carbon",
+      "definition": "A carbon bonded directly to one other carbon. In a primary alkyl halide, this is the carbon bearing the halogen.",
+      "example": [
+        "R–CH₂–X",
+        "one C neighbor",
+        "count carbon neighbors"
+      ],
+      "category": "Stereochemistry & structure language",
+      "cardIds": [
+        "oc.term.primary-carbon.term-to-definition",
+        "oc.term.primary-carbon.definition-to-term"
+      ]
+    },
+    {
+      "id": "secondary-carbon",
+      "name": "Secondary carbon",
+      "definition": "A carbon bonded directly to two other carbons. A halogen-bearing carbon in R–CH(X)–R′ has this classification.",
+      "example": [
+        "R–CH(X)–R′",
+        "two C neighbors",
+        "count carbon neighbors"
+      ],
+      "category": "Stereochemistry & structure language",
+      "cardIds": [
+        "oc.term.secondary-carbon.term-to-definition",
+        "oc.term.secondary-carbon.definition-to-term"
+      ]
+    },
+    {
+      "id": "tertiary-carbon",
+      "name": "Tertiary carbon",
+      "definition": "A carbon bonded directly to three other carbons. A tertiary alkyl halide is usually unsuitable for acetylide SN2 alkylation.",
+      "example": [
+        "R₃C–X",
+        "three C neighbors",
+        "crowded reaction center"
+      ],
+      "category": "Stereochemistry & structure language",
+      "cardIds": [
+        "oc.term.tertiary-carbon.term-to-definition",
+        "oc.term.tertiary-carbon.definition-to-term"
+      ]
+    },
+    {
+      "id": "steric-hindrance",
+      "name": "Steric hindrance",
+      "definition": "Reduced access to a reaction site because nearby atoms or groups occupy space; it helps explain why crowded alkyl halides resist SN2 attack.",
+      "example": [
+        "incoming reagent",
+        "crowded carbon",
+        "blocked approach"
+      ],
+      "category": "Stereochemistry & structure language",
+      "cardIds": [
+        "oc.term.steric-hindrance.term-to-definition",
+        "oc.term.steric-hindrance.definition-to-term"
+      ]
+    },
+    {
+      "id": "sigma-bond",
+      "name": "Sigma bond",
+      "definition": "A bond with electron density along the internuclear axis; a single bond is normally of this type, and multiple bonds contain one of these components.",
+      "example": [
+        "nucleus",
+        "axial overlap",
+        "nucleus"
+      ],
+      "category": "Stereochemistry & structure language",
+      "cardIds": [
+        "oc.term.sigma-bond.term-to-definition",
+        "oc.term.sigma-bond.definition-to-term"
+      ]
+    },
+    {
+      "id": "pi-bond",
+      "name": "Pi bond",
+      "definition": "A bond component produced by sideways orbital overlap, with electron density on opposite sides of the internuclear axis.",
+      "example": [
+        "parallel p orbitals",
+        "sideways overlap",
+        "density above and below"
+      ],
+      "category": "Stereochemistry & structure language",
+      "cardIds": [
+        "oc.term.pi-bond.term-to-definition",
+        "oc.term.pi-bond.definition-to-term"
+      ]
+    },
+    {
+      "id": "sp",
+      "name": "sp hybridization",
+      "definition": "A localized bonding model with two hybrid orbitals arranged approximately 180° apart, as at the carbons of a simple alkyne.",
+      "example": [
+        "R–C≡C–R′",
+        "linear geometry",
+        "180°"
+      ],
+      "category": "Stereochemistry & structure language",
+      "cardIds": [
+        "oc.term.sp.term-to-definition",
+        "oc.term.sp.definition-to-term"
+      ]
+    },
+    {
+      "id": "sp2",
+      "name": "sp² hybridization",
+      "definition": "A localized bonding model with three coplanar hybrid orbitals and approximately 120° angles, as at a simple alkene carbon.",
+      "example": [
+        "three planar directions",
+        "120°",
+        "remaining p orbital"
+      ],
+      "category": "Stereochemistry & structure language",
+      "cardIds": [
+        "oc.term.sp2.term-to-definition",
+        "oc.term.sp2.definition-to-term"
+      ]
+    },
+    {
+      "id": "sp3",
+      "name": "sp³ hybridization",
+      "definition": "A localized bonding model with four approximately tetrahedral directions, as at a saturated carbon with four single bonds.",
+      "example": [
+        "four bond directions",
+        "tetrahedral",
+        "about 109.5°"
+      ],
+      "category": "Stereochemistry & structure language",
+      "cardIds": [
+        "oc.term.sp3.term-to-definition",
+        "oc.term.sp3.definition-to-term"
+      ]
+    },
+    {
+      "id": "saturated",
+      "name": "Saturated hydrocarbon",
+      "definition": "A hydrocarbon containing only carbon–carbon single bonds. A cycloalkane can be saturated even though it contains a ring.",
+      "example": [
+        "C–C–C",
+        "single C–C bonds",
+        "no C=C or C≡C"
+      ],
+      "category": "Stereochemistry & structure language",
+      "cardIds": [
+        "oc.term.saturated.term-to-definition",
+        "oc.term.saturated.definition-to-term"
+      ]
+    },
+    {
+      "id": "unsaturated",
+      "name": "Unsaturated hydrocarbon",
+      "definition": "A hydrocarbon containing carbon–carbon multiple bonding, such as an alkene or alkyne.",
+      "example": [
+        "C=C or C≡C",
+        "multiple bonding",
+        "addition possible"
+      ],
+      "category": "Stereochemistry & structure language",
+      "cardIds": [
+        "oc.term.unsaturated.term-to-definition",
+        "oc.term.unsaturated.definition-to-term"
+      ]
+    },
+    {
+      "id": "alkane",
+      "name": "Alkane",
+      "definition": "An acyclic saturated hydrocarbon with only single bonds. These are products of complete hydrogenation of simple alkenes or alkynes.",
+      "example": [
+        "CH₃–CH₂–CH₃",
+        "C–C single bonds",
+        "hydrocarbon"
+      ],
+      "category": "Stereochemistry & structure language",
+      "cardIds": [
+        "oc.term.alkane.term-to-definition",
+        "oc.term.alkane.definition-to-term"
+      ]
+    },
+    {
+      "id": "enol",
+      "name": "Enol",
+      "definition": "A compound with OH directly attached to a carbon of a C=C bond. It can interconvert with a carbonyl compound by tautomerization.",
+      "example": [
+        "C=C–OH",
+        "OH on alkene carbon",
+        "carbonyl tautomer"
+      ],
+      "category": "Stereochemistry & structure language",
+      "cardIds": [
+        "oc.term.enol.term-to-definition",
+        "oc.term.enol.definition-to-term"
+      ]
+    },
+    {
+      "id": "acetylide",
+      "name": "Acetylide anion",
+      "definition": "The carbon-centered conjugate base obtained by removing H⁺ from a terminal alkyne; it can form a C–C bond with a suitable alkyl halide.",
+      "example": [
+        "R–C≡C–H",
+        "remove H⁺",
+        "R–C≡C⁻"
+      ],
+      "category": "Stereochemistry & structure language",
+      "cardIds": [
+        "oc.term.acetylide.term-to-definition",
+        "oc.term.acetylide.definition-to-term"
+      ]
+    },
+    {
+      "id": "vinyl-halide",
+      "name": "Vinyl halide",
+      "definition": "A compound with halogen directly attached to a double-bond carbon. One HX addition to an alkyne can produce this class.",
+      "example": [
+        "R–C(X)=CH₂",
+        "X bonded to sp² C",
+        "C=C remains"
+      ],
+      "category": "Stereochemistry & structure language",
+      "cardIds": [
+        "oc.term.vinyl-halide.term-to-definition",
+        "oc.term.vinyl-halide.definition-to-term"
+      ]
+    },
+    {
+      "id": "allylic",
+      "name": "Allylic position",
+      "definition": "A position adjacent to a carbon–carbon double bond, rather than on one of the double-bond carbons.",
+      "example": [
+        "C=C–C",
+        "adjacent saturated C",
+        "not the C=C atom"
+      ],
+      "category": "Stereochemistry & structure language",
+      "cardIds": [
+        "oc.term.allylic.term-to-definition",
+        "oc.term.allylic.definition-to-term"
+      ]
+    },
+    {
+      "id": "halohydrin",
+      "name": "Halohydrin",
+      "definition": "A compound bearing OH and a halogen on adjacent carbons, such as the product of alkene treatment with Br₂ in water.",
+      "example": [
+        "R–CH(OH)–CH₂Br",
+        "OH and Br",
+        "neighboring carbons"
+      ],
+      "category": "Stereochemistry & structure language",
+      "cardIds": [
+        "oc.term.halohydrin.term-to-definition",
+        "oc.term.halohydrin.definition-to-term"
+      ]
+    },
+    {
+      "id": "diol",
+      "name": "Diol",
+      "definition": "A compound containing two alcohol OH groups. A vicinal member has the OH groups on neighboring carbons.",
+      "example": [
+        "HO–CH₂–CH₂–OH",
+        "two OH groups",
+        "alcohol functions"
+      ],
+      "category": "Stereochemistry & structure language",
+      "cardIds": [
+        "oc.term.diol.term-to-definition",
+        "oc.term.diol.definition-to-term"
+      ]
+    },
+    {
+      "id": "geminal-dihalide",
+      "name": "Geminal dihalide",
+      "definition": "A compound with two halogens on the same carbon; excess HX addition to a terminal alkyne commonly gives this arrangement.",
+      "example": [
+        "R–C(X)₂–CH₃",
+        "two X atoms",
+        "same carbon"
+      ],
+      "category": "Stereochemistry & structure language",
+      "cardIds": [
+        "oc.term.geminal-dihalide.term-to-definition",
+        "oc.term.geminal-dihalide.definition-to-term"
+      ]
+    },
+    {
+      "id": "vicinal-dihalide",
+      "name": "Vicinal dihalide",
+      "definition": "A compound with halogens on adjacent carbons; alkene halogenation commonly gives this arrangement.",
+      "example": [
+        "R–CH(X)–CH₂X",
+        "one X on each",
+        "neighboring carbons"
+      ],
+      "category": "Stereochemistry & structure language",
+      "cardIds": [
+        "oc.term.vicinal-dihalide.term-to-definition",
+        "oc.term.vicinal-dihalide.definition-to-term"
+      ]
+    },
+    {
+      "id": "r-symbol",
+      "name": "R and R′ in a structure",
+      "definition": "Placeholders for carbon-containing groups in these schemes. A prime distinguishes labels; it does not require the groups to be different. This use of R is not an absolute-configuration descriptor.",
+      "example": [
+        "R–C≡C–R′",
+        "unspecified carbon groups",
+        "focus on reactive bond"
+      ],
+      "category": "Reagents & notation",
+      "cardIds": [
+        "oc.term.r-symbol.term-to-definition",
+        "oc.term.r-symbol.definition-to-term"
+      ]
+    },
+    {
+      "id": "x-symbol",
+      "name": "X in a reaction scheme",
+      "definition": "A placeholder for a halogen. Which halogens are allowed depends on the reaction; a generic X does not mean every halogen behaves identically.",
+      "example": [
+        "R–X",
+        "halogen placeholder",
+        "check reaction scope"
+      ],
+      "category": "Reagents & notation",
+      "cardIds": [
+        "oc.term.x-symbol.term-to-definition",
+        "oc.term.x-symbol.definition-to-term"
+      ]
+    },
+    {
+      "id": "x2-symbol",
+      "name": "X₂",
+      "definition": "A diatomic halogen reagent; Br₂ and Cl₂ are the usual alkene/alkyne addition reagents in these schemes.",
+      "example": [
+        "X–X",
+        "two halogen atoms",
+        "Br₂ or Cl₂"
+      ],
+      "category": "Reagents & notation",
+      "cardIds": [
+        "oc.term.x2-symbol.term-to-definition",
+        "oc.term.x2-symbol.definition-to-term"
+      ]
+    },
+    {
+      "id": "hx-symbol",
+      "name": "HX",
+      "definition": "A hydrogen halide. Distinguish adding H and X from adding two X atoms using X₂.",
+      "example": [
+        "H–X",
+        "H plus halogen",
+        "compare X–X"
+      ],
+      "category": "Reagents & notation",
+      "cardIds": [
+        "oc.term.hx-symbol.term-to-definition",
+        "oc.term.hx-symbol.definition-to-term"
+      ]
+    },
+    {
+      "id": "equivalent",
+      "name": "Molar equivalent (equiv.)",
+      "definition": "An amount expressed relative to a chosen reactant: one equivalent means one mole per mole of that reference substance.",
+      "example": [
+        "1 mol substrate",
+        "1 mol reagent",
+        "1 equiv."
+      ],
+      "category": "Reagents & notation",
+      "cardIds": [
+        "oc.term.equivalent.term-to-definition",
+        "oc.term.equivalent.definition-to-term"
+      ]
+    },
+    {
+      "id": "excess",
+      "name": "Excess reagent (xs)",
+      "definition": "More reagent than the specified stoichiometric requirement or reference amount. It often allows repeated additions rather than stopping after one.",
+      "example": [
+        "1 mol substrate",
+        "more reagent supplied",
+        "further reaction possible"
+      ],
+      "category": "Reagents & notation",
+      "cardIds": [
+        "oc.term.excess.term-to-definition",
+        "oc.term.excess.definition-to-term"
+      ]
+    },
+    {
+      "id": "steps",
+      "name": "Numbered reaction steps",
+      "definition": "A sequence of treatments applied in the indicated order. They are not necessarily mixed together at the start.",
+      "example": [
+        "1) first treatment",
+        "2) second treatment",
+        "order matters"
+      ],
+      "category": "Reagents & notation",
+      "cardIds": [
+        "oc.term.steps.term-to-definition",
+        "oc.term.steps.definition-to-term"
+      ]
+    },
+    {
+      "id": "aqueous",
+      "name": "Aqueous (aq)",
+      "definition": "Dissolved in water or conducted in a water-containing medium. Water may act as solvent, reagent, or both.",
+      "example": [
+        "solute",
+        "H₂O medium",
+        "aq"
+      ],
+      "category": "Reagents & notation",
+      "cardIds": [
+        "oc.term.aqueous.term-to-definition",
+        "oc.term.aqueous.definition-to-term"
+      ]
+    },
+    {
+      "id": "liquid-ammonia",
+      "name": "NH₃(l)",
+      "definition": "Liquid ammonia, the medium used in dissolving-metal alkyne reduction. The state symbol means liquid; this is not the same as aqueous ammonia.",
+      "example": [
+        "NH₃",
+        "liquid state",
+        "Na reduction medium"
+      ],
+      "category": "Reagents & notation",
+      "cardIds": [
+        "oc.term.liquid-ammonia.term-to-definition",
+        "oc.term.liquid-ammonia.definition-to-term"
+      ]
+    },
+    {
+      "id": "roor",
+      "name": "ROOR",
+      "definition": "An organic peroxide formula containing an O–O bond. Suitable peroxides can initiate radical HBr addition.",
+      "example": [
+        "R–O–O–R",
+        "weak O–O bond",
+        "radical initiation"
+      ],
+      "category": "Reagents & notation",
+      "cardIds": [
+        "oc.term.roor.term-to-definition",
+        "oc.term.roor.definition-to-term"
+      ]
+    },
+    {
+      "id": "hbr",
+      "name": "HBr",
+      "definition": "Hydrogen bromide. Without radical initiators, simple alkene addition usually follows the ionic Markovnikov pattern; peroxide conditions change the pathway.",
+      "example": [
+        "H–Br",
+        "H and Br addition",
+        "conditions matter"
+      ],
+      "category": "Reagents & notation",
+      "cardIds": [
+        "oc.term.hbr.term-to-definition",
+        "oc.term.hbr.definition-to-term"
+      ]
+    },
+    {
+      "id": "br2",
+      "name": "Br₂",
+      "definition": "Molecular bromine. In a nonnucleophilic medium it adds two Br atoms across an alkene; water can instead lead to a bromohydrin.",
+      "example": [
+        "Br–Br",
+        "two Br atoms",
+        "solvent changes outcome"
+      ],
+      "category": "Reagents & notation",
+      "cardIds": [
+        "oc.term.br2.term-to-definition",
+        "oc.term.br2.definition-to-term"
+      ]
+    },
+    {
+      "id": "h3o",
+      "name": "H₃O⁺",
+      "definition": "Hydronium ion, a way of representing acidic aqueous conditions and proton-transfer chemistry.",
+      "example": [
+        "H₃O⁺",
+        "acidic water",
+        "proton transfer"
+      ],
+      "category": "Reagents & notation",
+      "cardIds": [
+        "oc.term.h3o.term-to-definition",
+        "oc.term.h3o.definition-to-term"
+      ]
+    },
+    {
+      "id": "naoh",
+      "name": "NaOH",
+      "definition": "Sodium hydroxide, which supplies hydroxide in water. It provides basic conditions in several oxidation/workup steps.",
+      "example": [
+        "Na⁺ + OH⁻",
+        "basic medium",
+        "check other reagents"
+      ],
+      "category": "Reagents & notation",
+      "cardIds": [
+        "oc.term.naoh.term-to-definition",
+        "oc.term.naoh.definition-to-term"
+      ]
+    },
+    {
+      "id": "koh",
+      "name": "KOH",
+      "definition": "Potassium hydroxide. In the chloroform reaction in the notes, strong base helps generate dichlorocarbene.",
+      "example": [
+        "K⁺ + OH⁻",
+        "CHCl₃ present",
+        "carbene generation"
+      ],
+      "category": "Reagents & notation",
+      "cardIds": [
+        "oc.term.koh.term-to-definition",
+        "oc.term.koh.definition-to-term"
+      ]
+    },
+    {
+      "id": "nanh2",
+      "name": "NaNH₂",
+      "definition": "Sodium amide, a strong base used for double dehydrohalogenation and for removing the terminal proton of an alkyne.",
+      "example": [
+        "Na⁺ + NH₂⁻",
+        "strong base",
+        "terminal H removal"
+      ],
+      "category": "Reagents & notation",
+      "cardIds": [
+        "oc.term.nanh2.term-to-definition",
+        "oc.term.nanh2.definition-to-term"
+      ]
+    },
+    {
+      "id": "nabh4",
+      "name": "NaBH₄",
+      "definition": "Sodium borohydride, a reducing reagent. In the notes it performs the demercuration step after oxymercuration.",
+      "example": [
+        "Na⁺ + BH₄⁻",
+        "reducing step",
+        "after Hg treatment"
+      ],
+      "category": "Reagents & notation",
+      "cardIds": [
+        "oc.term.nabh4.term-to-definition",
+        "oc.term.nabh4.definition-to-term"
+      ]
+    },
+    {
+      "id": "bh3",
+      "name": "BH₃",
+      "definition": "Borane, an electron-deficient boron reagent that adds B and H across multiple bonds. It is commonly supplied as a complex with a donor such as THF.",
+      "example": [
+        "BH₃",
+        "B and H addition",
+        "oxidation can replace B"
+      ],
+      "category": "Reagents & notation",
+      "cardIds": [
+        "oc.term.bh3.term-to-definition",
+        "oc.term.bh3.definition-to-term"
+      ]
+    },
+    {
+      "id": "thf",
+      "name": "THF",
+      "definition": "Tetrahydrofuran, a cyclic ether solvent and Lewis-base donor. In BH₃·THF it coordinates to and stabilizes borane.",
+      "example": [
+        "cyclic ether",
+        "oxygen donates pair",
+        "BH₃ complex"
+      ],
+      "category": "Reagents & notation",
+      "cardIds": [
+        "oc.term.thf.term-to-definition",
+        "oc.term.thf.definition-to-term"
+      ]
+    },
+    {
+      "id": "borane-complex",
+      "name": "BH₃·THF dot notation",
+      "definition": "The dot indicates an associated borane–ether complex, not multiplication or an extra covalent bond in the carbon skeleton.",
+      "example": [
+        "BH₃",
+        "coordinated ether",
+        "BH₃·THF"
+      ],
+      "category": "Reagents & notation",
+      "cardIds": [
+        "oc.term.borane-complex.term-to-definition",
+        "oc.term.borane-complex.definition-to-term"
+      ]
+    },
+    {
+      "id": "bulky-borane",
+      "name": "R₂BH / bulky dialkylborane",
+      "definition": "A borane bearing two carbon groups and one B–H bond. Bulky versions help control terminal alkyne hydroboration and limit further addition.",
+      "example": [
+        "two bulky R groups",
+        "one B–H bond",
+        "controlled addition"
+      ],
+      "category": "Reagents & notation",
+      "cardIds": [
+        "oc.term.bulky-borane.term-to-definition",
+        "oc.term.bulky-borane.definition-to-term"
+      ]
+    },
+    {
+      "id": "h2o2",
+      "name": "H₂O₂",
+      "definition": "Hydrogen peroxide. In basic hydroboration workup it oxidizes the organoborane, replacing carbon–boron bonding with carbon–oxygen bonding.",
+      "example": [
+        "H–O–O–H",
+        "basic workup",
+        "C–B becomes C–O"
+      ],
+      "category": "Reagents & notation",
+      "cardIds": [
+        "oc.term.h2o2.term-to-definition",
+        "oc.term.h2o2.definition-to-term"
+      ]
+    },
+    {
+      "id": "hgoac",
+      "name": "Hg(OAc)₂",
+      "definition": "Mercury(II) acetate, used with water in oxymercuration. OAc abbreviates acetate, not an oxygen atom plus elemental actinium.",
+      "example": [
+        "Hg²⁺",
+        "two acetate groups",
+        "water addition method"
+      ],
+      "category": "Reagents & notation",
+      "cardIds": [
+        "oc.term.hgoac.term-to-definition",
+        "oc.term.hgoac.definition-to-term"
+      ]
+    },
+    {
+      "id": "oac",
+      "name": "OAc",
+      "definition": "The acetate group abbreviation, CH₃CO₂. In a salt or reagent formula it commonly denotes an acetate ligand or ion.",
+      "example": [
+        "CH₃CO₂",
+        "acetate abbreviation",
+        "not elemental Ac"
+      ],
+      "category": "Reagents & notation",
+      "cardIds": [
+        "oc.term.oac.term-to-definition",
+        "oc.term.oac.definition-to-term"
+      ]
+    },
+    {
+      "id": "hgso4",
+      "name": "HgSO₄",
+      "definition": "Mercury(II) sulfate, used with sulfuric acid and water to catalyze alkyne hydration.",
+      "example": [
+        "HgSO₄",
+        "H₂SO₄ and H₂O",
+        "alkyne hydration"
+      ],
+      "category": "Reagents & notation",
+      "cardIds": [
+        "oc.term.hgso4.term-to-definition",
+        "oc.term.hgso4.definition-to-term"
+      ]
+    },
+    {
+      "id": "h2so4",
+      "name": "H₂SO₄",
+      "definition": "Sulfuric acid, a source of strongly acidic conditions; in the alkyne hydration sequence it accompanies mercury(II) sulfate and water.",
+      "example": [
+        "H₂SO₄",
+        "acidic medium",
+        "proton transfer"
+      ],
+      "category": "Reagents & notation",
+      "cardIds": [
+        "oc.term.h2so4.term-to-definition",
+        "oc.term.h2so4.definition-to-term"
+      ]
+    },
+    {
+      "id": "h2",
+      "name": "H₂",
+      "definition": "Molecular hydrogen, used with an appropriate metal catalyst for hydrogenation. Catalyst choice determines whether alkyne reduction stops at an alkene.",
+      "example": [
+        "H–H",
+        "metal catalyst",
+        "C–H bonds form"
+      ],
+      "category": "Reagents & notation",
+      "cardIds": [
+        "oc.term.h2.term-to-definition",
+        "oc.term.h2.definition-to-term"
+      ]
+    },
+    {
+      "id": "pt",
+      "name": "Pt",
+      "definition": "Platinum, a metal catalyst used in the notes for hydrogenation of carbon–carbon multiple bonds.",
+      "example": [
+        "H₂",
+        "metal surface",
+        "hydrogenated product"
+      ],
+      "category": "Reagents & notation",
+      "cardIds": [
+        "oc.term.pt.term-to-definition",
+        "oc.term.pt.definition-to-term"
+      ]
+    },
+    {
+      "id": "lindlar",
+      "name": "Lindlar catalyst",
+      "definition": "A deliberately deactivated palladium catalyst used to partially hydrogenate alkynes to cis alkenes rather than continuing to alkanes.",
+      "example": [
+        "H₂ + alkyne",
+        "deactivated Pd",
+        "cis alkene"
+      ],
+      "category": "Reagents & notation",
+      "cardIds": [
+        "oc.term.lindlar.term-to-definition",
+        "oc.term.lindlar.definition-to-term"
+      ]
+    },
+    {
+      "id": "sodium-metal",
+      "name": "Na in Na/NH₃(l)",
+      "definition": "Sodium metal, an electron source for dissolving-metal reduction. It is not the same reagent as sodium amide.",
+      "example": [
+        "Na metal",
+        "electron transfer",
+        "NH₃(l) medium"
+      ],
+      "category": "Reagents & notation",
+      "cardIds": [
+        "oc.term.sodium-metal.term-to-definition",
+        "oc.term.sodium-metal.definition-to-term"
+      ]
+    },
+    {
+      "id": "peroxyacid",
+      "name": "Peroxyacid / RCO₃H",
+      "definition": "A carboxylic peracid containing the –C(=O)–O–O–H group, used to transfer oxygen to an alkene in epoxidation.",
+      "example": [
+        "R–C(=O)–O–O–H",
+        "oxygen transfer",
+        "three-membered ether"
+      ],
+      "category": "Reagents & notation",
+      "cardIds": [
+        "oc.term.peroxyacid.term-to-definition",
+        "oc.term.peroxyacid.definition-to-term"
+      ]
+    },
+    {
+      "id": "mcpba",
+      "name": "mCPBA",
+      "definition": "meta-Chloroperoxybenzoic acid, a commonly used peroxyacid for alkene epoxidation.",
+      "example": [
+        "peroxyacid reagent",
+        "alkene",
+        "epoxide"
+      ],
+      "category": "Reagents & notation",
+      "cardIds": [
+        "oc.term.mcpba.term-to-definition",
+        "oc.term.mcpba.definition-to-term"
+      ]
+    },
+    {
+      "id": "oso4",
+      "name": "OsO₄",
+      "definition": "Osmium tetroxide, used in a syn-dihydroxylation sequence. Subsequent workup releases the vicinal diol.",
+      "example": [
+        "OsO₄",
+        "two new C–O bonds",
+        "same-face addition"
+      ],
+      "category": "Reagents & notation",
+      "cardIds": [
+        "oc.term.oso4.term-to-definition",
+        "oc.term.oso4.definition-to-term"
+      ]
+    },
+    {
+      "id": "nahso3",
+      "name": "NaHSO₃",
+      "definition": "Sodium hydrogen sulfite (bisulfite), used in the listed aqueous reductive workup after osmium-mediated dihydroxylation.",
+      "example": [
+        "after OsO₄",
+        "aqueous reducing workup",
+        "diol released"
+      ],
+      "category": "Reagents & notation",
+      "cardIds": [
+        "oc.term.nahso3.term-to-definition",
+        "oc.term.nahso3.definition-to-term"
+      ]
+    },
+    {
+      "id": "kmno4",
+      "name": "KMnO₄",
+      "definition": "Potassium permanganate, an oxidant whose outcome depends on conditions: cold dilute basic treatment can give syn diols, while stronger conditions can cleave multiple bonds.",
+      "example": [
+        "mild cold conditions",
+        "versus",
+        "oxidative cleavage"
+      ],
+      "category": "Reagents & notation",
+      "cardIds": [
+        "oc.term.kmno4.term-to-definition",
+        "oc.term.kmno4.definition-to-term"
+      ]
+    },
+    {
+      "id": "o3",
+      "name": "O₃",
+      "definition": "Ozone, used to attack a carbon–carbon multiple bond before a specified workup. The substrate and workup determine the final products.",
+      "example": [
+        "O₃ first",
+        "specified workup",
+        "cleavage products"
+      ],
+      "category": "Reagents & notation",
+      "cardIds": [
+        "oc.term.o3.term-to-definition",
+        "oc.term.o3.definition-to-term"
+      ]
+    },
+    {
+      "id": "dms",
+      "name": "DMS",
+      "definition": "Dimethyl sulfide, (CH₃)₂S, used as a reducing workup reagent after alkene ozonolysis. It is different from DMSO.",
+      "example": [
+        "CH₃–S–CH₃",
+        "after O₃",
+        "reducing workup"
+      ],
+      "category": "Reagents & notation",
+      "cardIds": [
+        "oc.term.dms.term-to-definition",
+        "oc.term.dms.definition-to-term"
+      ]
+    },
+    {
+      "id": "dmso",
+      "name": "DMSO",
+      "definition": "Dimethyl sulfoxide, (CH₃)₂SO, a polar solvent used in the NBS/water conditions in the notes. It is not dimethyl sulfide.",
+      "example": [
+        "(CH₃)₂S=O",
+        "polar solvent",
+        "compare DMS"
+      ],
+      "category": "Reagents & notation",
+      "cardIds": [
+        "oc.term.dmso.term-to-definition",
+        "oc.term.dmso.definition-to-term"
+      ]
+    },
+    {
+      "id": "zn",
+      "name": "Zn workup",
+      "definition": "Zinc metal used with the specified aqueous acid workup after alkene ozonolysis to obtain carbonyl products under reducing conditions.",
+      "example": [
+        "O₃ step",
+        "Zn and aqueous acid",
+        "aldehydes or ketones"
+      ],
+      "category": "Reagents & notation",
+      "cardIds": [
+        "oc.term.zn.term-to-definition",
+        "oc.term.zn.definition-to-term"
+      ]
+    },
+    {
+      "id": "nbs",
+      "name": "NBS",
+      "definition": "N-Bromosuccinimide, a brominating reagent. With water/DMSO in these notes it supports bromohydrin formation; radical conditions can give different chemistry.",
+      "example": [
+        "brominating reagent",
+        "water and DMSO",
+        "OH and Br addition"
+      ],
+      "category": "Reagents & notation",
+      "cardIds": [
+        "oc.term.nbs.term-to-definition",
+        "oc.term.nbs.definition-to-term"
+      ]
+    },
+    {
+      "id": "chcl3",
+      "name": "CHCl₃",
+      "definition": "Chloroform. With strong base it can generate dichlorocarbene for cyclopropanation of an alkene.",
+      "example": [
+        "CHCl₃",
+        "strong base",
+        ":CCl₂"
+      ],
+      "category": "Reagents & notation",
+      "cardIds": [
+        "oc.term.chcl3.term-to-definition",
+        "oc.term.chcl3.definition-to-term"
+      ]
+    },
+    {
+      "id": "carbene",
+      "name": "Carbene",
+      "definition": "A neutral species with a divalent carbon bearing only six valence-shell electrons. Dichlorocarbene is an example that can add across an alkene.",
+      "example": [
+        ":CCl₂",
+        "divalent carbon",
+        "cyclopropane formation"
+      ],
+      "category": "Reagents & notation",
+      "cardIds": [
+        "oc.term.carbene.term-to-definition",
+        "oc.term.carbene.definition-to-term"
+      ]
+    },
+    {
+      "id": "ch2i2",
+      "name": "CH₂I₂",
+      "definition": "Diiodomethane, the carbon source used with Zn(Cu) in Simmons–Smith cyclopropanation.",
+      "example": [
+        "I–CH₂–I",
+        "Zn(Cu)",
+        "CH₂ transferred"
+      ],
+      "category": "Reagents & notation",
+      "cardIds": [
+        "oc.term.ch2i2.term-to-definition",
+        "oc.term.ch2i2.definition-to-term"
+      ]
+    },
+    {
+      "id": "zncu",
+      "name": "Zn(Cu)",
+      "definition": "A zinc–copper couple used with diiodomethane to generate the Simmons–Smith methylene-transfer reagent.",
+      "example": [
+        "zinc–copper couple",
+        "CH₂I₂",
+        "cyclopropanation reagent"
+      ],
+      "category": "Reagents & notation",
+      "cardIds": [
+        "oc.term.zncu.term-to-definition",
+        "oc.term.zncu.definition-to-term"
+      ]
+    },
+    {
+      "id": "ccl4",
+      "name": "CCl₄",
+      "definition": "Carbon tetrachloride, shown as a nonnucleophilic solvent in some historical halogenation schemes in the notes; it is not the source of the added Br atoms.",
+      "example": [
+        "CCl₄ medium",
+        "X₂ supplies halogen",
+        "solvent role"
+      ],
+      "category": "Reagents & notation",
+      "cardIds": [
+        "oc.term.ccl4.term-to-definition",
+        "oc.term.ccl4.definition-to-term"
+      ]
+    },
+    {
+      "id": "rx",
+      "name": "RX",
+      "definition": "An organic halide placeholder. For acetylide SN2 alkylation, the useful substrates are methyl or unhindered primary alkyl halides, not arbitrary R groups.",
+      "example": [
+        "carbon group–X",
+        "leaving halide",
+        "check substrate type"
+      ],
+      "category": "Reagents & notation",
+      "cardIds": [
+        "oc.term.rx.term-to-definition",
+        "oc.term.rx.definition-to-term"
+      ]
+    },
+    {
+      "id": "chi3",
+      "name": "CH₃I",
+      "definition": "Methyl iodide, a methyl-halide electrophile that lets an acetylide form a carbon–carbon bond and extend its chain by one carbon.",
+      "example": [
+        "R–C≡C⁻",
+        "CH₃–I",
+        "new C–CH₃ bond"
+      ],
+      "category": "Reagents & notation",
+      "cardIds": [
+        "oc.term.chi3.term-to-definition",
+        "oc.term.chi3.definition-to-term"
+      ]
+    },
+    {
+      "id": "co2",
+      "name": "CO₂",
+      "definition": "Carbon dioxide, an inorganic carbon product that can arise from oxidative cleavage of a terminal multiple-bond carbon. Include it when accounting for every carbon.",
+      "example": [
+        "terminal carbon",
+        "strong oxidation",
+        "O=C=O"
+      ],
+      "category": "Reagents & notation",
+      "cardIds": [
+        "oc.term.co2.term-to-definition",
+        "oc.term.co2.definition-to-term"
+      ]
+    },
+    {
+      "id": "formaldehyde",
+      "name": "Formaldehyde / methanal",
+      "definition": "The simplest aldehyde, H₂C=O. A terminal CH₂ alkene carbon can give this product under reductive ozonolysis.",
+      "example": [
+        "terminal =CH₂",
+        "reductive ozonolysis",
+        "H₂C=O"
+      ],
+      "category": "Reagents & notation",
+      "cardIds": [
+        "oc.term.formaldehyde.term-to-definition",
+        "oc.term.formaldehyde.definition-to-term"
+      ]
+    }
+  ],
+  "existingTermCards": [
+    {
+      "id": "oc.group.alkene.name-to-structure",
+      "prompt": "Alkene: draw its general structure and describe its defining feature."
+    },
+    {
+      "id": "oc.group.alkyne.name-to-structure",
+      "prompt": "Alkyne: draw its general structure and describe its defining feature."
+    },
+    {
+      "id": "oc.group.arene.name-to-structure",
+      "prompt": "Arene / aromatic benzene ring: draw its general structure and describe its defining feature."
+    },
+    {
+      "id": "oc.group.haloalkane.name-to-structure",
+      "prompt": "Alkyl halide (haloalkane): draw its general structure and describe its defining feature."
+    },
+    {
+      "id": "oc.group.alcohol.name-to-structure",
+      "prompt": "Alcohol: draw its general structure and describe its defining feature."
+    },
+    {
+      "id": "oc.group.phenol.name-to-structure",
+      "prompt": "Phenol: draw its general structure and describe its defining feature."
+    },
+    {
+      "id": "oc.group.ether.name-to-structure",
+      "prompt": "Ether: draw its general structure and describe its defining feature."
+    },
+    {
+      "id": "oc.group.epoxide.name-to-structure",
+      "prompt": "Epoxide: draw its general structure and describe its defining feature."
+    },
+    {
+      "id": "oc.group.peroxide.name-to-structure",
+      "prompt": "Peroxide: draw its general structure and describe its defining feature."
+    },
+    {
+      "id": "oc.group.thiol.name-to-structure",
+      "prompt": "Thiol: draw its general structure and describe its defining feature."
+    },
+    {
+      "id": "oc.group.sulfide.name-to-structure",
+      "prompt": "Sulfide (thioether): draw its general structure and describe its defining feature."
+    },
+    {
+      "id": "oc.group.disulfide.name-to-structure",
+      "prompt": "Disulfide: draw its general structure and describe its defining feature."
+    },
+    {
+      "id": "oc.group.sulfoxide.name-to-structure",
+      "prompt": "Sulfoxide: draw its general structure and describe its defining feature."
+    },
+    {
+      "id": "oc.group.sulfone.name-to-structure",
+      "prompt": "Sulfone: draw its general structure and describe its defining feature."
+    },
+    {
+      "id": "oc.group.sulfonic-acid.name-to-structure",
+      "prompt": "Sulfonic acid: draw its general structure and describe its defining feature."
+    },
+    {
+      "id": "oc.group.primary-amine.name-to-structure",
+      "prompt": "Primary amine: draw its general structure and describe its defining feature."
+    },
+    {
+      "id": "oc.group.secondary-amine.name-to-structure",
+      "prompt": "Secondary amine: draw its general structure and describe its defining feature."
+    },
+    {
+      "id": "oc.group.tertiary-amine.name-to-structure",
+      "prompt": "Tertiary amine: draw its general structure and describe its defining feature."
+    },
+    {
+      "id": "oc.group.ammonium.name-to-structure",
+      "prompt": "Quaternary ammonium ion: draw its general structure and describe its defining feature."
+    },
+    {
+      "id": "oc.group.nitrile.name-to-structure",
+      "prompt": "Nitrile (cyano group): draw its general structure and describe its defining feature."
+    },
+    {
+      "id": "oc.group.nitro.name-to-structure",
+      "prompt": "Nitro group: draw its general structure and describe its defining feature."
+    },
+    {
+      "id": "oc.group.imine.name-to-structure",
+      "prompt": "Imine: draw its general structure and describe its defining feature."
+    },
+    {
+      "id": "oc.group.enamine.name-to-structure",
+      "prompt": "Enamine: draw its general structure and describe its defining feature."
+    },
+    {
+      "id": "oc.group.aldehyde.name-to-structure",
+      "prompt": "Aldehyde: draw its general structure and describe its defining feature."
+    },
+    {
+      "id": "oc.group.ketone.name-to-structure",
+      "prompt": "Ketone: draw its general structure and describe its defining feature."
+    },
+    {
+      "id": "oc.group.carboxylic-acid.name-to-structure",
+      "prompt": "Carboxylic acid: draw its general structure and describe its defining feature."
+    },
+    {
+      "id": "oc.group.carboxylate.name-to-structure",
+      "prompt": "Carboxylate ion: draw its general structure and describe its defining feature."
+    },
+    {
+      "id": "oc.group.ester.name-to-structure",
+      "prompt": "Ester: draw its general structure and describe its defining feature."
+    },
+    {
+      "id": "oc.group.amide.name-to-structure",
+      "prompt": "Amide: draw its general structure and describe its defining feature."
+    },
+    {
+      "id": "oc.group.acyl-halide.name-to-structure",
+      "prompt": "Acyl halide (acid halide): draw its general structure and describe its defining feature."
+    },
+    {
+      "id": "oc.group.anhydride.name-to-structure",
+      "prompt": "Carboxylic acid anhydride: draw its general structure and describe its defining feature."
+    },
+    {
+      "id": "oc.group.thioester.name-to-structure",
+      "prompt": "Thioester: draw its general structure and describe its defining feature."
+    },
+    {
+      "id": "oc.group.hemiacetal.name-to-structure",
+      "prompt": "Hemiacetal: draw its general structure and describe its defining feature."
+    },
+    {
+      "id": "oc.group.acetal.name-to-structure",
+      "prompt": "Acetal: draw its general structure and describe its defining feature."
+    },
+    {
+      "id": "oc.group.phosphate.name-to-structure",
+      "prompt": "Phosphate monoester: draw its general structure and describe its defining feature."
+    },
+    {
+      "id": "oc.group.carbonyl.name-to-structure",
+      "prompt": "Carbonyl group: draw its general structure and describe its defining feature."
+    },
+    {
+      "id": "oc.group.hydroxyl.name-to-structure",
+      "prompt": "Hydroxyl group: draw its general structure and describe its defining feature."
+    },
+    {
+      "id": "oc.group.methyl.name-to-structure",
+      "prompt": "Methyl group: draw its general structure and describe its defining feature."
+    },
+    {
+      "id": "oc.group.ethyl.name-to-structure",
+      "prompt": "Ethyl group: draw its general structure and describe its defining feature."
+    },
+    {
+      "id": "oc.group.propyl.name-to-structure",
+      "prompt": "n-Propyl group: draw its general structure and describe its defining feature."
+    },
+    {
+      "id": "oc.group.isopropyl.name-to-structure",
+      "prompt": "Isopropyl (propan-2-yl) group: draw its general structure and describe its defining feature."
+    },
+    {
+      "id": "oc.group.butyl.name-to-structure",
+      "prompt": "n-Butyl group: draw its general structure and describe its defining feature."
+    },
+    {
+      "id": "oc.group.sec-butyl.name-to-structure",
+      "prompt": "sec-Butyl (butan-2-yl) group: draw its general structure and describe its defining feature."
+    },
+    {
+      "id": "oc.group.isobutyl.name-to-structure",
+      "prompt": "Isobutyl (2-methylpropyl) group: draw its general structure and describe its defining feature."
+    },
+    {
+      "id": "oc.group.tert-butyl.name-to-structure",
+      "prompt": "tert-Butyl group: draw its general structure and describe its defining feature."
+    },
+    {
+      "id": "oc.group.vinyl.name-to-structure",
+      "prompt": "Vinyl (ethenyl) group: draw its general structure and describe its defining feature."
+    },
+    {
+      "id": "oc.group.allyl.name-to-structure",
+      "prompt": "Allyl group: draw its general structure and describe its defining feature."
+    },
+    {
+      "id": "oc.group.phenyl.name-to-structure",
+      "prompt": "Phenyl group: draw its general structure and describe its defining feature."
+    },
+    {
+      "id": "oc.group.benzyl.name-to-structure",
+      "prompt": "Benzyl group: draw its general structure and describe its defining feature."
+    },
+    {
+      "id": "oc.vocab.markovnikov.term-to-picture",
+      "prompt": "Markovnikov addition: define this term and sketch an example."
+    },
+    {
+      "id": "oc.vocab.anti-markovnikov.term-to-picture",
+      "prompt": "Anti-Markovnikov addition: define this term and sketch an example."
+    },
+    {
+      "id": "oc.vocab.hydrohalogenation.term-to-picture",
+      "prompt": "Hydrohalogenation: define this term and sketch an example."
+    },
+    {
+      "id": "oc.vocab.hydration.term-to-picture",
+      "prompt": "Hydration: define this term and sketch an example."
+    },
+    {
+      "id": "oc.vocab.hydrogenation.term-to-picture",
+      "prompt": "Catalytic hydrogenation: define this term and sketch an example."
+    },
+    {
+      "id": "oc.vocab.halogenation.term-to-picture",
+      "prompt": "Alkene halogenation: define this term and sketch an example."
+    },
+    {
+      "id": "oc.vocab.hydroboration-oxidation.term-to-picture",
+      "prompt": "Hydroboration–oxidation: define this term and sketch an example."
+    },
+    {
+      "id": "oc.vocab.acid-hydration.term-to-picture",
+      "prompt": "Acid-catalyzed alkene hydration: define this term and sketch an example."
+    },
+    {
+      "id": "oc.vocab.syn-addition.term-to-picture",
+      "prompt": "Syn addition: define this term and sketch an example."
+    },
+    {
+      "id": "oc.vocab.anti-addition.term-to-picture",
+      "prompt": "Anti addition: define this term and sketch an example."
+    },
+    {
+      "id": "oc.vocab.addition.term-to-picture",
+      "prompt": "Addition reaction: define this term and sketch an example."
+    },
+    {
+      "id": "oc.vocab.elimination.term-to-picture",
+      "prompt": "Elimination reaction: define this term and sketch an example."
+    },
+    {
+      "id": "oc.vocab.substitution.term-to-picture",
+      "prompt": "Substitution reaction: define this term and sketch an example."
+    },
+    {
+      "id": "oc.vocab.oxidation.term-to-picture",
+      "prompt": "Oxidation of organic carbon: define this term and sketch an example."
+    },
+    {
+      "id": "oc.vocab.reduction.term-to-picture",
+      "prompt": "Reduction of organic carbon: define this term and sketch an example."
+    },
+    {
+      "id": "oc.vocab.geminal.term-to-picture",
+      "prompt": "Geminal substituents: define this term and sketch an example."
+    },
+    {
+      "id": "oc.vocab.vicinal.term-to-picture",
+      "prompt": "Vicinal substituents: define this term and sketch an example."
+    },
+    {
+      "id": "oc.vocab.terminal-alkyne.term-to-picture",
+      "prompt": "Terminal alkyne: define this term and sketch an example."
+    },
+    {
+      "id": "oc.vocab.internal-alkyne.term-to-picture",
+      "prompt": "Internal alkyne: define this term and sketch an example."
+    },
+    {
+      "id": "oc.vocab.tautomerization.term-to-picture",
+      "prompt": "Keto–enol tautomerization: define this term and sketch an example."
+    },
+    {
+      "id": "oc.vocab.epoxidation.term-to-picture",
+      "prompt": "Epoxidation: define this term and sketch an example."
+    },
+    {
+      "id": "oc.vocab.dihydroxylation.term-to-picture",
+      "prompt": "Syn dihydroxylation: define this term and sketch an example."
+    },
+    {
+      "id": "oc.process.a01.name-to-process",
+      "prompt": "Alkenes: Hydrohalogenation. Draw the generic transformation with R groups. What bond changes, what is added or removed, and what conditions are needed?"
+    },
+    {
+      "id": "oc.process.a02.name-to-process",
+      "prompt": "Alkenes: Radical hydrohalogenation. Draw the generic transformation with R groups. What bond changes, what is added or removed, and what conditions are needed?"
+    },
+    {
+      "id": "oc.process.a03a.name-to-process",
+      "prompt": "Alkenes: Acid-catalyzed hydration. Draw the generic transformation with R groups. What bond changes, what is added or removed, and what conditions are needed?"
+    },
+    {
+      "id": "oc.process.a03b.name-to-process",
+      "prompt": "Alkenes: Oxymercuration–demercuration. Draw the generic transformation with R groups. What bond changes, what is added or removed, and what conditions are needed?"
+    },
+    {
+      "id": "oc.process.a04.name-to-process",
+      "prompt": "Alkenes: Hydroboration–oxidation. Draw the generic transformation with R groups. What bond changes, what is added or removed, and what conditions are needed?"
+    },
+    {
+      "id": "oc.process.a05.name-to-process",
+      "prompt": "Alkenes: Hydrogenation. Draw the generic transformation with R groups. What bond changes, what is added or removed, and what conditions are needed?"
+    },
+    {
+      "id": "oc.process.a06.name-to-process",
+      "prompt": "Alkenes: Halogenation. Draw the generic transformation with R groups. What bond changes, what is added or removed, and what conditions are needed?"
+    },
+    {
+      "id": "oc.process.a07.name-to-process",
+      "prompt": "Alkenes: Halohydrin formation. Draw the generic transformation with R groups. What bond changes, what is added or removed, and what conditions are needed?"
+    },
+    {
+      "id": "oc.process.a08.name-to-process",
+      "prompt": "Alkenes: Anti dihydroxylation. Draw the generic transformation with R groups. What bond changes, what is added or removed, and what conditions are needed?"
+    },
+    {
+      "id": "oc.process.a09a.name-to-process",
+      "prompt": "Alkenes: Syn dihydroxylation (osmium). Draw the generic transformation with R groups. What bond changes, what is added or removed, and what conditions are needed?"
+    },
+    {
+      "id": "oc.process.a09b.name-to-process",
+      "prompt": "Alkenes: Syn dihydroxylation (permanganate). Draw the generic transformation with R groups. What bond changes, what is added or removed, and what conditions are needed?"
+    },
+    {
+      "id": "oc.process.a10.name-to-process",
+      "prompt": "Alkenes: Reductive ozonolysis (DMS workup). Draw the generic transformation with R groups. What bond changes, what is added or removed, and what conditions are needed?"
+    },
+    {
+      "id": "oc.process.a11.name-to-process",
+      "prompt": "Alkenes: Dichlorocyclopropanation. Draw the generic transformation with R groups. What bond changes, what is added or removed, and what conditions are needed?"
+    },
+    {
+      "id": "oc.process.a12.name-to-process",
+      "prompt": "Alkenes: Simmons–Smith cyclopropanation. Draw the generic transformation with R groups. What bond changes, what is added or removed, and what conditions are needed?"
+    },
+    {
+      "id": "oc.process.a13.name-to-process",
+      "prompt": "Alkenes: Reductive ozonolysis (zinc workup). Draw the generic transformation with R groups. What bond changes, what is added or removed, and what conditions are needed?"
+    },
+    {
+      "id": "oc.process.a14.name-to-process",
+      "prompt": "Alkenes: Oxidative cleavage. Draw the generic transformation with R groups. What bond changes, what is added or removed, and what conditions are needed?"
+    },
+    {
+      "id": "oc.process.b01a.name-to-process",
+      "prompt": "Alkynes: Double elimination of geminal dihalide. Draw the generic transformation with R groups. What bond changes, what is added or removed, and what conditions are needed?"
+    },
+    {
+      "id": "oc.process.b01b.name-to-process",
+      "prompt": "Alkynes: Double elimination of vicinal dihalide. Draw the generic transformation with R groups. What bond changes, what is added or removed, and what conditions are needed?"
+    },
+    {
+      "id": "oc.process.b02.name-to-process",
+      "prompt": "Alkynes: Hydrohalogenation (double addition). Draw the generic transformation with R groups. What bond changes, what is added or removed, and what conditions are needed?"
+    },
+    {
+      "id": "oc.process.b03.name-to-process",
+      "prompt": "Alkynes: Hydrohalogenation (single addition). Draw the generic transformation with R groups. What bond changes, what is added or removed, and what conditions are needed?"
+    },
+    {
+      "id": "oc.process.b04.name-to-process",
+      "prompt": "Alkynes: Mercury-catalyzed hydration. Draw the generic transformation with R groups. What bond changes, what is added or removed, and what conditions are needed?"
+    },
+    {
+      "id": "oc.process.b05.name-to-process",
+      "prompt": "Alkynes: Hydroboration–oxidation. Draw the generic transformation with R groups. What bond changes, what is added or removed, and what conditions are needed?"
+    },
+    {
+      "id": "oc.process.b06.name-to-process",
+      "prompt": "Alkynes: Halogenation (single addition). Draw the generic transformation with R groups. What bond changes, what is added or removed, and what conditions are needed?"
+    },
+    {
+      "id": "oc.process.b07.name-to-process",
+      "prompt": "Alkynes: Halogenation (double addition). Draw the generic transformation with R groups. What bond changes, what is added or removed, and what conditions are needed?"
+    },
+    {
+      "id": "oc.process.b08.name-to-process",
+      "prompt": "Alkynes: Ozonolysis. Draw the generic transformation with R groups. What bond changes, what is added or removed, and what conditions are needed?"
+    },
+    {
+      "id": "oc.process.b09.name-to-process",
+      "prompt": "Alkynes: Terminal alkyne alkylation. Draw the generic transformation with R groups. What bond changes, what is added or removed, and what conditions are needed?"
+    },
+    {
+      "id": "oc.process.b10.name-to-process",
+      "prompt": "Alkynes: Dissolving-metal reduction. Draw the generic transformation with R groups. What bond changes, what is added or removed, and what conditions are needed?"
+    },
+    {
+      "id": "oc.process.b11.name-to-process",
+      "prompt": "Alkynes: Complete hydrogenation. Draw the generic transformation with R groups. What bond changes, what is added or removed, and what conditions are needed?"
+    },
+    {
+      "id": "oc.process.b12.name-to-process",
+      "prompt": "Alkynes: Partial hydrogenation. Draw the generic transformation with R groups. What bond changes, what is added or removed, and what conditions are needed?"
+    },
+    {
+      "id": "oc.process.b13.name-to-process",
+      "prompt": "Alkynes: Oxidative cleavage of internal alkyne. Draw the generic transformation with R groups. What bond changes, what is added or removed, and what conditions are needed?"
+    },
+    {
+      "id": "oc.process.a07-nbs.name-to-process",
+      "prompt": "Alkenes: Halohydrin formation with NBS. Draw the generic transformation with R groups. What bond changes, what is added or removed, and what conditions are needed?"
+    },
+    {
+      "id": "oc.process.a08-epoxide.name-to-process",
+      "prompt": "Alkenes: Epoxidation. Draw the generic transformation with R groups. What bond changes, what is added or removed, and what conditions are needed?"
+    }
+  ]
+}
