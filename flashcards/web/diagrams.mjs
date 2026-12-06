@@ -14,3 +14,21 @@ export function renderDiagram(container,card){
  for(const id of graph.nodes()){const n=graph.node(id);svg.append(el("rect",{x:n.x-n.width/2,y:n.y-n.height/2,width:n.width,height:n.height,rx:6,fill:"var(--surface)",stroke:"currentColor"}));const t=el("text",{x:n.x,y:n.y+5,"text-anchor":"middle",fill:"currentColor","font-size":14});t.textContent=n.label;svg.append(t)}
  container.append(svg);container.hidden=false;
 }
+
+
+export function renderStructure(container, structure) {
+  const doc = container.ownerDocument;
+  const image = doc.createElement("img");
+  image.className = "molecule";
+  image.src = new URL(structure.src, import.meta.url);
+  image.alt = structure.alt;
+  image.width = 400;
+  image.height = 180;
+  container.replaceChildren(image);
+  if (structure.caption) {
+    const caption = doc.createElement("figcaption");
+    caption.textContent = structure.caption;
+    container.append(caption);
+  }
+  container.hidden = false;
+}

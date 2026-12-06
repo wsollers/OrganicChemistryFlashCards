@@ -12,6 +12,13 @@ const mime = file => file.endsWith(".css") ? "text/css" : file.endsWith(".json")
 for (const file of fs.readdirSync(web).filter(file => /\.(html|css|mjs|js)$/.test(file))) {
   assets["/" + file] = {body:fs.readFileSync(path.join(web,file),"utf8"),type:mime(file)};
 }
+const structures = path.join(web, "structures");
+for (const file of fs.readdirSync(structures).filter(file => file.endsWith(".svg"))) {
+  assets["/structures/" + file] = {
+    body: fs.readFileSync(path.join(structures, file), "utf8"),
+    type: "image/svg+xml"
+  };
+}
 assets["/"] = assets["/index.html"];
 assets["/decks/curriculum.json"] = {body:fs.readFileSync(path.join(root,"content/curriculum.json"),"utf8"),type:"application/json"};
 for (const deck of decks) {

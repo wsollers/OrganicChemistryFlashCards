@@ -105,7 +105,30 @@
         "oc.alkenes.reverse.product.8",
         "oc.alkenes.reverse.product.9",
         "oc.alkenes.reverse.product.10",
-        "oc.alkenes.reverse.product.11"
+        "oc.alkenes.reverse.product.11",
+        "oc.a01.draw-product",
+        "oc.a02.draw-product",
+        "oc.a03a.draw-product",
+        "oc.a03b.draw-product",
+        "oc.a04.draw-product",
+        "oc.a05.draw-product",
+        "oc.a06.draw-product",
+        "oc.a07.draw-product",
+        "oc.a08.draw-product",
+        "oc.a09a.draw-product",
+        "oc.a09b.draw-product",
+        "oc.a10.draw-product",
+        "oc.a11.draw-product",
+        "oc.a12.draw-product",
+        "oc.a13.draw-product",
+        "oc.a14.draw-product",
+        "oc.alkenes.compare.hx-intermediates",
+        "oc.alkenes.compare.hydration-choice",
+        "oc.alkenes.compare.halohydrin-nbs",
+        "oc.alkenes.compare.diol-comparison",
+        "oc.alkenes.compare.cleavage-substitution",
+        "oc.alkenes.compare.terminal-cleavage",
+        "oc.alkenes.compare.carbene-comparison"
       ]
     },
     {
@@ -192,7 +215,27 @@
         "oc.alkynes.reverse.product.10",
         "oc.alkynes.reverse.product.11",
         "oc.alkynes.reverse.product.12",
-        "oc.alkynes.reverse.product.13"
+        "oc.alkynes.reverse.product.13",
+        "oc.b01a.draw-product",
+        "oc.b01b.draw-product",
+        "oc.b02.draw-product",
+        "oc.b03.draw-product",
+        "oc.b04.draw-product",
+        "oc.b05.draw-product",
+        "oc.b06.draw-product",
+        "oc.b07.draw-product",
+        "oc.b08.draw-product",
+        "oc.b09.draw-product",
+        "oc.b10.draw-product",
+        "oc.b11.draw-product",
+        "oc.b12.draw-product",
+        "oc.b13.draw-product",
+        "oc.alkynes.compare.enol-ketone",
+        "oc.alkynes.compare.enol-aldehyde",
+        "oc.alkynes.compare.electrophile-limit",
+        "oc.alkynes.compare.metal-variants",
+        "oc.alkynes.compare.three-reductions",
+        "oc.alkynes.compare.double-elimination"
       ]
     }
   ],
@@ -523,6 +566,291 @@
       "type": "concept"
     },
     {
+      "id": "oc.alkenes.reverse.reagents.1",
+      "stage": 1,
+      "type": "concept"
+    },
+    {
+      "id": "oc.alkenes.reverse.reagents.2",
+      "stage": 1,
+      "type": "concept"
+    },
+    {
+      "id": "oc.alkenes.reverse.reagents.3",
+      "stage": 1,
+      "type": "concept"
+    },
+    {
+      "id": "oc.alkenes.reverse.reagents.4",
+      "stage": 1,
+      "type": "concept"
+    },
+    {
+      "id": "oc.alkenes.reverse.reagents.5",
+      "stage": 1,
+      "type": "concept"
+    },
+    {
+      "id": "oc.alkenes.reverse.reagents.6",
+      "stage": 1,
+      "type": "concept"
+    },
+    {
+      "id": "oc.alkenes.reverse.reagents.7",
+      "stage": 1,
+      "type": "concept"
+    },
+    {
+      "id": "oc.alkenes.reverse.reagents.8",
+      "stage": 1,
+      "type": "concept"
+    },
+    {
+      "id": "oc.alkenes.reverse.reagents.9",
+      "stage": 1,
+      "type": "concept"
+    },
+    {
+      "id": "oc.alkenes.reverse.reagents.10",
+      "stage": 1,
+      "type": "concept"
+    },
+    {
+      "id": "oc.alkenes.reverse.reagents.11",
+      "stage": 1,
+      "type": "concept"
+    },
+    {
+      "id": "oc.alkenes.reverse.reagents.12",
+      "stage": 1,
+      "type": "concept"
+    },
+    {
+      "id": "oc.alkenes.reverse.reagents.13",
+      "stage": 1,
+      "type": "concept"
+    },
+    {
+      "id": "oc.alkenes.reverse.reagents.14",
+      "stage": 1,
+      "type": "concept"
+    },
+    {
+      "id": "oc.alkenes.reverse.reagents.15",
+      "stage": 1,
+      "type": "concept"
+    },
+    {
+      "id": "oc.alkenes.reverse.reagents.16",
+      "stage": 1,
+      "type": "concept"
+    },
+    {
+      "id": "oc.alkenes.reverse.regio.1",
+      "stage": 1,
+      "type": "concept"
+    },
+    {
+      "id": "oc.alkenes.reverse.regio.2",
+      "stage": 1,
+      "type": "concept"
+    },
+    {
+      "id": "oc.alkenes.reverse.regio.3",
+      "stage": 1,
+      "type": "concept"
+    },
+    {
+      "id": "oc.alkenes.reverse.stereo.1",
+      "stage": 1,
+      "type": "concept"
+    },
+    {
+      "id": "oc.alkenes.reverse.stereo.2",
+      "stage": 1,
+      "type": "concept"
+    },
+    {
+      "id": "oc.alkenes.reverse.stereo.3",
+      "stage": 1,
+      "type": "concept"
+    },
+    {
+      "id": "oc.alkenes.reverse.stereo.4",
+      "stage": 1,
+      "type": "concept"
+    },
+    {
+      "id": "oc.alkenes.reverse.product.1",
+      "stage": 1,
+      "type": "concept"
+    },
+    {
+      "id": "oc.alkenes.reverse.product.2",
+      "stage": 1,
+      "type": "concept"
+    },
+    {
+      "id": "oc.alkenes.reverse.product.3",
+      "stage": 1,
+      "type": "concept"
+    },
+    {
+      "id": "oc.alkenes.reverse.product.4",
+      "stage": 1,
+      "type": "concept"
+    },
+    {
+      "id": "oc.alkenes.reverse.product.5",
+      "stage": 1,
+      "type": "concept"
+    },
+    {
+      "id": "oc.alkenes.reverse.product.6",
+      "stage": 1,
+      "type": "concept"
+    },
+    {
+      "id": "oc.alkenes.reverse.product.7",
+      "stage": 1,
+      "type": "concept"
+    },
+    {
+      "id": "oc.alkenes.reverse.product.8",
+      "stage": 1,
+      "type": "concept"
+    },
+    {
+      "id": "oc.alkenes.reverse.product.9",
+      "stage": 1,
+      "type": "concept"
+    },
+    {
+      "id": "oc.alkenes.reverse.product.10",
+      "stage": 1,
+      "type": "concept"
+    },
+    {
+      "id": "oc.alkenes.reverse.product.11",
+      "stage": 1,
+      "type": "concept"
+    },
+    {
+      "id": "oc.a01.draw-product",
+      "stage": 1,
+      "type": "structure"
+    },
+    {
+      "id": "oc.a02.draw-product",
+      "stage": 1,
+      "type": "structure"
+    },
+    {
+      "id": "oc.a03a.draw-product",
+      "stage": 1,
+      "type": "structure"
+    },
+    {
+      "id": "oc.a03b.draw-product",
+      "stage": 1,
+      "type": "structure"
+    },
+    {
+      "id": "oc.a04.draw-product",
+      "stage": 1,
+      "type": "structure"
+    },
+    {
+      "id": "oc.a05.draw-product",
+      "stage": 1,
+      "type": "structure"
+    },
+    {
+      "id": "oc.a06.draw-product",
+      "stage": 1,
+      "type": "structure"
+    },
+    {
+      "id": "oc.a07.draw-product",
+      "stage": 1,
+      "type": "structure"
+    },
+    {
+      "id": "oc.a08.draw-product",
+      "stage": 1,
+      "type": "structure"
+    },
+    {
+      "id": "oc.a09a.draw-product",
+      "stage": 1,
+      "type": "structure"
+    },
+    {
+      "id": "oc.a09b.draw-product",
+      "stage": 1,
+      "type": "structure"
+    },
+    {
+      "id": "oc.a10.draw-product",
+      "stage": 1,
+      "type": "structure"
+    },
+    {
+      "id": "oc.a11.draw-product",
+      "stage": 1,
+      "type": "structure"
+    },
+    {
+      "id": "oc.a12.draw-product",
+      "stage": 1,
+      "type": "structure"
+    },
+    {
+      "id": "oc.a13.draw-product",
+      "stage": 1,
+      "type": "structure"
+    },
+    {
+      "id": "oc.a14.draw-product",
+      "stage": 1,
+      "type": "structure"
+    },
+    {
+      "id": "oc.alkenes.compare.hx-intermediates",
+      "stage": 1,
+      "type": "comparison"
+    },
+    {
+      "id": "oc.alkenes.compare.hydration-choice",
+      "stage": 1,
+      "type": "comparison"
+    },
+    {
+      "id": "oc.alkenes.compare.halohydrin-nbs",
+      "stage": 1,
+      "type": "comparison"
+    },
+    {
+      "id": "oc.alkenes.compare.diol-comparison",
+      "stage": 1,
+      "type": "comparison"
+    },
+    {
+      "id": "oc.alkenes.compare.cleavage-substitution",
+      "stage": 1,
+      "type": "comparison"
+    },
+    {
+      "id": "oc.alkenes.compare.terminal-cleavage",
+      "stage": 1,
+      "type": "comparison"
+    },
+    {
+      "id": "oc.alkenes.compare.carbene-comparison",
+      "stage": 1,
+      "type": "comparison"
+    },
+    {
       "id": "oc.b01a.reagents",
       "stage": 2,
       "type": "concept"
@@ -768,176 +1096,6 @@
       "type": "concept"
     },
     {
-      "id": "oc.alkenes.reverse.reagents.1",
-      "stage": 1,
-      "type": "concept"
-    },
-    {
-      "id": "oc.alkenes.reverse.reagents.2",
-      "stage": 1,
-      "type": "concept"
-    },
-    {
-      "id": "oc.alkenes.reverse.reagents.3",
-      "stage": 1,
-      "type": "concept"
-    },
-    {
-      "id": "oc.alkenes.reverse.reagents.4",
-      "stage": 1,
-      "type": "concept"
-    },
-    {
-      "id": "oc.alkenes.reverse.reagents.5",
-      "stage": 1,
-      "type": "concept"
-    },
-    {
-      "id": "oc.alkenes.reverse.reagents.6",
-      "stage": 1,
-      "type": "concept"
-    },
-    {
-      "id": "oc.alkenes.reverse.reagents.7",
-      "stage": 1,
-      "type": "concept"
-    },
-    {
-      "id": "oc.alkenes.reverse.reagents.8",
-      "stage": 1,
-      "type": "concept"
-    },
-    {
-      "id": "oc.alkenes.reverse.reagents.9",
-      "stage": 1,
-      "type": "concept"
-    },
-    {
-      "id": "oc.alkenes.reverse.reagents.10",
-      "stage": 1,
-      "type": "concept"
-    },
-    {
-      "id": "oc.alkenes.reverse.reagents.11",
-      "stage": 1,
-      "type": "concept"
-    },
-    {
-      "id": "oc.alkenes.reverse.reagents.12",
-      "stage": 1,
-      "type": "concept"
-    },
-    {
-      "id": "oc.alkenes.reverse.reagents.13",
-      "stage": 1,
-      "type": "concept"
-    },
-    {
-      "id": "oc.alkenes.reverse.reagents.14",
-      "stage": 1,
-      "type": "concept"
-    },
-    {
-      "id": "oc.alkenes.reverse.reagents.15",
-      "stage": 1,
-      "type": "concept"
-    },
-    {
-      "id": "oc.alkenes.reverse.reagents.16",
-      "stage": 1,
-      "type": "concept"
-    },
-    {
-      "id": "oc.alkenes.reverse.regio.1",
-      "stage": 1,
-      "type": "concept"
-    },
-    {
-      "id": "oc.alkenes.reverse.regio.2",
-      "stage": 1,
-      "type": "concept"
-    },
-    {
-      "id": "oc.alkenes.reverse.regio.3",
-      "stage": 1,
-      "type": "concept"
-    },
-    {
-      "id": "oc.alkenes.reverse.stereo.1",
-      "stage": 1,
-      "type": "concept"
-    },
-    {
-      "id": "oc.alkenes.reverse.stereo.2",
-      "stage": 1,
-      "type": "concept"
-    },
-    {
-      "id": "oc.alkenes.reverse.stereo.3",
-      "stage": 1,
-      "type": "concept"
-    },
-    {
-      "id": "oc.alkenes.reverse.stereo.4",
-      "stage": 1,
-      "type": "concept"
-    },
-    {
-      "id": "oc.alkenes.reverse.product.1",
-      "stage": 1,
-      "type": "concept"
-    },
-    {
-      "id": "oc.alkenes.reverse.product.2",
-      "stage": 1,
-      "type": "concept"
-    },
-    {
-      "id": "oc.alkenes.reverse.product.3",
-      "stage": 1,
-      "type": "concept"
-    },
-    {
-      "id": "oc.alkenes.reverse.product.4",
-      "stage": 1,
-      "type": "concept"
-    },
-    {
-      "id": "oc.alkenes.reverse.product.5",
-      "stage": 1,
-      "type": "concept"
-    },
-    {
-      "id": "oc.alkenes.reverse.product.6",
-      "stage": 1,
-      "type": "concept"
-    },
-    {
-      "id": "oc.alkenes.reverse.product.7",
-      "stage": 1,
-      "type": "concept"
-    },
-    {
-      "id": "oc.alkenes.reverse.product.8",
-      "stage": 1,
-      "type": "concept"
-    },
-    {
-      "id": "oc.alkenes.reverse.product.9",
-      "stage": 1,
-      "type": "concept"
-    },
-    {
-      "id": "oc.alkenes.reverse.product.10",
-      "stage": 1,
-      "type": "concept"
-    },
-    {
-      "id": "oc.alkenes.reverse.product.11",
-      "stage": 1,
-      "type": "concept"
-    },
-    {
       "id": "oc.alkynes.reverse.reagents.1",
       "stage": 2,
       "type": "concept"
@@ -1091,6 +1249,106 @@
       "id": "oc.alkynes.reverse.product.13",
       "stage": 2,
       "type": "concept"
+    },
+    {
+      "id": "oc.b01a.draw-product",
+      "stage": 2,
+      "type": "structure"
+    },
+    {
+      "id": "oc.b01b.draw-product",
+      "stage": 2,
+      "type": "structure"
+    },
+    {
+      "id": "oc.b02.draw-product",
+      "stage": 2,
+      "type": "structure"
+    },
+    {
+      "id": "oc.b03.draw-product",
+      "stage": 2,
+      "type": "structure"
+    },
+    {
+      "id": "oc.b04.draw-product",
+      "stage": 2,
+      "type": "structure"
+    },
+    {
+      "id": "oc.b05.draw-product",
+      "stage": 2,
+      "type": "structure"
+    },
+    {
+      "id": "oc.b06.draw-product",
+      "stage": 2,
+      "type": "structure"
+    },
+    {
+      "id": "oc.b07.draw-product",
+      "stage": 2,
+      "type": "structure"
+    },
+    {
+      "id": "oc.b08.draw-product",
+      "stage": 2,
+      "type": "structure"
+    },
+    {
+      "id": "oc.b09.draw-product",
+      "stage": 2,
+      "type": "structure"
+    },
+    {
+      "id": "oc.b10.draw-product",
+      "stage": 2,
+      "type": "structure"
+    },
+    {
+      "id": "oc.b11.draw-product",
+      "stage": 2,
+      "type": "structure"
+    },
+    {
+      "id": "oc.b12.draw-product",
+      "stage": 2,
+      "type": "structure"
+    },
+    {
+      "id": "oc.b13.draw-product",
+      "stage": 2,
+      "type": "structure"
+    },
+    {
+      "id": "oc.alkynes.compare.enol-ketone",
+      "stage": 2,
+      "type": "comparison"
+    },
+    {
+      "id": "oc.alkynes.compare.enol-aldehyde",
+      "stage": 2,
+      "type": "comparison"
+    },
+    {
+      "id": "oc.alkynes.compare.electrophile-limit",
+      "stage": 2,
+      "type": "comparison"
+    },
+    {
+      "id": "oc.alkynes.compare.metal-variants",
+      "stage": 2,
+      "type": "comparison"
+    },
+    {
+      "id": "oc.alkynes.compare.three-reductions",
+      "stage": 2,
+      "type": "comparison"
+    },
+    {
+      "id": "oc.alkynes.compare.double-elimination",
+      "stage": 2,
+      "type": "comparison"
     }
   ]
 }

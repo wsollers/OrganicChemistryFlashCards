@@ -110,6 +110,43 @@
             "oc.alkenes.reverse.product.11"
           ],
           "future": false
+        },
+        {
+          "id": "alkenes-structures",
+          "title": "Product drawing",
+          "card_ids": [
+            "oc.a01.draw-product",
+            "oc.a02.draw-product",
+            "oc.a03a.draw-product",
+            "oc.a03b.draw-product",
+            "oc.a04.draw-product",
+            "oc.a05.draw-product",
+            "oc.a06.draw-product",
+            "oc.a07.draw-product",
+            "oc.a08.draw-product",
+            "oc.a09a.draw-product",
+            "oc.a09b.draw-product",
+            "oc.a10.draw-product",
+            "oc.a11.draw-product",
+            "oc.a12.draw-product",
+            "oc.a13.draw-product",
+            "oc.a14.draw-product"
+          ],
+          "future": false
+        },
+        {
+          "id": "alkenes-comparisons",
+          "title": "Compare reactions and mechanisms",
+          "card_ids": [
+            "oc.alkenes.compare.hx-intermediates",
+            "oc.alkenes.compare.hydration-choice",
+            "oc.alkenes.compare.halohydrin-nbs",
+            "oc.alkenes.compare.diol-comparison",
+            "oc.alkenes.compare.cleavage-substitution",
+            "oc.alkenes.compare.terminal-cleavage",
+            "oc.alkenes.compare.carbene-comparison"
+          ],
+          "future": false
         }
       ]
     },
@@ -201,6 +238,40 @@
             "oc.alkynes.reverse.product.11",
             "oc.alkynes.reverse.product.12",
             "oc.alkynes.reverse.product.13"
+          ],
+          "future": false
+        },
+        {
+          "id": "alkynes-structures",
+          "title": "Product drawing",
+          "card_ids": [
+            "oc.b01a.draw-product",
+            "oc.b01b.draw-product",
+            "oc.b02.draw-product",
+            "oc.b03.draw-product",
+            "oc.b04.draw-product",
+            "oc.b05.draw-product",
+            "oc.b06.draw-product",
+            "oc.b07.draw-product",
+            "oc.b08.draw-product",
+            "oc.b09.draw-product",
+            "oc.b10.draw-product",
+            "oc.b11.draw-product",
+            "oc.b12.draw-product",
+            "oc.b13.draw-product"
+          ],
+          "future": false
+        },
+        {
+          "id": "alkynes-comparisons",
+          "title": "Compare reactions and mechanisms",
+          "card_ids": [
+            "oc.alkynes.compare.enol-ketone",
+            "oc.alkynes.compare.enol-aldehyde",
+            "oc.alkynes.compare.electrophile-limit",
+            "oc.alkynes.compare.metal-variants",
+            "oc.alkynes.compare.three-reductions",
+            "oc.alkynes.compare.double-elimination"
           ],
           "future": false
         }

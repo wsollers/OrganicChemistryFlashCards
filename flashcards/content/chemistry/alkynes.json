@@ -1278,5 +1278,537 @@
     "tags": [
       "Alkynes"
     ]
+  },
+  {
+    "id": "oc.b01a.draw-product",
+    "type": "structure",
+    "stage": 2,
+    "topic": "Alkynes",
+    "difficulty": "applied",
+    "front": "Draw or name the organic product(s) from 1,1-Dibromobutane with 1) excess NaNH₂; 2) H₂O.",
+    "back": "1-Butyne",
+    "explanation": "Double elimination of geminal dihalide.",
+    "source": {
+      "note": "Chapter 9 #1"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkynes"
+    ],
+    "structures": {
+      "question": {
+        "src": "structures/b01a-substrate.svg",
+        "alt": "1,1-Dibromobutane"
+      },
+      "answer": {
+        "src": "structures/b01a-product.svg",
+        "alt": "1-Butyne"
+      }
+    }
+  },
+  {
+    "id": "oc.b01b.draw-product",
+    "type": "structure",
+    "stage": 2,
+    "topic": "Alkynes",
+    "difficulty": "applied",
+    "front": "Draw or name the organic product(s) from 1,2-Dibromobutane with 1) excess NaNH₂; 2) H₂O.",
+    "back": "1-Butyne",
+    "explanation": "Double elimination of vicinal dihalide.",
+    "source": {
+      "note": "Chapter 9 #1"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkynes"
+    ],
+    "structures": {
+      "question": {
+        "src": "structures/b01b-substrate.svg",
+        "alt": "1,2-Dibromobutane"
+      },
+      "answer": {
+        "src": "structures/b01a-product.svg",
+        "alt": "1-Butyne"
+      }
+    }
+  },
+  {
+    "id": "oc.b02.draw-product",
+    "type": "structure",
+    "stage": 2,
+    "topic": "Alkynes",
+    "difficulty": "applied",
+    "front": "Draw or name the organic product(s) from 1-Butyne with excess HBr. Use excess HBr.",
+    "back": "2,2-Dibromobutane",
+    "explanation": "Hydrohalogenation (double addition).",
+    "source": {
+      "note": "Chapter 9 #2"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkynes"
+    ],
+    "structures": {
+      "question": {
+        "src": "structures/b01a-product.svg",
+        "alt": "1-Butyne"
+      },
+      "answer": {
+        "src": "structures/b02-product.svg",
+        "alt": "2,2-Dibromobutane"
+      }
+    }
+  },
+  {
+    "id": "oc.b03.draw-product",
+    "type": "structure",
+    "stage": 2,
+    "topic": "Alkynes",
+    "difficulty": "applied",
+    "front": "Draw or name the organic product(s) from 1-Butyne with one equivalent of HBr. Use one equivalent of HBr.",
+    "back": "2-Bromobut-1-ene",
+    "explanation": "Hydrohalogenation (single addition).",
+    "source": {
+      "note": "Chapter 9 #3"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkynes"
+    ],
+    "structures": {
+      "question": {
+        "src": "structures/b01a-product.svg",
+        "alt": "1-Butyne"
+      },
+      "answer": {
+        "src": "structures/b03-product.svg",
+        "alt": "2-Bromobut-1-ene"
+      }
+    }
+  },
+  {
+    "id": "oc.b04.draw-product",
+    "type": "structure",
+    "stage": 2,
+    "topic": "Alkynes",
+    "difficulty": "applied",
+    "front": "Draw or name the organic product(s) from 1-Butyne with HgSO₄, H₂SO₄, H₂O. Give the final carbonyl product after tautomerization.",
+    "back": "Butan-2-one",
+    "explanation": "Mercury-catalyzed hydration.",
+    "source": {
+      "note": "Chapter 9 #4"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkynes"
+    ],
+    "structures": {
+      "question": {
+        "src": "structures/b01a-product.svg",
+        "alt": "1-Butyne"
+      },
+      "answer": {
+        "src": "structures/b04-product.svg",
+        "alt": "Butan-2-one"
+      }
+    }
+  },
+  {
+    "id": "oc.b05.draw-product",
+    "type": "structure",
+    "stage": 2,
+    "topic": "Alkynes",
+    "difficulty": "applied",
+    "front": "Draw or name the organic product(s) from 1-Butyne with 1) R₂BH; 2) H₂O₂, NaOH. Use a bulky dialkylborane and give the final carbonyl product.",
+    "back": "Butanal",
+    "explanation": "Hydroboration–oxidation.",
+    "source": {
+      "note": "Chapter 9 #5"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkynes"
+    ],
+    "structures": {
+      "question": {
+        "src": "structures/b01a-product.svg",
+        "alt": "1-Butyne"
+      },
+      "answer": {
+        "src": "structures/b05-product.svg",
+        "alt": "Butanal"
+      }
+    }
+  },
+  {
+    "id": "oc.b06.draw-product",
+    "type": "structure",
+    "stage": 2,
+    "topic": "Alkynes",
+    "difficulty": "applied",
+    "front": "Draw or name the organic product(s) from 1-Butyne with one equivalent of Br₂ in CCl₄. Use one equivalent of Br₂.",
+    "back": "(E)-1,2-Dibromobut-1-ene as the typical anti-addition product",
+    "explanation": "Halogenation (single addition).",
+    "source": {
+      "note": "Chapter 9 #6"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkynes"
+    ],
+    "structures": {
+      "question": {
+        "src": "structures/b01a-product.svg",
+        "alt": "1-Butyne"
+      },
+      "answer": {
+        "src": "structures/b06-product.svg",
+        "alt": "(E)-1,2-Dibromobut-1-ene as the typical anti-addition product"
+      }
+    }
+  },
+  {
+    "id": "oc.b07.draw-product",
+    "type": "structure",
+    "stage": 2,
+    "topic": "Alkynes",
+    "difficulty": "applied",
+    "front": "Draw or name the organic product(s) from 1-Butyne with excess Br₂ in CCl₄. Use excess Br₂.",
+    "back": "1,1,2,2-Tetrabromobutane",
+    "explanation": "Halogenation (double addition).",
+    "source": {
+      "note": "Chapter 9 #7"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkynes"
+    ],
+    "structures": {
+      "question": {
+        "src": "structures/b01a-product.svg",
+        "alt": "1-Butyne"
+      },
+      "answer": {
+        "src": "structures/b07-product.svg",
+        "alt": "1,1,2,2-Tetrabromobutane"
+      }
+    }
+  },
+  {
+    "id": "oc.b08.draw-product",
+    "type": "structure",
+    "stage": 2,
+    "topic": "Alkynes",
+    "difficulty": "applied",
+    "front": "Draw or name the organic product(s) from 1-Butyne with 1) O₃; 2) H₂O.",
+    "back": "Propanoic acid and carbon dioxide",
+    "explanation": "Ozonolysis.",
+    "source": {
+      "note": "Chapter 9 #8"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkynes"
+    ],
+    "structures": {
+      "question": {
+        "src": "structures/b01a-product.svg",
+        "alt": "1-Butyne"
+      },
+      "answer": {
+        "src": "structures/a14-product.svg",
+        "alt": "Propanoic acid and carbon dioxide"
+      }
+    }
+  },
+  {
+    "id": "oc.b09.draw-product",
+    "type": "structure",
+    "stage": 2,
+    "topic": "Alkynes",
+    "difficulty": "applied",
+    "front": "Draw or name the organic product(s) from 1-Butyne with 1) NaNH₂; 2) CH₃I. Use methyl iodide as the electrophile.",
+    "back": "2-Pentyne",
+    "explanation": "Terminal alkyne alkylation.",
+    "source": {
+      "note": "Chapter 9 #9"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkynes"
+    ],
+    "structures": {
+      "question": {
+        "src": "structures/b01a-product.svg",
+        "alt": "1-Butyne"
+      },
+      "answer": {
+        "src": "structures/b09-product.svg",
+        "alt": "2-Pentyne"
+      }
+    }
+  },
+  {
+    "id": "oc.b10.draw-product",
+    "type": "structure",
+    "stage": 2,
+    "topic": "Alkynes",
+    "difficulty": "applied",
+    "front": "Draw or name the organic product(s) from 2-Pentyne with Na, NH₃(l).",
+    "back": "(E)-2-Pentene",
+    "explanation": "Dissolving-metal reduction.",
+    "source": {
+      "note": "Chapter 9 #10"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkynes"
+    ],
+    "structures": {
+      "question": {
+        "src": "structures/b09-product.svg",
+        "alt": "2-Pentyne"
+      },
+      "answer": {
+        "src": "structures/b10-product.svg",
+        "alt": "(E)-2-Pentene"
+      }
+    }
+  },
+  {
+    "id": "oc.b11.draw-product",
+    "type": "structure",
+    "stage": 2,
+    "topic": "Alkynes",
+    "difficulty": "applied",
+    "front": "Draw or name the organic product(s) from 2-Pentyne with H₂, Pt.",
+    "back": "Pentane",
+    "explanation": "Complete hydrogenation.",
+    "source": {
+      "note": "Chapter 9 #11"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkynes"
+    ],
+    "structures": {
+      "question": {
+        "src": "structures/b09-product.svg",
+        "alt": "2-Pentyne"
+      },
+      "answer": {
+        "src": "structures/b11-product.svg",
+        "alt": "Pentane"
+      }
+    }
+  },
+  {
+    "id": "oc.b12.draw-product",
+    "type": "structure",
+    "stage": 2,
+    "topic": "Alkynes",
+    "difficulty": "applied",
+    "front": "Draw or name the organic product(s) from 2-Pentyne with H₂, Lindlar catalyst.",
+    "back": "(Z)-2-Pentene",
+    "explanation": "Partial hydrogenation.",
+    "source": {
+      "note": "Chapter 9 #12"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkynes"
+    ],
+    "structures": {
+      "question": {
+        "src": "structures/b09-product.svg",
+        "alt": "2-Pentyne"
+      },
+      "answer": {
+        "src": "structures/b12-product.svg",
+        "alt": "(Z)-2-Pentene"
+      }
+    }
+  },
+  {
+    "id": "oc.b13.draw-product",
+    "type": "structure",
+    "stage": 2,
+    "topic": "Alkynes",
+    "difficulty": "applied",
+    "front": "Draw or name the organic product(s) from 2-Pentyne with KMnO₄, H₃O⁺.",
+    "back": "Acetic acid and propanoic acid",
+    "explanation": "Oxidative cleavage of internal alkyne.",
+    "source": {
+      "note": "Alkene and alkyne reaction chart (DOCX), p. 2"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkynes"
+    ],
+    "structures": {
+      "question": {
+        "src": "structures/b09-product.svg",
+        "alt": "2-Pentyne"
+      },
+      "answer": {
+        "src": "structures/b13-product.svg",
+        "alt": "Acetic acid and propanoic acid"
+      }
+    }
+  },
+  {
+    "id": "oc.alkynes.compare.enol-ketone",
+    "type": "comparison",
+    "stage": 2,
+    "topic": "Alkynes",
+    "difficulty": "applied",
+    "front": "Write the enol and final carbonyl compound from 1-butyne with aqueous acid and $\\ce{HgSO4}$.",
+    "back": "The Markovnikov enol $\\ce{CH2=C(OH)CH2CH3}$ tautomerizes to butan-2-one, $\\ce{CH3C(=O)CH2CH3}$.",
+    "source": {
+      "note": "Chapter 9 #4 and DOCX, enol interconversion"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkynes"
+    ]
+  },
+  {
+    "id": "oc.alkynes.compare.enol-aldehyde",
+    "type": "comparison",
+    "stage": 2,
+    "topic": "Alkynes",
+    "difficulty": "applied",
+    "front": "Write the enol and final carbonyl compound from hydroboration–oxidation of 1-butyne.",
+    "back": "The enol $\\ce{HOCH=CHCH2CH3}$ tautomerizes to butanal, $\\ce{CH3CH2CH2CHO}$.",
+    "source": {
+      "note": "Chapter 9 #5 and DOCX, terminal alkyne hydration"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkynes"
+    ]
+  },
+  {
+    "id": "oc.alkynes.compare.electrophile-limit",
+    "type": "comparison",
+    "stage": 2,
+    "topic": "Alkynes",
+    "difficulty": "applied",
+    "front": "Why is a primary alkyl halide a better acetylide alkylation partner than a tertiary alkyl halide?",
+    "back": "The acetylide forms the C–C bond by backside SN2 attack. A tertiary halide is too hindered for this attack and strongly favors elimination with the basic acetylide.",
+    "source": {
+      "note": "Chapter 9 #9 and DOCX, acetylide alkylation"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkynes"
+    ]
+  },
+  {
+    "id": "oc.alkynes.compare.metal-variants",
+    "type": "comparison",
+    "stage": 2,
+    "topic": "Alkynes",
+    "difficulty": "applied",
+    "front": "Which metal/solvent combinations in the two sources give anti reduction of an internal alkyne?",
+    "back": "Sodium or lithium in liquid ammonia. An internal alkyne such as 2-pentyne gives the E alkene under these conditions.",
+    "source": {
+      "note": "Chapter 9 #10 and DOCX, dissolving-metal reduction"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkynes"
+    ]
+  },
+  {
+    "id": "oc.alkynes.compare.three-reductions",
+    "type": "comparison",
+    "stage": 2,
+    "topic": "Alkynes",
+    "difficulty": "applied",
+    "front": "How can you convert 2-pentyne selectively to the Z alkene, the E alkene, or the alkane?",
+    "back": "H₂ with Lindlar catalyst gives (Z)-2-pentene. Na or Li in liquid ammonia gives (E)-2-pentene. H₂ with Pt gives pentane.",
+    "source": {
+      "note": "Chapter 9 #10–12 and DOCX, alkyne reductions"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkynes"
+    ],
+    "answerDiagram": {
+      "nodes": [
+        {
+          "id": "alkyne",
+          "label": "2-Pentyne"
+        },
+        {
+          "id": "lindlar",
+          "label": "H₂ / Lindlar"
+        },
+        {
+          "id": "sodium",
+          "label": "Na / NH₃(l)"
+        },
+        {
+          "id": "platinum",
+          "label": "H₂ / Pt"
+        },
+        {
+          "id": "cis",
+          "label": "Z alkene"
+        },
+        {
+          "id": "trans",
+          "label": "E alkene"
+        },
+        {
+          "id": "alkane",
+          "label": "Alkane"
+        }
+      ],
+      "edges": [
+        {
+          "from": "alkyne",
+          "to": "lindlar"
+        },
+        {
+          "from": "alkyne",
+          "to": "sodium"
+        },
+        {
+          "from": "alkyne",
+          "to": "platinum"
+        },
+        {
+          "from": "lindlar",
+          "to": "cis"
+        },
+        {
+          "from": "sodium",
+          "to": "trans"
+        },
+        {
+          "from": "platinum",
+          "to": "alkane"
+        }
+      ]
+    }
+  },
+  {
+    "id": "oc.alkynes.compare.double-elimination",
+    "type": "comparison",
+    "stage": 2,
+    "topic": "Alkynes",
+    "difficulty": "applied",
+    "front": "Why is a water workup needed after excess sodium amide when making a terminal alkyne?",
+    "back": "After two eliminations, the excess strong base deprotonates the terminal alkyne. Water reprotonates the resulting acetylide.",
+    "source": {
+      "note": "Chapter 9 #1"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkynes"
+    ]
   }
 ]

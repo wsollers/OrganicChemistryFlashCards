@@ -1582,5 +1582,555 @@
     "tags": [
       "Alkenes"
     ]
+  },
+  {
+    "id": "oc.a01.draw-product",
+    "type": "structure",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "applied",
+    "front": "Draw or name the organic product(s) from 1-Methylcyclohexene with HBr. Use HBr without peroxide.",
+    "back": "1-Bromo-1-methylcyclohexane",
+    "explanation": "Hydrohalogenation.",
+    "source": {
+      "note": "Chapter 8 #1"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ],
+    "structures": {
+      "question": {
+        "src": "structures/a01-substrate.svg",
+        "alt": "1-Methylcyclohexene"
+      },
+      "answer": {
+        "src": "structures/a01-product.svg",
+        "alt": "1-Bromo-1-methylcyclohexane"
+      }
+    }
+  },
+  {
+    "id": "oc.a02.draw-product",
+    "type": "structure",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "applied",
+    "front": "Draw or name the organic product(s) from 1-Methylcyclohexene with HBr, ROOR. Specify connectivity. The radical addition does not prescribe a single relative configuration.",
+    "back": "1-Bromo-2-methylcyclohexane",
+    "explanation": "Radical hydrohalogenation.",
+    "source": {
+      "note": "Chapter 8 #2"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ],
+    "structures": {
+      "question": {
+        "src": "structures/a01-substrate.svg",
+        "alt": "1-Methylcyclohexene"
+      },
+      "answer": {
+        "src": "structures/a02-product.svg",
+        "alt": "1-Bromo-2-methylcyclohexane"
+      }
+    }
+  },
+  {
+    "id": "oc.a03a.draw-product",
+    "type": "structure",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "applied",
+    "front": "Draw or name the organic product(s) from 1-Methylcyclohexene with H₃O⁺.",
+    "back": "1-Methylcyclohexan-1-ol",
+    "explanation": "Acid-catalyzed hydration.",
+    "source": {
+      "note": "Chapter 8 #3"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ],
+    "structures": {
+      "question": {
+        "src": "structures/a01-substrate.svg",
+        "alt": "1-Methylcyclohexene"
+      },
+      "answer": {
+        "src": "structures/a03a-product.svg",
+        "alt": "1-Methylcyclohexan-1-ol"
+      }
+    }
+  },
+  {
+    "id": "oc.a03b.draw-product",
+    "type": "structure",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "applied",
+    "front": "Draw or name the organic product(s) from 1-Methylcyclohexene with 1) Hg(OAc)₂, H₂O; 2) NaBH₄.",
+    "back": "1-Methylcyclohexan-1-ol",
+    "explanation": "Oxymercuration–demercuration.",
+    "source": {
+      "note": "Chapter 8 #3"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ],
+    "structures": {
+      "question": {
+        "src": "structures/a01-substrate.svg",
+        "alt": "1-Methylcyclohexene"
+      },
+      "answer": {
+        "src": "structures/a03a-product.svg",
+        "alt": "1-Methylcyclohexan-1-ol"
+      }
+    }
+  },
+  {
+    "id": "oc.a04.draw-product",
+    "type": "structure",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "applied",
+    "front": "Draw or name the organic product(s) from 1-Methylcyclohexene with 1) BH₃·THF; 2) H₂O₂, NaOH. Specify the relationship between OH and methyl.",
+    "back": "trans-2-Methylcyclohexan-1-ol, both enantiomers",
+    "explanation": "Hydroboration–oxidation.",
+    "source": {
+      "note": "Chapter 8 #4"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ],
+    "structures": {
+      "question": {
+        "src": "structures/a01-substrate.svg",
+        "alt": "1-Methylcyclohexene"
+      },
+      "answer": {
+        "src": "structures/a04-product.svg",
+        "alt": "trans-2-Methylcyclohexan-1-ol, both enantiomers",
+        "caption": "One enantiomer shown. Include its mirror image."
+      }
+    }
+  },
+  {
+    "id": "oc.a05.draw-product",
+    "type": "structure",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "applied",
+    "front": "Draw or name the organic product(s) from 1-Methylcyclohexene with H₂, Pt.",
+    "back": "Methylcyclohexane",
+    "explanation": "Hydrogenation.",
+    "source": {
+      "note": "Chapter 8 #5"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ],
+    "structures": {
+      "question": {
+        "src": "structures/a01-substrate.svg",
+        "alt": "1-Methylcyclohexene"
+      },
+      "answer": {
+        "src": "structures/a05-product.svg",
+        "alt": "Methylcyclohexane"
+      }
+    }
+  },
+  {
+    "id": "oc.a06.draw-product",
+    "type": "structure",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "applied",
+    "front": "Draw or name the organic product(s) from 1-Methylcyclohexene with Br₂.",
+    "back": "trans-1,2-Dibromo-1-methylcyclohexane, both enantiomers",
+    "explanation": "Halogenation.",
+    "source": {
+      "note": "Chapter 8 #6"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ],
+    "structures": {
+      "question": {
+        "src": "structures/a01-substrate.svg",
+        "alt": "1-Methylcyclohexene"
+      },
+      "answer": {
+        "src": "structures/a06-product.svg",
+        "alt": "trans-1,2-Dibromo-1-methylcyclohexane, both enantiomers",
+        "caption": "One enantiomer shown. Include its mirror image."
+      }
+    }
+  },
+  {
+    "id": "oc.a07.draw-product",
+    "type": "structure",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "applied",
+    "front": "Draw or name the organic product(s) from 1-Methylcyclohexene with Br₂, H₂O. Give the relationship between Br and OH.",
+    "back": "trans-2-Bromo-1-methylcyclohexan-1-ol, both enantiomers",
+    "explanation": "Halohydrin formation.",
+    "source": {
+      "note": "Chapter 8 #7"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ],
+    "structures": {
+      "question": {
+        "src": "structures/a01-substrate.svg",
+        "alt": "1-Methylcyclohexene"
+      },
+      "answer": {
+        "src": "structures/a07-product.svg",
+        "alt": "trans-2-Bromo-1-methylcyclohexan-1-ol, both enantiomers",
+        "caption": "One enantiomer shown. Include its mirror image."
+      }
+    }
+  },
+  {
+    "id": "oc.a08.draw-product",
+    "type": "structure",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "applied",
+    "front": "Draw or name the organic product(s) from 1-Methylcyclohexene with 1) RCO₃H; 2) H₃O⁺.",
+    "back": "trans-1-Methylcyclohexane-1,2-diol, both enantiomers",
+    "explanation": "Anti dihydroxylation.",
+    "source": {
+      "note": "Chapter 8 #8"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ],
+    "structures": {
+      "question": {
+        "src": "structures/a01-substrate.svg",
+        "alt": "1-Methylcyclohexene"
+      },
+      "answer": {
+        "src": "structures/a08-product.svg",
+        "alt": "trans-1-Methylcyclohexane-1,2-diol, both enantiomers",
+        "caption": "One enantiomer shown. Include its mirror image."
+      }
+    }
+  },
+  {
+    "id": "oc.a09a.draw-product",
+    "type": "structure",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "applied",
+    "front": "Draw or name the organic product(s) from 1-Methylcyclohexene with 1) OsO₄; 2) NaHSO₃, H₂O.",
+    "back": "cis-1-Methylcyclohexane-1,2-diol, both enantiomers",
+    "explanation": "Syn dihydroxylation (osmium).",
+    "source": {
+      "note": "Chapter 8 #9"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ],
+    "structures": {
+      "question": {
+        "src": "structures/a01-substrate.svg",
+        "alt": "1-Methylcyclohexene"
+      },
+      "answer": {
+        "src": "structures/a09a-product.svg",
+        "alt": "cis-1-Methylcyclohexane-1,2-diol, both enantiomers",
+        "caption": "One enantiomer shown. Include its mirror image."
+      }
+    }
+  },
+  {
+    "id": "oc.a09b.draw-product",
+    "type": "structure",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "applied",
+    "front": "Draw or name the organic product(s) from 1-Methylcyclohexene with KMnO₄, NaOH, cold.",
+    "back": "cis-1-Methylcyclohexane-1,2-diol, both enantiomers",
+    "explanation": "Syn dihydroxylation (permanganate).",
+    "source": {
+      "note": "Chapter 8 #9"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ],
+    "structures": {
+      "question": {
+        "src": "structures/a01-substrate.svg",
+        "alt": "1-Methylcyclohexene"
+      },
+      "answer": {
+        "src": "structures/a09a-product.svg",
+        "alt": "cis-1-Methylcyclohexane-1,2-diol, both enantiomers",
+        "caption": "One enantiomer shown. Include its mirror image."
+      }
+    }
+  },
+  {
+    "id": "oc.a10.draw-product",
+    "type": "structure",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "applied",
+    "front": "Draw or name the organic product(s) from 1-Methylcyclohexene with 1) O₃; 2) DMS. Both carbonyl groups are in the same molecule.",
+    "back": "6-Oxoheptanal",
+    "explanation": "Reductive ozonolysis (DMS workup).",
+    "source": {
+      "note": "Chapter 8 #10"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ],
+    "structures": {
+      "question": {
+        "src": "structures/a01-substrate.svg",
+        "alt": "1-Methylcyclohexene"
+      },
+      "answer": {
+        "src": "structures/a10-product.svg",
+        "alt": "6-Oxoheptanal"
+      }
+    }
+  },
+  {
+    "id": "oc.a11.draw-product",
+    "type": "structure",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "applied",
+    "front": "Draw or name the organic product(s) from Cyclohexene with CHCl₃, KOH.",
+    "back": "7,7-Dichlorobicyclo[4.1.0]heptane",
+    "explanation": "Dichlorocyclopropanation.",
+    "source": {
+      "note": "Alkene and alkyne reaction chart (DOCX), p. 1"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ],
+    "structures": {
+      "question": {
+        "src": "structures/a11-substrate.svg",
+        "alt": "Cyclohexene"
+      },
+      "answer": {
+        "src": "structures/a11-product.svg",
+        "alt": "7,7-Dichlorobicyclo[4.1.0]heptane"
+      }
+    }
+  },
+  {
+    "id": "oc.a12.draw-product",
+    "type": "structure",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "applied",
+    "front": "Draw or name the organic product(s) from Cyclohexene with CH₂I₂, Zn(Cu), ether.",
+    "back": "Bicyclo[4.1.0]heptane",
+    "explanation": "Simmons–Smith cyclopropanation.",
+    "source": {
+      "note": "Alkene and alkyne reaction chart (DOCX), p. 1"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ],
+    "structures": {
+      "question": {
+        "src": "structures/a11-substrate.svg",
+        "alt": "Cyclohexene"
+      },
+      "answer": {
+        "src": "structures/a12-product.svg",
+        "alt": "Bicyclo[4.1.0]heptane"
+      }
+    }
+  },
+  {
+    "id": "oc.a13.draw-product",
+    "type": "structure",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "applied",
+    "front": "Draw or name the organic product(s) from 1-Butene with 1) O₃; 2) Zn/H₃O⁺.",
+    "back": "Propanal and formaldehyde",
+    "explanation": "Reductive ozonolysis (zinc workup).",
+    "source": {
+      "note": "Alkene and alkyne reaction chart (DOCX), p. 2"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ],
+    "structures": {
+      "question": {
+        "src": "structures/a13-substrate.svg",
+        "alt": "1-Butene"
+      },
+      "answer": {
+        "src": "structures/a13-product.svg",
+        "alt": "Propanal and formaldehyde"
+      }
+    }
+  },
+  {
+    "id": "oc.a14.draw-product",
+    "type": "structure",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "applied",
+    "front": "Draw or name the organic product(s) from 1-Butene with KMnO₄, H₃O⁺.",
+    "back": "Propanoic acid and carbon dioxide",
+    "explanation": "Oxidative cleavage.",
+    "source": {
+      "note": "Alkene and alkyne reaction chart (DOCX), p. 2"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ],
+    "structures": {
+      "question": {
+        "src": "structures/a13-substrate.svg",
+        "alt": "1-Butene"
+      },
+      "answer": {
+        "src": "structures/a14-product.svg",
+        "alt": "Propanoic acid and carbon dioxide"
+      }
+    }
+  },
+  {
+    "id": "oc.alkenes.compare.hx-intermediates",
+    "type": "comparison",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "applied",
+    "front": "Why do HBr alone and HBr with peroxide give different bromine positions on 1-butene?",
+    "back": "HBr alone proceeds through a carbocation and gives 2-bromobutane. Peroxide initiates a radical chain. Br adds at the terminal carbon to leave the more substituted radical, giving 1-bromobutane.",
+    "source": {
+      "note": "Chapter 8 #1–2 and DOCX, alkene additions"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ]
+  },
+  {
+    "id": "oc.alkenes.compare.hydration-choice",
+    "type": "comparison",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "applied",
+    "front": "Which Markovnikov hydration avoids carbocation rearrangement, and what gives the opposite OH position?",
+    "back": "Oxymercuration–demercuration avoids the freely rearranging carbocation. Hydroboration–oxidation puts OH on the less substituted carbon and adds H and OH syn.",
+    "source": {
+      "note": "Chapter 8 #3–4"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ]
+  },
+  {
+    "id": "oc.alkenes.compare.halohydrin-nbs",
+    "type": "comparison",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "applied",
+    "front": "Which reagent combination in the DOCX can replace $\\ce{Br2/H2O}$ for bromohydrin formation, and where does OH go?",
+    "back": "NBS with water in DMSO. OH goes to the more substituted alkene carbon, anti to Br.",
+    "source": {
+      "note": "Alkene and alkyne reaction chart (DOCX), alkene additions"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ]
+  },
+  {
+    "id": "oc.alkenes.compare.diol-comparison",
+    "type": "comparison",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "applied",
+    "front": "Starting with 1-methylcyclohexene, which sequences give a cis diol and which give a trans diol?",
+    "back": "Osmium tetroxide followed by aqueous sodium bisulfite, or cold basic permanganate, gives the cis diol. Peroxyacid epoxidation followed by acidic hydrolysis gives the trans diol.",
+    "source": {
+      "note": "Chapter 8 #8–9"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ]
+  },
+  {
+    "id": "oc.alkenes.compare.cleavage-substitution",
+    "type": "comparison",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "applied",
+    "front": "For an alkene carbon bearing two carbon substituents, what carbonyl class results from reductive ozonolysis and from oxidative permanganate cleavage?",
+    "back": "A ketone in both cases. The original alkene carbon remains bonded to both carbon substituents.",
+    "source": {
+      "note": "Alkene and alkyne reaction chart (DOCX), oxidative cleavage"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ]
+  },
+  {
+    "id": "oc.alkenes.compare.terminal-cleavage",
+    "type": "comparison",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "applied",
+    "front": "What happens to the terminal $\\ce{CH2}$ carbon of 1-butene under reductive ozonolysis versus oxidative permanganate cleavage?",
+    "back": "It becomes formaldehyde under reductive ozonolysis and carbon dioxide under oxidative permanganate cleavage.",
+    "source": {
+      "note": "Alkene and alkyne reaction chart (DOCX), oxidative cleavage"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ]
+  },
+  {
+    "id": "oc.alkenes.compare.carbene-comparison",
+    "type": "comparison",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "applied",
+    "front": "Which methods add CH₂ and CCl₂, respectively, across an alkene double bond?",
+    "back": "Simmons–Smith adds CH₂ using CH₂I₂ and Zn(Cu). CHCl₃ with KOH generates dichlorocarbene, which adds CCl₂. Both form a cyclopropane ring.",
+    "source": {
+      "note": "Alkene and alkyne reaction chart (DOCX), cyclopropanation"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes"
+    ]
   }
 ]

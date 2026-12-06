@@ -1,7 +1,7 @@
 import {schedule, selectCards, stats, levelCardIds} from "./scheduler.mjs";
 import {setupResponse} from "./response.mjs";
 import {indexCurriculum, buildCurriculum} from "./curriculum.mjs";
-import {renderDiagram} from "./diagrams.mjs";
+import {renderDiagram, renderStructure} from "./diagrams.mjs";
 
 const $ = id => document.getElementById(id);
 const response = setupResponse(document, window);
@@ -235,6 +235,11 @@ function showAnswer() {
   state.flipped = true;
   $("answer-section").hidden = false;
   math($("card-back"), state.current.back);
+  if (state.current.structures?.answer) {
+    renderStructure($("answer-diagram"), state.current.structures.answer);
+  } else {
+    renderDiagram($("answer-diagram"), state.current.answerDiagram ? {diagram: state.current.answerDiagram} : null);
+  }
   const explanation = state.current.explanation || state.current.reference;
   $("explanation-wrap").hidden = !explanation;
   $("explanation-wrap").open = false;
@@ -294,7 +299,11 @@ function render() {
   $("submit-answer").hidden = $("mode").value === "browse";
   const title = state.current ? state.current.front : "No cards in this selection.";
   math($("card-front"), title);
-  renderDiagram($("card-diagram"),state.current);
+  if (state.current?.structures?.question) {
+    renderStructure($("card-diagram"), state.current.structures.question);
+  } else {
+    renderDiagram($("card-diagram"), state.current);
+  }
   if (!state.current) {
     if (curriculumIndex.selections.get($("stage").value)?.size === 0) {
       $("card-front").textContent = "No cards yet";

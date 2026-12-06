@@ -6,4 +6,18 @@ const cards=m.stages.flatMap(s=>{const a=read("./chemistry/"+s.file);assert.deep
 const ids=cards.map(x=>x.id);assert.equal(new Set(ids).size,ids.length);
 for(const a of [m.cards.map(x=>x.id),u.levels.flatMap(x=>x.card_ids),c.subjects.flatMap(x=>x.topics.flatMap(t=>t.card_ids))])assert.deepEqual([...a].sort(),[...ids].sort());
 for(const x of cards)assert.ok(x.front&&x.back&&x.source.note);
+const catalog = read("../../knowledge/reactions.json");
+const drawingCards = cards.filter(card => card.type === "structure");
+assert.deepEqual(
+  drawingCards.map(card => card.id).sort(),
+  catalog.map(reaction => `oc.${reaction.id}.draw-product`).sort()
+);
+for (const card of drawingCards) {
+  for (const side of ["question", "answer"]) {
+    const {src, alt} = card.structures[side];
+    assert.match(src, /^structures\/[a-z0-9-]+\.svg$/);
+    assert.ok(alt, card.id);
+    assert.ok(fs.existsSync(new URL("../web/" + src, import.meta.url)), src);
+  }
+}
 console.log("Validated "+cards.length+" cards");
