@@ -58,7 +58,7 @@ export function buildCurriculum(root, select, curriculum, index, {onSelect,onCar
           for(const id of topic.card_ids) {
             const card=index.byId.get(id), li=element('li'), button=element('button','card-link');
             button.type='button';button.dataset.cardId=id;
-            const question=element('span','card-question');math(question,card.front,card.format || null);
+            const question=element('span','card-question');math(question,card.reaction?.prompt || card.front,card.format || null);
             const badge=element('span','card-lock',currentAvailable.has(id)?'Browse card':'Locked for review · browse card');
             button.append(question,badge);button.addEventListener('click',()=>onCard(card,'topic:'+topic.id));
             cardButtons.set(id,{button,badge});li.append(button);list.append(li);

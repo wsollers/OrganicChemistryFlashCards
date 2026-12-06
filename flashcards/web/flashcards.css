@@ -141,3 +141,10 @@
     transform: rotate(90deg);
   }
 }
+
+.reaction-schema + .reaction-schema {
+  border-top: 1px solid var(--line);
+  margin-top: 16px;
+  padding-top: 16px;
+}
+#card-back { white-space: pre-line; }

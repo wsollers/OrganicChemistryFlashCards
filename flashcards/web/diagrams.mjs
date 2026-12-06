@@ -34,7 +34,13 @@ export function renderStructure(container, structure) {
 }
 
 export function renderReaction(container, card, side, math) {
-  const doc = container.ownerDocument;
+  const examples = [card, ...(card.reaction.examples ?? [])];
+  const layouts = examples.map(example => reactionSchema(container.ownerDocument, example, side, math));
+  container.replaceChildren(...layouts);
+  container.hidden = false;
+}
+
+function reactionSchema(doc, card, side, math) {
   const layout = doc.createElement("div");
   layout.className = "reaction-schema";
   const substrate = doc.createElement("div");
@@ -42,13 +48,18 @@ export function renderReaction(container, card, side, math) {
   const arrow = doc.createElement("div");
   arrow.className = "reaction-arrow";
   const reagents = doc.createElement("div");
-  math(reagents, card.reaction.reagents);
+  if (side === "question" && card.reaction.hide === "reagents") {
+    reagents.textContent = "?";
+    reagents.setAttribute("aria-label", "Reagents to determine");
+  } else {
+    math(reagents, card.reaction.reagents);
+  }
   const direction = doc.createElement("span");
   direction.className = "reaction-direction";
   direction.setAttribute("aria-hidden", "true");
   arrow.append(reagents, direction);
   const product = doc.createElement("div");
-  if (side === "answer") {
+  if (side === "answer" || ["none", "reagents"].includes(card.reaction.hide)) {
     renderStructure(product, card.structures.answer);
   } else {
     product.className = "reaction-unknown";
@@ -56,6 +67,5 @@ export function renderReaction(container, card, side, math) {
     product.setAttribute("aria-label", "Product to determine");
   }
   layout.append(substrate, arrow, product);
-  container.replaceChildren(layout);
-  container.hidden = false;
+  return layout;
 }

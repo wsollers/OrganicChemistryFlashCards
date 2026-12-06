@@ -14,10 +14,10 @@ assert.deepEqual(
 );
 for (const card of cards) {
   if (card.reaction) {
-    assert.ok(card.reaction.reagents && card.reaction.prompt, card.id);
+    assert.ok(card.reaction.reagents && (card.reaction.prompt || card.reaction.answerOnly), card.id);
     assert.ok(card.structures?.question && card.structures?.answer, card.id);
   }
-  for (const {src, alt} of Object.values(card.structures ?? {})) {
+  for (const {src, alt} of [card, ...(card.reaction?.examples ?? [])].flatMap(example => Object.values(example.structures ?? {}))) {
     assert.match(src, /^structures\/[a-z0-9-]+\.svg$/);
     assert.ok(alt, card.id);
     assert.ok(fs.existsSync(new URL("../web/" + src, import.meta.url)), src);

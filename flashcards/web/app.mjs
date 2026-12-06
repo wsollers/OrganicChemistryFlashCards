@@ -301,7 +301,9 @@ function render() {
   $("submit-answer").hidden = $("mode").value === "browse";
   const title = state.current ? state.current.front : "No cards in this selection.";
   math($("card-front"), state.current?.reaction?.prompt || title);
-  if (state.current?.reaction) {
+  if (state.current?.reaction?.answerOnly) {
+    renderDiagram($("card-diagram"), null);
+  } else if (state.current?.reaction) {
     renderReaction($("card-diagram"), state.current, "question", math);
   } else if (state.current?.structures?.question) {
     renderStructure($("card-diagram"), state.current.structures.question);
