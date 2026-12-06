@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#fbfbfa">
+  <meta name="description" content="Organic chemistry reaction recall, alkenes and alkynes.">
+  <title>Organic Chemistry flashcards · wsollers.dev</title>
+  <link rel="canonical" href="https://wsollers.dev/OrganicChemistryFlashCards/">
+  <link rel="stylesheet" href="/assets/css/site.css">
+  <link rel="stylesheet" href="./flashcards.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/katex.min.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/contrib/auto-render.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/contrib/mhchem.min.js"></script>
+  <script defer src="/assets/js/site.js"></script>
+  <script type="module" src="./app.mjs"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header"><div class="container header-inner">
+  <a class="site-name" href="https://wsollers.dev/">wsollers.dev</a>
+  <div class="header-right"><nav class="nav" aria-label="Main navigation">
+    <a href="https://wsollers.dev/OrganicChemistryFlashCards/">Organic Chemistry</a><a href="https://wsollers.dev/explorer/">Explorer</a>
+    <a href="https://github.com/wsollers/OrganicChemistryFlashCards">Source</a>
+    <a href="/signout-with-chatgpt?return_to=%2F" target="_top">Sign out</a>
+  </nav><button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch theme">◐</button></div>
+</div></header>
+<main id="main" class="container flashcards-main">
+  <nav class="breadcrumb" aria-label="Breadcrumb"><a href="https://wsollers.dev/OrganicChemistryFlashCards/">Organic Chemistry</a><span>/</span><span>Flashcards</span></nav>
+  <div class="page-heading"><div><h1>Organic Chemistry flashcards</h1>
+    <p>Explore the curriculum, recall an answer, then reveal and rate it.</p></div>
+    </div>
+  <div id="load-error" role="alert" class="error" hidden></div>
+  <div class="stats" aria-label="Progress">
+    <div><strong id="stat-total">—</strong><span>Total cards</span></div>
+    <div><strong id="stat-unlocked">—</strong><span>Unlocked</span></div>
+    <div><strong id="stat-new">—</strong><span>New</span></div>
+    <div><strong id="stat-due">—</strong><span>Due</span></div>
+    <div><strong id="stat-studied">—</strong><span>Studied</span></div>
+  </div>
+  <div class="study-layout">
+  <aside class="study-sidebar" aria-label="Curriculum and study controls">
+  <details id="study-menu" class="study-menu" open>
+  <summary>Choose what to study</summary>
+  <section class="settings-area" aria-label="Study controls">
+    <div class="filters">
+      <label for="mode">Mode<select id="mode">
+        <option value="new">New cards</option><option value="due">Due review</option>
+        <option value="practice">Practice all</option><option value="browse">Browse all (no grading)</option>
+      </select></label>
+      <label for="stage">Subject or topic<select id="stage"><option value="all">All subjects</option></select></label>
+      <label for="type">Card type<select id="type"><option value="all">All types</option></select></label>
+    </div>
+    <nav id="curriculum-tree" aria-label="Curriculum"></nav>
+    <details class="levels"><summary>Card collections <span id="level-count"></span></summary>
+      <p>All cards are unlocked. Study any topic in any order.</p>
+      <div id="level-list"></div>
+    </details>
+    <details class="backup"><summary>Progress and backups</summary>
+      <p>Review history stays in this browser. Export it to transfer devices; there is no automatic sync.</p>
+      <div class="actions">
+        <button type="button" id="export-progress">Export</button>
+        <label class="import">Import<input type="file" id="import-progress" accept=".json,application/json"></label>
+        <button type="button" id="reset-progress">Reset progress</button>
+      </div>
+    </details>
+  </section>
+  </details>
+  </aside>
+    <section aria-label="Flashcard" class="study">
+      <div class="card-info"><span id="card-position" aria-live="polite">Loading…</span><span id="card-category"></span></div>
+      <article class="flashcard" id="flashcard" tabindex="-1">
+        <div class="side-label">Question</div>
+        <div id="card-front" class="card-text">Loading the deck…</div>
+        <figure id="card-diagram" class="card-diagram" hidden></figure>
+        <div id="answer-section" class="answer-section" hidden>
+          <div class="side-label">Answer</div><div id="card-back" class="card-text"></div>
+          <details id="explanation-wrap" class="explanation" hidden>
+            <summary>Detailed explanation</summary><div id="card-explanation"></div>
+          </details>
+        </div>
+      </article>
+      <div id="study-actions" hidden>
+        <section id="response-workspace" class="response-area" aria-label="Your answer">
+          <h2>Your answer</h2>
+          <p class="hint">Write with your S Pen, or speak or type below. Submit for feedback, then save your rating. Responses clear on the next card.</p>
+          <div class="actions">
+            <label class="pen-option"><input type="checkbox" id="pen-only" checked> S Pen only (ignore fingers)</label>
+            <button type="button" id="undo-ink">Undo stroke</button>
+            <button type="button" id="clear-ink">Clear writing</button>
+          </div>
+          <svg id="answer-pad" viewBox="0 0 1000 500" role="img" aria-label="Handwriting pad. Write with your S Pen; use the text field below as an alternative."></svg>
+          <label for="answer-text">Spoken or typed answer</label>
+          <textarea id="answer-text" rows="3" placeholder="Say or type your answer here…"></textarea>
+          <div class="actions">
+            <button type="button" id="speak-answer" aria-pressed="false">Speak answer</button>
+            <button type="button" id="clear-text">Clear text</button>
+          </div>
+          <p id="voice-status" role="status" aria-live="polite"></p>
+          <p class="response-note">Submit sends your writing and text to OpenAI for feedback. Voice may use your browser’s speech service. Responses are not included in progress backups.</p>
+        </section>
+        <div class="actions top-actions">
+          <button type="button" id="submit-answer" class="primary">Submit answer</button>
+          <button type="button" id="reveal">Show answer</button>
+          <button type="button" id="skip">Skip</button>
+        </div>
+        <section id="assessment" class="response-area" aria-label="Answer feedback" hidden>
+          <h2 id="assessment-title" tabindex="-1">Checking your answer…</h2>
+          <p id="assessment-feedback" role="status" aria-live="polite"></p>
+          <p id="assessment-reading"></p>
+          <p id="assessment-missing"></p>
+          <p class="response-note">AI feedback can make mistakes, especially when reading handwriting. Check the reading and adjust your rating below.</p>
+          <div class="actions"><button type="button" id="accept-assessment" hidden></button></div>
+        </section>
+        <div id="grade-panel" hidden><p>How well did you know it?</p>
+          <div class="grade-grid">
+            <button type="button" data-grade="again"><strong>Again</strong><small>1 min · 1</small></button>
+            <button type="button" data-grade="hard"><strong>Hard</strong><small>10 min · 2</small></button>
+            <button type="button" data-grade="good"><strong>Good</strong><small>1 day+ · 3</small></button>
+            <button type="button" data-grade="easy"><strong>Easy</strong><small>4 days+ · 4</small></button>
+          </div>
+        </div>
+        <div id="browse-actions" hidden><button type="button" class="primary" id="browse-next">Next card</button></div>
+      </div>
+      <p id="study-status" role="status" aria-live="polite"></p>
+      <details class="sources" id="source-details" hidden>
+        <summary>Sources</summary><div id="source-content"></div>
+      </details>
+      <p class="hint">Space: reveal · 1–4: grade · N: skip</p>
+    </section>
+  </div>
+  <p class="privacy">Progress stays on this device.</p>
+</main>
+<footer class="site-footer"><div class="container footer-inner"><span>© <span data-year>2026</span> · wsollers.dev</span><a href="https://wsollers.dev/OrganicChemistryFlashCards/">Organic Chemistry</a></div></footer>
+</body></html>
