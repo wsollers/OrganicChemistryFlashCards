@@ -4303,5 +4303,544 @@
         "caption": "One enantiomer shown. Include its mirror image."
       }
     }
+  },
+  {
+    "id": "oc.ch8.annotated.roor",
+    "type": "notation",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "applied",
+    "front": "What does ROOR mean above the arrow?",
+    "back": "A peroxide. It initiates the radical-chain addition of HBr in this reaction.",
+    "source": {
+      "note": "Chapter 8 reaction chart, annotated page · #2"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes",
+      "Chapter 8 annotated chart"
+    ]
+  },
+  {
+    "id": "oc.ch8.annotated.vicinal-draw",
+    "type": "vocabulary",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "applied",
+    "front": "Draw a vicinal dibromide on this ring skeleton.",
+    "back": "Put one bromine on each of two adjacent carbons. The pictured trans diastereomer is one valid vicinal dibromide.",
+    "source": {
+      "note": "Chapter 8 reaction chart, annotated page · #6"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes",
+      "Chapter 8 annotated chart"
+    ],
+    "structures": {
+      "question": {
+        "src": "structures/ch8-a05.svg",
+        "alt": "Methylcyclohexane"
+      },
+      "answer": {
+        "src": "structures/ch8-a06.svg",
+        "alt": "trans-1,2-Dibromo-1-methylcyclohexane, both enantiomers",
+        "caption": "One enantiomer shown."
+      }
+    }
+  },
+  {
+    "id": "oc.ch8.annotated.halohydrin-name",
+    "type": "vocabulary",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "applied",
+    "front": "Name the structural class shown.",
+    "back": "A halohydrin. OH and Br are attached to adjacent carbons.",
+    "source": {
+      "note": "Chapter 8 reaction chart, annotated page · #7"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes",
+      "Chapter 8 annotated chart"
+    ],
+    "structures": {
+      "question": {
+        "src": "structures/ch8-a07.svg",
+        "alt": "Ring bearing adjacent OH and Br substituents",
+        "caption": "One stereoisomer shown."
+      }
+    }
+  },
+  {
+    "id": "oc.ch8.annotated.acid-hydration-product",
+    "type": "property",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "applied",
+    "front": "Draw the product. Show the position of OH. Starting material: 1-methylcyclohexene. A is the methyl-bearing alkene carbon. B is the neighboring alkene carbon. Reagents: H₃O⁺.",
+    "back": "OH attaches at A, the methyl-bearing carbon. The product is 1-methylcyclohexan-1-ol.",
+    "source": {
+      "note": "Chapter 8 reaction chart, annotated page · #3"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes",
+      "Chapter 8 annotated chart"
+    ],
+    "structures": {
+      "question": {
+        "src": "structures/ch8-alkene.svg",
+        "alt": "1-Methylcyclohexene with sites A and B marked",
+        "caption": "A (blue) bears methyl. B (orange) is adjacent."
+      },
+      "answer": {
+        "src": "structures/ch8-a03a.svg",
+        "alt": "1-Methylcyclohexan-1-ol"
+      }
+    },
+    "reaction": {
+      "prompt": "Draw the product. Show the position of OH.",
+      "reagents": "H₃O⁺",
+      "hide": "product"
+    }
+  },
+  {
+    "id": "oc.ch8.annotated.hydroboration-reagents",
+    "type": "property",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "applied",
+    "front": "Which reagents give the product shown? Give the steps in order. Starting material: 1-methylcyclohexene. A is the methyl-bearing alkene carbon. B is the neighboring alkene carbon. Product shown: trans-2-Methylcyclohexan-1-ol, both enantiomers.",
+    "back": "1. BH₃ · THF\n2. H₂O₂, NaOH",
+    "source": {
+      "note": "Chapter 8 reaction chart, annotated page · #4"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes",
+      "Chapter 8 annotated chart"
+    ],
+    "structures": {
+      "question": {
+        "src": "structures/ch8-alkene.svg",
+        "alt": "1-Methylcyclohexene with sites A and B marked",
+        "caption": "A (blue) bears methyl. B (orange) is adjacent."
+      },
+      "answer": {
+        "src": "structures/ch8-a04.svg",
+        "alt": "trans-2-Methylcyclohexan-1-ol, both enantiomers",
+        "caption": "One enantiomer shown."
+      }
+    },
+    "reaction": {
+      "prompt": "Which reagents give the product shown? Give the steps in order.",
+      "reagents": "1) BH₃·THF\n2) H₂O₂, NaOH",
+      "hide": "reagents"
+    }
+  },
+  {
+    "id": "oc.ch8.annotated.oxymercuration-name",
+    "type": "property",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "applied",
+    "front": "Name the reaction shown. Starting material: 1-methylcyclohexene. A is the methyl-bearing alkene carbon. B is the neighboring alkene carbon. Product shown: 1-Methylcyclohexan-1-ol. Reagents: 1) Hg(OAc)₂, H₂O\n2) NaBH₄.",
+    "back": "Oxymercuration–demercuration.",
+    "source": {
+      "note": "Chapter 8 reaction chart, annotated page · #3"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes",
+      "Chapter 8 annotated chart"
+    ],
+    "structures": {
+      "question": {
+        "src": "structures/ch8-alkene.svg",
+        "alt": "1-Methylcyclohexene with sites A and B marked",
+        "caption": "A (blue) bears methyl. B (orange) is adjacent."
+      },
+      "answer": {
+        "src": "structures/ch8-a03a.svg",
+        "alt": "1-Methylcyclohexan-1-ol"
+      }
+    },
+    "reaction": {
+      "prompt": "Name the reaction shown.",
+      "reagents": "1) Hg(OAc)₂, H₂O\n2) NaBH₄",
+      "hide": "none"
+    }
+  },
+  {
+    "id": "oc.ch8.annotated.radical-position",
+    "type": "property",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "applied",
+    "front": "Does Br attach to carbon A or B? Name the regiochemical pattern. Starting material: 1-methylcyclohexene. A is the methyl-bearing alkene carbon. B is the neighboring alkene carbon. Product shown: 1-Bromo-2-methylcyclohexane. Reagents: HBr, ROOR.",
+    "back": "Br attaches to B, the less substituted original alkene carbon. This is anti-Markovnikov addition.",
+    "source": {
+      "note": "Chapter 8 reaction chart, annotated page · #2"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes",
+      "Chapter 8 annotated chart"
+    ],
+    "structures": {
+      "question": {
+        "src": "structures/ch8-alkene.svg",
+        "alt": "1-Methylcyclohexene with sites A and B marked",
+        "caption": "A (blue) bears methyl. B (orange) is adjacent."
+      },
+      "answer": {
+        "src": "structures/ch8-a02.svg",
+        "alt": "1-Bromo-2-methylcyclohexane"
+      }
+    },
+    "reaction": {
+      "prompt": "Does Br attach to carbon A or B? Name the regiochemical pattern.",
+      "reagents": "HBr, ROOR",
+      "hide": "none"
+    }
+  },
+  {
+    "id": "oc.ch8.annotated.hydroboration-stereo",
+    "type": "property",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "applied",
+    "front": "Are OH and methyl cis or trans? Do H and OH add syn or anti? Starting material: 1-methylcyclohexene. A is the methyl-bearing alkene carbon. B is the neighboring alkene carbon. Product shown: trans-2-Methylcyclohexan-1-ol, both enantiomers. Reagents: 1) BH₃·THF\n2) H₂O₂, NaOH.",
+    "back": "OH and methyl are trans. The two newly added groups, H and OH, add syn.",
+    "source": {
+      "note": "Chapter 8 reaction chart, annotated page · #4"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes",
+      "Chapter 8 annotated chart"
+    ],
+    "structures": {
+      "question": {
+        "src": "structures/ch8-alkene.svg",
+        "alt": "1-Methylcyclohexene with sites A and B marked",
+        "caption": "A (blue) bears methyl. B (orange) is adjacent."
+      },
+      "answer": {
+        "src": "structures/ch8-a04.svg",
+        "alt": "trans-2-Methylcyclohexan-1-ol, both enantiomers",
+        "caption": "One enantiomer shown."
+      }
+    },
+    "reaction": {
+      "prompt": "Are OH and methyl cis or trans? Do H and OH add syn or anti?",
+      "reagents": "1) BH₃·THF\n2) H₂O₂, NaOH",
+      "hide": "none"
+    }
+  },
+  {
+    "id": "oc.ch8.annotated.rearrangement",
+    "type": "property",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "applied",
+    "front": "Which Markovnikov hydration route avoids carbocation rearrangement?",
+    "back": "Oxymercuration–demercuration. Its bridged intermediate avoids the free carbocation associated with acid-catalyzed hydration.",
+    "source": {
+      "note": "Chapter 8 reaction chart, annotated page · #3"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes",
+      "Chapter 8 annotated chart"
+    ],
+    "structures": {
+      "question": {
+        "src": "structures/ch8-alkene.svg",
+        "alt": "1-Methylcyclohexene with sites A and B marked",
+        "caption": "A (blue) bears methyl. B (orange) is adjacent."
+      },
+      "answer": {
+        "src": "structures/ch8-a03a.svg",
+        "alt": "1-Methylcyclohexan-1-ol"
+      }
+    },
+    "reaction": {
+      "prompt": "Which Markovnikov hydration route avoids carbocation rearrangement?",
+      "reagents": "1) Hg(OAc)₂, H₂O\n2) NaBH₄",
+      "hide": "none",
+      "answerOnly": true
+    }
+  },
+  {
+    "id": "oc.ch8.annotated.ozonolysis-cleavage",
+    "type": "property",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "applied",
+    "front": "Which carbon–carbon bond breaks? Draw the product. Starting material: 1-methylcyclohexene. A is the methyl-bearing alkene carbon. B is the neighboring alkene carbon. Reagents: 1) O₃\n2) DMS.",
+    "back": "The bond between A and B is cleaved and the ring opens. A becomes the ketone carbonyl and B becomes the aldehyde carbonyl in a single molecule, 6-oxoheptanal.",
+    "source": {
+      "note": "Chapter 8 reaction chart, annotated page · #10"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes",
+      "Chapter 8 annotated chart"
+    ],
+    "structures": {
+      "question": {
+        "src": "structures/ch8-alkene.svg",
+        "alt": "1-Methylcyclohexene with sites A and B marked",
+        "caption": "A (blue) bears methyl. B (orange) is adjacent."
+      },
+      "answer": {
+        "src": "structures/ch8-a10.svg",
+        "alt": "6-Oxoheptanal"
+      }
+    },
+    "reaction": {
+      "prompt": "Which carbon–carbon bond breaks? Draw the product.",
+      "reagents": "1) O₃\n2) DMS",
+      "hide": "product"
+    }
+  },
+  {
+    "id": "oc.ch8.annotated.hx-position",
+    "type": "property",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "applied",
+    "front": "Without peroxide, does X attach to A or B? Name the regiochemical pattern. Starting material: 1-methylcyclohexene. A is the methyl-bearing alkene carbon. B is the neighboring alkene carbon. Product shown: 1-Bromo-1-methylcyclohexane. Reagents: HBr (no peroxide).",
+    "back": "X attaches at A, the more substituted original alkene carbon. This is Markovnikov addition. The drawing uses Br as an example of X.",
+    "source": {
+      "note": "Chapter 8 reaction chart, annotated page · #1"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes",
+      "Chapter 8 annotated chart"
+    ],
+    "structures": {
+      "question": {
+        "src": "structures/ch8-alkene.svg",
+        "alt": "1-Methylcyclohexene with sites A and B marked",
+        "caption": "A (blue) bears methyl. B (orange) is adjacent."
+      },
+      "answer": {
+        "src": "structures/ch8-a01.svg",
+        "alt": "1-Bromo-1-methylcyclohexane"
+      }
+    },
+    "reaction": {
+      "prompt": "Without peroxide, does X attach to A or B? Name the regiochemical pattern.",
+      "reagents": "HBr (no peroxide)",
+      "hide": "none"
+    }
+  },
+  {
+    "id": "oc.ch8.annotated.hydrogenation-faces",
+    "type": "property",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "applied",
+    "front": "Do the two hydrogen atoms add on the same face or opposite faces of the alkene? Starting material: 1-methylcyclohexene. A is the methyl-bearing alkene carbon. B is the neighboring alkene carbon. Product shown: Methylcyclohexane. Reagents: H₂, Pt.",
+    "back": "Same face. Catalytic hydrogenation is syn addition. The saturated product here is methylcyclohexane.",
+    "source": {
+      "note": "Chapter 8 reaction chart, annotated page · #5"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes",
+      "Chapter 8 annotated chart"
+    ],
+    "structures": {
+      "question": {
+        "src": "structures/ch8-alkene.svg",
+        "alt": "1-Methylcyclohexene with sites A and B marked",
+        "caption": "A (blue) bears methyl. B (orange) is adjacent."
+      },
+      "answer": {
+        "src": "structures/ch8-a05.svg",
+        "alt": "Methylcyclohexane"
+      }
+    },
+    "reaction": {
+      "prompt": "Do the two hydrogen atoms add on the same face or opposite faces of the alkene?",
+      "reagents": "H₂, Pt",
+      "hide": "none"
+    }
+  },
+  {
+    "id": "oc.ch8.annotated.dibromide-faces",
+    "type": "property",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "applied",
+    "front": "Are the two new Br groups cis or trans? Is the addition syn or anti? Starting material: 1-methylcyclohexene. A is the methyl-bearing alkene carbon. B is the neighboring alkene carbon. Product shown: trans-1,2-Dibromo-1-methylcyclohexane, both enantiomers. Reagents: Br₂.",
+    "back": "The Br groups are trans on the ring. Bromination is anti addition.",
+    "source": {
+      "note": "Chapter 8 reaction chart, annotated page · #6"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes",
+      "Chapter 8 annotated chart"
+    ],
+    "structures": {
+      "question": {
+        "src": "structures/ch8-alkene.svg",
+        "alt": "1-Methylcyclohexene with sites A and B marked",
+        "caption": "A (blue) bears methyl. B (orange) is adjacent."
+      },
+      "answer": {
+        "src": "structures/ch8-a06.svg",
+        "alt": "trans-1,2-Dibromo-1-methylcyclohexane, both enantiomers",
+        "caption": "One enantiomer shown."
+      }
+    },
+    "reaction": {
+      "prompt": "Are the two new Br groups cis or trans? Is the addition syn or anti?",
+      "reagents": "Br₂",
+      "hide": "none"
+    }
+  },
+  {
+    "id": "oc.ch8.annotated.halohydrin-position-and-face",
+    "type": "property",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "applied",
+    "front": "Which carbon receives OH, and is OH cis or trans to Br? Starting material: 1-methylcyclohexene. A is the methyl-bearing alkene carbon. B is the neighboring alkene carbon. Product shown: trans-2-Bromo-1-methylcyclohexan-1-ol, both enantiomers. Reagents: Br₂, H₂O.",
+    "back": "OH attaches at A, the more substituted carbon. Br attaches at B, on the opposite face. The addition is anti.",
+    "source": {
+      "note": "Chapter 8 reaction chart, annotated page · #7"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes",
+      "Chapter 8 annotated chart"
+    ],
+    "structures": {
+      "question": {
+        "src": "structures/ch8-alkene.svg",
+        "alt": "1-Methylcyclohexene with sites A and B marked",
+        "caption": "A (blue) bears methyl. B (orange) is adjacent."
+      },
+      "answer": {
+        "src": "structures/ch8-a07.svg",
+        "alt": "trans-2-Bromo-1-methylcyclohexan-1-ol, both enantiomers",
+        "caption": "One enantiomer shown."
+      }
+    },
+    "reaction": {
+      "prompt": "Which carbon receives OH, and is OH cis or trans to Br?",
+      "reagents": "Br₂, H₂O",
+      "hide": "none"
+    }
+  },
+  {
+    "id": "oc.ch8.annotated.trans-diol",
+    "type": "property",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "applied",
+    "front": "This sequence gives a vicinal diol. Are its OH groups cis or trans? Starting material: 1-methylcyclohexene. A is the methyl-bearing alkene carbon. B is the neighboring alkene carbon. Reagents: 1) RCO₃H\n2) H₃O⁺.",
+    "back": "Trans. Epoxidation followed by acid-catalyzed opening gives net anti dihydroxylation.",
+    "source": {
+      "note": "Chapter 8 reaction chart, annotated page · #8"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes",
+      "Chapter 8 annotated chart"
+    ],
+    "structures": {
+      "question": {
+        "src": "structures/ch8-alkene.svg",
+        "alt": "1-Methylcyclohexene with sites A and B marked",
+        "caption": "A (blue) bears methyl. B (orange) is adjacent."
+      },
+      "answer": {
+        "src": "structures/ch8-a08.svg",
+        "alt": "trans-1-Methylcyclohexane-1,2-diol, both enantiomers",
+        "caption": "One enantiomer shown."
+      }
+    },
+    "reaction": {
+      "prompt": "This sequence gives a vicinal diol. Are its OH groups cis or trans?",
+      "reagents": "1) RCO₃H\n2) H₃O⁺",
+      "hide": "product"
+    }
+  },
+  {
+    "id": "oc.ch8.annotated.cis-diol",
+    "type": "property",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "applied",
+    "front": "This sequence gives a vicinal diol. Are its OH groups cis or trans? Starting material: 1-methylcyclohexene. A is the methyl-bearing alkene carbon. B is the neighboring alkene carbon. Reagents: 1) OsO₄\n2) NaHSO₃, H₂O.",
+    "back": "Cis. OsO₄ and the aqueous workup give syn dihydroxylation.",
+    "source": {
+      "note": "Chapter 8 reaction chart, annotated page · #9"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes",
+      "Chapter 8 annotated chart"
+    ],
+    "structures": {
+      "question": {
+        "src": "structures/ch8-alkene.svg",
+        "alt": "1-Methylcyclohexene with sites A and B marked",
+        "caption": "A (blue) bears methyl. B (orange) is adjacent."
+      },
+      "answer": {
+        "src": "structures/ch8-a09a.svg",
+        "alt": "cis-1-Methylcyclohexane-1,2-diol, both enantiomers",
+        "caption": "One enantiomer shown."
+      }
+    },
+    "reaction": {
+      "prompt": "This sequence gives a vicinal diol. Are its OH groups cis or trans?",
+      "reagents": "1) OsO₄\n2) NaHSO₃, H₂O",
+      "hide": "product"
+    }
+  },
+  {
+    "id": "oc.ch8.annotated.cis-diol-alternate",
+    "type": "property",
+    "stage": 1,
+    "topic": "Alkenes",
+    "difficulty": "applied",
+    "front": "What stereochemistry does cold basic KMnO₄ give in this dihydroxylation? Starting material: 1-methylcyclohexene. A is the methyl-bearing alkene carbon. B is the neighboring alkene carbon. Reagents: KMnO₄, NaOH, cold.",
+    "back": "Syn addition gives a cis vicinal diol.",
+    "source": {
+      "note": "Chapter 8 reaction chart, annotated page · #9"
+    },
+    "prerequisites": [],
+    "tags": [
+      "Alkenes",
+      "Chapter 8 annotated chart"
+    ],
+    "structures": {
+      "question": {
+        "src": "structures/ch8-alkene.svg",
+        "alt": "1-Methylcyclohexene with sites A and B marked",
+        "caption": "A (blue) bears methyl. B (orange) is adjacent."
+      },
+      "answer": {
+        "src": "structures/ch8-a09a.svg",
+        "alt": "cis-1-Methylcyclohexane-1,2-diol, both enantiomers",
+        "caption": "One enantiomer shown."
+      }
+    },
+    "reaction": {
+      "prompt": "What stereochemistry does cold basic KMnO₄ give in this dihydroxylation?",
+      "reagents": "KMnO₄, NaOH, cold",
+      "hide": "product"
+    }
   }
 ]

@@ -6,6 +6,30 @@
       "title": "Alkenes",
       "topics": [
         {
+          "id": "alkenes-chapter-8-annotated",
+          "title": "Chapter 8 annotated chart",
+          "card_ids": [
+            "oc.ch8.annotated.roor",
+            "oc.ch8.annotated.vicinal-draw",
+            "oc.ch8.annotated.halohydrin-name",
+            "oc.ch8.annotated.acid-hydration-product",
+            "oc.ch8.annotated.hydroboration-reagents",
+            "oc.ch8.annotated.oxymercuration-name",
+            "oc.ch8.annotated.radical-position",
+            "oc.ch8.annotated.hydroboration-stereo",
+            "oc.ch8.annotated.rearrangement",
+            "oc.ch8.annotated.ozonolysis-cleavage",
+            "oc.ch8.annotated.hx-position",
+            "oc.ch8.annotated.hydrogenation-faces",
+            "oc.ch8.annotated.dibromide-faces",
+            "oc.ch8.annotated.halohydrin-position-and-face",
+            "oc.ch8.annotated.trans-diol",
+            "oc.ch8.annotated.cis-diol",
+            "oc.ch8.annotated.cis-diol-alternate"
+          ],
+          "future": false
+        },
+        {
           "id": "alkenes-reactions",
           "title": "Reaction recall",
           "card_ids": [

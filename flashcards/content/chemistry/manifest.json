@@ -131,7 +131,24 @@
         "oc.alkenes.compare.carbene-comparison",
         "oc.property.syn",
         "oc.property.anti",
-        "oc.property.halohydrin"
+        "oc.property.halohydrin",
+        "oc.ch8.annotated.roor",
+        "oc.ch8.annotated.vicinal-draw",
+        "oc.ch8.annotated.halohydrin-name",
+        "oc.ch8.annotated.acid-hydration-product",
+        "oc.ch8.annotated.hydroboration-reagents",
+        "oc.ch8.annotated.oxymercuration-name",
+        "oc.ch8.annotated.radical-position",
+        "oc.ch8.annotated.hydroboration-stereo",
+        "oc.ch8.annotated.rearrangement",
+        "oc.ch8.annotated.ozonolysis-cleavage",
+        "oc.ch8.annotated.hx-position",
+        "oc.ch8.annotated.hydrogenation-faces",
+        "oc.ch8.annotated.dibromide-faces",
+        "oc.ch8.annotated.halohydrin-position-and-face",
+        "oc.ch8.annotated.trans-diol",
+        "oc.ch8.annotated.cis-diol",
+        "oc.ch8.annotated.cis-diol-alternate"
       ]
     },
     {
@@ -881,6 +898,91 @@
     },
     {
       "id": "oc.property.halohydrin",
+      "stage": 1,
+      "type": "property"
+    },
+    {
+      "id": "oc.ch8.annotated.roor",
+      "stage": 1,
+      "type": "notation"
+    },
+    {
+      "id": "oc.ch8.annotated.vicinal-draw",
+      "stage": 1,
+      "type": "vocabulary"
+    },
+    {
+      "id": "oc.ch8.annotated.halohydrin-name",
+      "stage": 1,
+      "type": "vocabulary"
+    },
+    {
+      "id": "oc.ch8.annotated.acid-hydration-product",
+      "stage": 1,
+      "type": "property"
+    },
+    {
+      "id": "oc.ch8.annotated.hydroboration-reagents",
+      "stage": 1,
+      "type": "property"
+    },
+    {
+      "id": "oc.ch8.annotated.oxymercuration-name",
+      "stage": 1,
+      "type": "property"
+    },
+    {
+      "id": "oc.ch8.annotated.radical-position",
+      "stage": 1,
+      "type": "property"
+    },
+    {
+      "id": "oc.ch8.annotated.hydroboration-stereo",
+      "stage": 1,
+      "type": "property"
+    },
+    {
+      "id": "oc.ch8.annotated.rearrangement",
+      "stage": 1,
+      "type": "property"
+    },
+    {
+      "id": "oc.ch8.annotated.ozonolysis-cleavage",
+      "stage": 1,
+      "type": "property"
+    },
+    {
+      "id": "oc.ch8.annotated.hx-position",
+      "stage": 1,
+      "type": "property"
+    },
+    {
+      "id": "oc.ch8.annotated.hydrogenation-faces",
+      "stage": 1,
+      "type": "property"
+    },
+    {
+      "id": "oc.ch8.annotated.dibromide-faces",
+      "stage": 1,
+      "type": "property"
+    },
+    {
+      "id": "oc.ch8.annotated.halohydrin-position-and-face",
+      "stage": 1,
+      "type": "property"
+    },
+    {
+      "id": "oc.ch8.annotated.trans-diol",
+      "stage": 1,
+      "type": "property"
+    },
+    {
+      "id": "oc.ch8.annotated.cis-diol",
+      "stage": 1,
+      "type": "property"
+    },
+    {
+      "id": "oc.ch8.annotated.cis-diol-alternate",
       "stage": 1,
       "type": "property"
     },
